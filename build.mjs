@@ -232,9 +232,10 @@ function texteFiche(p, lang) {
   const blocs = p.credits[lang];
   if (!blocs.length) return texte;
   const visible = p.images[0]?.groupe;
+  // (un bloc vide est permis : aucune ligne de crédits pour ces images)
   const credits = blocs.map((b) =>
-    `<span class="credits" data-credits="${echapperAttribut(b.cle)}"${b.cle === visible ? '' : ' hidden'}>${texteEnHtml(b.texte)}</span>`).join('');
-  return texte ? `${texte}<br>${credits}` : credits;
+    `<span class="credits" data-credits="${echapperAttribut(b.cle)}"${b.cle === visible ? '' : ' hidden'}>${texte && b.texte ? '<br>' : ''}${texteEnHtml(b.texte)}</span>`).join('');
+  return texte + credits;
 }
 
 // Vérifications
@@ -612,7 +613,7 @@ const enLigne = (texte = '') => texte.replace(/&nbsp;/g, ' ').replace(/\s+/g, ' 
 const ligneLlms = (p) => {
   if (!p.aUnePage) return p.lien ? `- [${p.titre}](${p.lien})` : `- ${p.titre}`;
   const credits = [p.auteurs && `Auteurs : ${p.auteurs}`, p.avec && `Avec : ${p.avec}`].filter(Boolean).join(' ; ');
-  const projetsAgence = p.credits.fr.map((b) => enLigne(b.texte)).join(' / ');
+  const projetsAgence = p.credits.fr.map((b) => enLigne(b.texte)).filter(Boolean).join(' / ');
   return `- [${p.titre}](${urlPage(`${p.slug}.html`, 'fr')})${credits ? ` (${credits})` : ''} — ${enLigne(p.sections.fr)}${projetsAgence ? ` Projets : ${projetsAgence}` : ''}`;
 };
 ecrire('llms.txt', [
