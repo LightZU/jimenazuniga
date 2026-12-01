@@ -25,6 +25,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/8-18.html"/>
   </url>
   <url>
+    <loc>https://www.jimenazuniga.com/aura-studio.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/aura-studio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/aura-studio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/aura-studio.html"/>
+  </url>
+  <url>
+    <loc>https://www.jimenazuniga.com/en/aura-studio.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/aura-studio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/aura-studio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/aura-studio.html"/>
+  </url>
+  <url>
     <loc>https://www.jimenazuniga.com/axo-studio.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/axo-studio.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/axo-studio.html"/>
@@ -229,52 +241,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/social-lightscapes.html"/>
   </url>
   <url>
-    <loc>https://www.jimenazuniga.com/vaste-futuroscope.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/vaste-futuroscope.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/vaste-futuroscope.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/vaste-futuroscope.html"/>
+    <loc>https://www.jimenazuniga.com/voyons-voir.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/voyons-voir.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/voyons-voir.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/voyons-voir.html"/>
   </url>
   <url>
-    <loc>https://www.jimenazuniga.com/en/vaste-futuroscope.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/vaste-futuroscope.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/vaste-futuroscope.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/vaste-futuroscope.html"/>
-  </url>
-  <url>
-    <loc>https://www.jimenazuniga.com/vaste-pop-lamborghini.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/vaste-pop-lamborghini.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/vaste-pop-lamborghini.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/vaste-pop-lamborghini.html"/>
-  </url>
-  <url>
-    <loc>https://www.jimenazuniga.com/en/vaste-pop-lamborghini.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/vaste-pop-lamborghini.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/vaste-pop-lamborghini.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/vaste-pop-lamborghini.html"/>
-  </url>
-  <url>
-    <loc>https://www.jimenazuniga.com/voyons-voir-pierre-herme.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/voyons-voir-pierre-herme.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/voyons-voir-pierre-herme.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/voyons-voir-pierre-herme.html"/>
-  </url>
-  <url>
-    <loc>https://www.jimenazuniga.com/en/voyons-voir-pierre-herme.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/voyons-voir-pierre-herme.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/voyons-voir-pierre-herme.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/voyons-voir-pierre-herme.html"/>
-  </url>
-  <url>
-    <loc>https://www.jimenazuniga.com/voyons-voir-vca.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/voyons-voir-vca.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/voyons-voir-vca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/voyons-voir-vca.html"/>
-  </url>
-  <url>
-    <loc>https://www.jimenazuniga.com/en/voyons-voir-vca.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/voyons-voir-vca.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/voyons-voir-vca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/voyons-voir-vca.html"/>
+    <loc>https://www.jimenazuniga.com/en/voyons-voir.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/voyons-voir.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/voyons-voir.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/voyons-voir.html"/>
   </url>
   <url>
     <loc>https://www.jimenazuniga.com/workshop-esadmm.html</loc>

@@ -193,6 +193,50 @@ for (const p of projets) {
 }
 const altImage = (p, fichier, lang) => p.descriptions[lang][fichier] || traduit(p, 'titre', lang);
 
+/* Crédits par projet (pages d'agence regroupant plusieurs projets).
+   Sections « ## crédits fr » et « ## crédits en » d'une fiche, découpées en
+   blocs « ### clé » : chaque bloc s'applique aux images dont le nom commence
+   par cette clé, et s'affiche sous le texte quand l'une d'elles est à l'écran.
+     ## crédits fr
+     ### voyons-voir-vca
+     Boutique VCA Munich.
+     Architecte intérieur : Landmark. */
+function lireCredits(texte) {
+  const blocs = [];
+  for (const ligne of (texte || '').split('\n')) {
+    const h = ligne.match(/^###\s+(\S+)\s*$/);
+    if (h) blocs.push({ cle: h[1], lignes: [] });
+    else if (blocs.length) blocs[blocs.length - 1].lignes.push(ligne);
+  }
+  return blocs.map((b) => ({ cle: b.cle, texte: b.lignes.join('\n').trim() }));
+}
+for (const p of projets) {
+  p.credits = {};
+  for (const lang of LANGUES) p.credits[lang] = lireCredits(p.sections[`crédits ${lang}`] ?? p.sections[`credits ${lang}`]);
+  const cles = [...new Set(LANGUES.flatMap((lang) => p.credits[lang].map((b) => b.cle)))];
+  if (!cles.length) continue;
+  for (const lang of LANGUES) {
+    for (const cle of cles) if (!p.credits[lang].some((b) => b.cle === cle)) avertir(`${p.slug} : crédits « ${cle} » absents de « crédits ${lang} »`);
+  }
+  for (const img of p.images) {
+    // la clé la plus longue qui commence le nom du fichier
+    img.groupe = cles.filter((cle) => img.fichier.startsWith(cle)).sort((a, b) => b.length - a.length)[0];
+    if (!img.groupe) avertir(`${p.slug} : aucun bloc de crédits pour ${img.fichier}`);
+  }
+  for (const cle of cles) if (!p.images.some((img) => img.groupe === cle)) avertir(`${p.slug} : crédits « ${cle} » sans image correspondante`);
+}
+
+// Texte de la fiche + crédits : seuls ceux de l'image affichée sont visibles
+function texteFiche(p, lang) {
+  const texte = texteEnHtml(p.sections[lang] || '');
+  const blocs = p.credits[lang];
+  if (!blocs.length) return texte;
+  const visible = p.images[0]?.groupe;
+  const credits = blocs.map((b) =>
+    `<span class="credits" data-credits="${echapperAttribut(b.cle)}"${b.cle === visible ? '' : ' hidden'}>${texteEnHtml(b.texte)}</span>`).join('');
+  return texte ? `${texte}<br>${credits}` : credits;
+}
+
 // Vérifications
 for (const p of projets) {
   if (!['projets', 'collaborations', 'events'].includes(p.rubrique)) avertir(`${p.slug} : rubrique « ${p.rubrique} » inconnue`);
@@ -444,7 +488,8 @@ function construireProjet(p, lang) {
     const classes = `visuel visuel--${img.largeur}${img.plein ? ' visuel--plein' : ''}`;
     const sizes = TAILLES[img.plein ? 'plein' : img.largeur];
     const srcset = balisesSrcset(img.fichier, racine);
-    return `      <div class="diaporama__diapo"><img src="${racine}images/${img.fichier}"${srcset}${srcset ? ` sizes="${sizes}"` : ''} alt="${echapperAttribut(altImage(p, img.fichier, lang))}" class="${classes}"></div>`;
+    const groupe = img.groupe ? ` data-credits="${echapperAttribut(img.groupe)}"` : '';
+    return `      <div class="diaporama__diapo"${groupe}><img src="${racine}images/${img.fichier}"${srcset}${srcset ? ` sizes="${sizes}"` : ''} alt="${echapperAttribut(altImage(p, img.fichier, lang))}" class="${classes}"></div>`;
   }).join('\n');
 
   const lienSuivant = p.suivant
@@ -489,7 +534,7 @@ function construireProjet(p, lang) {
     }),
     mise_en_page: p.rubrique === 'collaborations' ? 'agence' : 'projet',
     classe_texte: p.texte_mobile_plein_ecran === 'oui' ? ' contenu--plein-ecran' : '',
-    texte: texteEnHtml(p.sections[lang] || ''),
+    texte: texteFiche(p, lang),
     options_diaporama: p.diaporama === 'fixe' ? '' : ' data-auto data-delai="3000"',
     diapos,
     aria_precedent: TEXTES[lang].precedent_aria,
@@ -500,10 +545,42 @@ function construireProjet(p, lang) {
   ecrire(`${lang === 'fr' ? '' : 'en/'}${p.slug}.html`, html);
 }
 
+/* --- Anciennes adresses ------------------------------------------------------
+   « anciennes_pages: a, b » dans une fiche : a.html et b.html (et en/…)
+   renvoient vers la page de la fiche, pour ne pas casser les liens existants
+   (ex. pages d'agence fusionnées). Absentes du sitemap. */
+function construireRedirection(ancien, p, lang) {
+  const cible = `${p.slug}.html`;
+  const html = `<!DOCTYPE html>
+<!-- Page générée par build.mjs (ancienne adresse de content/projets/${p.slug}.md) : ne pas modifier à la main. -->
+<html lang="${lang}">
+<head>
+  <meta charset="utf-8">
+  <title>${echapper(`${traduit(p, 'titre', lang)} | ${titreSite(lang)}`)}</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="${urlPage(cible, lang)}">
+  <meta http-equiv="refresh" content="0; url=${cible}">
+  <script>location.replace(${JSON.stringify(cible)} + location.hash);</script>
+</head>
+<body>
+  <a href="${cible}">${echapper(traduit(p, 'titre', lang))}</a>
+</body>
+</html>
+`;
+  ecrire(`${lang === 'fr' ? '' : 'en/'}${ancien}.html`, html);
+}
+
 /* --- Génération ---------------------------------------------------------------- */
 for (const lang of LANGUES) {
   construireAccueil(lang);
   for (const p of projets) if (p.aUnePage) construireProjet(p, lang);
+  for (const p of projets) {
+    if (!p.aUnePage || !p.anciennes_pages) continue;
+    for (const ancien of p.anciennes_pages.split(',').map((x) => x.trim()).filter(Boolean)) {
+      if (parSlug[ancien]) avertir(`${p.slug} : ancienne page « ${ancien} » encore utilisée par content/projets/${ancien}.md`);
+      else construireRedirection(ancien, p, lang);
+    }
+  }
 }
 
 /* --- sitemap.xml, robots.txt, llms.txt -------------------------------------- */
@@ -535,7 +612,8 @@ const enLigne = (texte = '') => texte.replace(/&nbsp;/g, ' ').replace(/\s+/g, ' 
 const ligneLlms = (p) => {
   if (!p.aUnePage) return p.lien ? `- [${p.titre}](${p.lien})` : `- ${p.titre}`;
   const credits = [p.auteurs && `Auteurs : ${p.auteurs}`, p.avec && `Avec : ${p.avec}`].filter(Boolean).join(' ; ');
-  return `- [${p.titre}](${urlPage(`${p.slug}.html`, 'fr')})${credits ? ` (${credits})` : ''} — ${enLigne(p.sections.fr)}`;
+  const projetsAgence = p.credits.fr.map((b) => enLigne(b.texte)).join(' / ');
+  return `- [${p.titre}](${urlPage(`${p.slug}.html`, 'fr')})${credits ? ` (${credits})` : ''} — ${enLigne(p.sections.fr)}${projetsAgence ? ` Projets : ${projetsAgence}` : ''}`;
 };
 ecrire('llms.txt', [
   `# ${NOM}`,

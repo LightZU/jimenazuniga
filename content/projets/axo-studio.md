@@ -5,7 +5,7 @@ ordre: 4
 accueil: Ax’o studio, 2018
 apercu: axo-studio-apercu.jpg
 apercu_position: centre-droite
-suivant: vaste-pop-lamborghini
+suivant: aura-studio
 suivant_libelle: agence
 images:
   - axo-studio-01.jpg | 7

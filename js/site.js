@@ -3,7 +3,7 @@
    --------------------------------------------------------------------------
    1. Panneaux : ouverture au survol (ou au toucher sur mobile)
    2. Accueil : « mode blanc », taille du halo bleu, aperçus d'images
-   3. Pages projet : diaporama (défilement auto, clic, glissé)
+   3. Pages projet : diaporama (défilement auto, clic, glissé), crédits
    Les classes ajoutées ici sont décrites en tête de css/style.css.
    ========================================================================== */
 
@@ -143,7 +143,8 @@
        ou toucher ;
      - transition : l'image sortante s'efface (150 ms) puis l'entrante
        apparaît (150 ms) ;
-     - zones « précédent » / « suivant », clavier et glissé du doigt. */
+     - zones « précédent » / « suivant », clavier et glissé du doigt ;
+     - pages d'agence : les crédits suivent le projet de l'image affichée. */
   document.querySelectorAll('.diaporama').forEach(function (diaporama) {
     var diapos = Array.prototype.slice.call(diaporama.querySelectorAll('.diaporama__diapo'));
     var DEMI_FONDU = 150;
@@ -153,6 +154,16 @@
     var minuteur = null;
     var arrete = false;
     var profondeur = 1; // la diapositive entrante passe au-dessus
+
+    // Crédits (pages d'agence) : on affiche ceux du projet de l'image visible
+    var credits = Array.prototype.slice.call(document.querySelectorAll('.credits[data-credits]'));
+    function afficherCredits(diapo) {
+      var groupe = diapo.getAttribute('data-credits');
+      if (!groupe || !credits.length) return;
+      credits.forEach(function (bloc) {
+        bloc.hidden = bloc.getAttribute('data-credits') !== groupe;
+      });
+    }
 
     if (!diapos.length) return;
     diapos[0].classList.add('est-active');
@@ -176,6 +187,7 @@
       entrante.style.transition = '';
       setTimeout(function () {
         entrante.style.opacity = '1';
+        afficherCredits(entrante);
       }, DEMI_FONDU);
       setTimeout(function () {
         if (diapos[index] !== sortante) {

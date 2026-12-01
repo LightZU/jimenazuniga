@@ -5,7 +5,7 @@ ordre: 7
 accueil: pLuz, 2016
 apercu: pluz-apercu.jpg
 apercu_position: centre-droite
-suivant: voyons-voir-pierre-herme
+suivant: voyons-voir
 suivant_libelle: agence
 images:
   - pluz-01.jpg | 7
