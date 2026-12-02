@@ -6,7 +6,7 @@ ordre: 1
 accueil: Réalisme animal, 2026
 accueil_en: Animal Realism, 2026
 apercu: realisme-animal-eclairage-musee-courbet-2026-apercu.jpg
-apercu_position: haut-droite
+apercu_position: haut-gauche
 suivant: chambre-d-echo
 suivant_libelle: projet
 texte_mobile_plein_ecran: oui

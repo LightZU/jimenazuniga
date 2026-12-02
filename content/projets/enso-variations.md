@@ -4,7 +4,7 @@ rubrique: projets
 ordre: 4
 accueil: Enso Variations, 2023
 apercu: enso-variations-conception-lumiere-nuit-blanche-2023-apercu.jpg
-apercu_position: centre-droite
+apercu_position: bas-gauche
 suivant: micro-architecture-lumiere
 suivant_libelle: projet
 texte_mobile_plein_ecran: oui
