@@ -13,7 +13,7 @@ texte_mobile_plein_ecran: oui
 auteurs: Benjamin Foudral, Thierry Laugée, Olivier Vayron
 avec: Jimena Zúñiga
 images:
-  - realisme-animal-eclairage-musee-courbet-2026-01.jpg | 7
+  - realisme-animal-eclairage-musee-courbet-2026-01.jpg | 5
   - realisme-animal-eclairage-musee-courbet-2026-02.jpg | 7
   - realisme-animal-eclairage-musee-courbet-2026-03.jpg | 5
   - realisme-animal-eclairage-musee-courbet-2026-04.jpg | 7
