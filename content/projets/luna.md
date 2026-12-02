@@ -3,7 +3,7 @@ titre: Luna
 rubrique: projets
 ordre: 5
 accueil: Luna, 2021
-apercu: luna-apercu.jpg
+apercu: luna-applique-granit-sidobre-apercu.jpg
 apercu_position: centre-gauche
 suivant: realisme-animal
 suivant_libelle: projet

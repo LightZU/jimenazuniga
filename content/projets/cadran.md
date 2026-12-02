@@ -3,7 +3,7 @@ titre: Cadran
 rubrique: projets
 ordre: 6
 accueil: Cadran, 2020
-apercu: cadran-apercu.jpg
+apercu: cadran-luminaire-granit-sidobre-apercu.jpg
 apercu_position: haut-gauche
 suivant: luna
 suivant_libelle: projet
