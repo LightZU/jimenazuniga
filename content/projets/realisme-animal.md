@@ -7,7 +7,7 @@ accueil: Réalisme animal, 2026
 accueil_en: Animal Realism, 2026
 apercu: realisme-animal-eclairage-musee-courbet-2026-apercu.jpg
 apercu_position: haut-droite
-suivant: paysages-de-marche
+suivant: chambre-d-echo
 suivant_libelle: projet
 texte_mobile_plein_ecran: oui
 auteurs: Benjamin Foudral, Thierry Laugée, Olivier Vayron

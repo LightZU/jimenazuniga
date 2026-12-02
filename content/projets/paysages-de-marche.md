@@ -1,7 +1,7 @@
 ---
 titre: Paysages de marche
 rubrique: projets
-ordre: 2
+ordre: 3
 accueil: Paysages de marche, 2025
 apercu: paysages-de-marche-eclairage-musee-courbet-2025-apercu.jpg
 apercu_position: centre-gauche

@@ -1,7 +1,7 @@
 ---
 titre: Cadran
 rubrique: projets
-ordre: 5
+ordre: 6
 accueil: Cadran, 2020
 apercu: cadran-apercu.jpg
 apercu_position: haut-gauche

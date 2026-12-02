@@ -61,6 +61,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/cadran.html"/>
   </url>
   <url>
+    <loc>https://www.jimenazuniga.com/chambre-d-echo.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/chambre-d-echo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/chambre-d-echo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/chambre-d-echo.html"/>
+  </url>
+  <url>
+    <loc>https://www.jimenazuniga.com/en/chambre-d-echo.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/chambre-d-echo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/chambre-d-echo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/chambre-d-echo.html"/>
+  </url>
+  <url>
     <loc>https://www.jimenazuniga.com/disruptive-rain.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/disruptive-rain.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/disruptive-rain.html"/>
