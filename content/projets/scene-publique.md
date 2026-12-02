@@ -3,7 +3,7 @@ titre: Scène Publique
 rubrique: collaborations
 ordre: 2
 accueil: Scène Publique, 2019-2024
-apercu: scene-publique-eclairage-zac-moulon-saclay-apercu.jpg
+apercu: scene-publique-01.jpg
 apercu_position: haut-droite
 suivant: les-ateliers-de-leclairage
 suivant_libelle: agence
@@ -12,7 +12,6 @@ images:
   - scene-publique-eclairage-zac-moulon-saclay-02.jpg | 5
   - scene-publique-eclairage-zac-moulon-saclay-03.jpg | 7
   - scene-publique-eclairage-zac-moulon-saclay-04.jpg | 5
-  - scene-publique-01.jpg | 7
 ---
 
 ## fr
@@ -25,7 +24,6 @@ Scène publique is a scenography and lighting design agency based in Paris and M
 
 ## photos fr
 
-- scene-publique-01.jpg : Éclairage urbain et extérieur de la ZAC du Moulon à Saclay, avec Scène Publique et Bruel-Delmar : mât d'éclairage de l'espace public à la tombée de la nuit
 
 - scene-publique-eclairage-zac-moulon-saclay-01.jpg : ZAC du Moulon à Saclay, éclairage de l'espace public avec Scène Publique : rue piétonne la nuit, mâts d'éclairage, vitrines et sol mouillé
 - scene-publique-eclairage-zac-moulon-saclay-02.jpg : ZAC du Moulon, Saclay : réglage des projecteurs d'un mât d'éclairage depuis une nacelle, la nuit
@@ -34,7 +32,6 @@ Scène publique is a scenography and lighting design agency based in Paris and M
 
 ## photos en
 
-- scene-publique-01.jpg : Urban and outdoor lighting for the ZAC du Moulon, Saclay, with Scène Publique and Bruel-Delmar: public space lighting mast at dusk
 - scene-publique-eclairage-zac-moulon-saclay-01.jpg : ZAC du Moulon, Saclay, public space lighting with Scène Publique: pedestrian street at night, lighting masts, shop windows and wet ground
 - scene-publique-eclairage-zac-moulon-saclay-02.jpg : ZAC du Moulon, Saclay: aiming the spotlights of a lighting mast from an aerial platform at night
 - scene-publique-eclairage-zac-moulon-saclay-03.jpg : ZAC du Moulon, Saclay: linear in-ground lights, understated pedestrian lighting beneath the trees and at the foot of a facade
