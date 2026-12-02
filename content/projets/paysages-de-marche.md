@@ -1,7 +1,7 @@
 ---
 titre: Paysages de marche
 rubrique: projets
-ordre: 1
+ordre: 2
 accueil: Paysages de marche, 2025
 apercu: paysages-de-marche-eclairage-musee-courbet-2025-apercu.jpg
 apercu_position: centre-gauche
@@ -24,7 +24,7 @@ PAYSAGES DE MARCHE. Le [musée Courbet](https://musee-courbet.fr/) propose une e
 
 Commissariat : Benjamin Foudral et&nbsp;Pierre&nbsp;Wat
 Équipe musée : Camille Cios, Lonnie Baverel
-Graphisme : [Nicolas Turky](https://www.instagram.com/nclstd/)
+Graphisme : [Nicolas Turki Duchesnay](https://www.instagram.com/nclstd/)
 Assistance technique : Nicolas Nivet
 
 ## en
@@ -33,7 +33,7 @@ PAYSAGES DE MARCHE (WALKING LANDSCAPES). The [musée Courbet](https://musee-cour
 
 Curators: Benjamin Foudral and&nbsp;Pierre&nbsp;Wat
 Museum team: Camille Cios, Lonnie Baverel
-Graphic design: [Nicolas Turky](https://www.instagram.com/nclstd/)
+Graphic design: [Nicolas Turki Duchesnay](https://www.instagram.com/nclstd/)
 Technical assistance: Nicolas Nivet
 
 ## photos fr

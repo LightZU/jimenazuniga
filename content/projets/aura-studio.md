@@ -32,24 +32,24 @@ Aura Studio is a lighting design agency in Paris. From 2018 to 2020, I worked wi
 ### aura-studio-pop-lamborghini
 "POP Lamborghini" Cité de l'automobile, Mulhouse.
 Scénographes : Franck Sikorski & Yann Le Saec.
-©Culturespaces / Francis Kech.
+© Culturespaces / Francis Kech
 
 ### aura-studio-futuroscope
 Objectif Mars, Futuroscope.
 Scénographes : Les crayons.
-© JL AUDY/FUTUROSCOPE
+© JL Audy / Futuroscope
 
 ## crédits en
 
 ### aura-studio-pop-lamborghini
 "POP Lamborghini" Cité de l'automobile, Mulhouse.
 Scenographers: Franck Sikorski & Yann Le Saec.
-©Culturespaces / Francis Kech.
+© Culturespaces / Francis Kech
 
 ### aura-studio-futuroscope
 Objectif Mars, Futuroscope.
 Scenographers: Les crayons.
-© JL AUDY/FUTUROSCOPE
+© JL Audy / Futuroscope
 
 ## photos fr
 

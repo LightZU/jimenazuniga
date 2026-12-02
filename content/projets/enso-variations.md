@@ -1,7 +1,7 @@
 ---
 titre: Enso Variations
 rubrique: projets
-ordre: 2
+ordre: 3
 accueil: Enso Variations, 2023
 apercu: enso-variations-conception-lumiere-nuit-blanche-2023-apercu.jpg
 apercu_position: centre-droite
@@ -26,8 +26,7 @@ Avec le soutien d’[iGuzzini](https://www.instagram.com/iguzzini/) et de [Soka 
 
 [voir la vidéo](https://www.instagram.com/reel/Db-eTJgtWmX/)
 
-Photos : Anthony Marques et
-Jimena Zúñiga
+© Anthony Marques et Jimena Zúñiga
 
 ## en
 
@@ -37,8 +36,7 @@ With the support of [iGuzzini](https://www.instagram.com/iguzzini/) and [Soka Li
 
 [watch the video](https://www.instagram.com/reel/Db-eTJgtWmX/)
 
-Photos: Anthony Marques and
-Jimena Zúñiga
+© Anthony Marques and Jimena Zúñiga
 
 ## photos fr
 

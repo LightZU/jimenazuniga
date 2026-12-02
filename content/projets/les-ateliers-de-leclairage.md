@@ -34,10 +34,11 @@ images:
 
 ### les-ateliers-de-leclairage-conception-lumiere-chalet-suisse
 Chalet privé, Suisse.
-Photos : David Machet.
+© David Machet
 
 ### les-ateliers-de-leclairage-mise-en-lumiere-abbaye-lerins
 Tour-Monastère de l'abbaye de Lérins, île Saint-Honorat, Cannes, 2026.
+© Jimena Zúñiga
 
 ## crédits en
 
@@ -45,10 +46,11 @@ Tour-Monastère de l'abbaye de Lérins, île Saint-Honorat, Cannes, 2026.
 
 ### les-ateliers-de-leclairage-conception-lumiere-chalet-suisse
 Private chalet, Switzerland.
-Photos: David Machet.
+© David Machet
 
 ### les-ateliers-de-leclairage-mise-en-lumiere-abbaye-lerins
 Tower-Monastery of Lérins Abbey, Saint-Honorat island, Cannes, 2026.
+© Jimena Zúñiga
 
 ## photos fr
 

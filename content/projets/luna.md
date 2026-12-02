@@ -1,11 +1,11 @@
 ---
 titre: Luna
 rubrique: projets
-ordre: 3
+ordre: 4
 accueil: Luna, 2021
 apercu: luna-apercu.jpg
 apercu_position: centre-gauche
-suivant: paysages-de-marche
+suivant: realisme-animal
 suivant_libelle: projet
 texte_mobile_plein_ecran: oui
 auteurs: Jimena Zúñiga, Victor Mauro
