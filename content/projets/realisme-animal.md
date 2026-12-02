@@ -23,7 +23,7 @@ images:
 
 ## fr
 
-RÉALISME ANIMAL. Au XIXe siècle, l'animal devient un sujet à part entière : le [musée Courbet](https://musee-courbet.fr/) consacre [une exposition](https://musee-courbet.fr/exposition/realisme-animal/) à cette révolution artistique. Pour la deuxième année, j'accompagne la scénographie de [FandD](https://www.instagram.com/fanddstudio/). L'éclairage épouse une fois encore le récit et le parcours de l'exposition : d'abord un intérieur bourgeois, puis des salles plus scénographiques et contrastées, ailleurs une ambiance plus dramatique. Toujours centré sur les œuvres, il joue des ombres des sculptures pour en faire une présence de plus dans l'espace, tout en assurant l'équilibre entre le confort de visite et leur conservation.
+Réalisme animal. Au XIXe siècle, l'animal devient un sujet à part entière : le [musée Courbet](https://musee-courbet.fr/) consacre [une exposition](https://musee-courbet.fr/exposition/realisme-animal/) à cette révolution artistique. Pour la deuxième année, j'accompagne la scénographie de [FandD](https://www.instagram.com/fanddstudio/). L'éclairage épouse une fois encore le récit et le parcours de l'exposition : d'abord un intérieur bourgeois, puis des salles plus scénographiques et contrastées, ailleurs une ambiance plus dramatique. Toujours centré sur les œuvres, il joue des ombres des sculptures pour en faire une présence de plus dans l'espace, tout en assurant l'équilibre entre le confort de visite et leur conservation.
 
 Commissariat : Benjamin Foudral, Thierry Laugée et&nbsp;Olivier&nbsp;Vayron
 Équipe musée : Camille Cios, Lonnie Baverel
@@ -33,7 +33,7 @@ Graphisme : [Nicolas Turki Duchesnay](https://www.instagram.com/nclstd/)
 
 ## en
 
-ANIMAL REALISM. In the 19th century, animals became a subject in their own right: the [musée Courbet](https://musee-courbet.fr/) devotes [an exhibition](https://musee-courbet.fr/exposition/realisme-animal/) to this artistic revolution. For the second year, I worked alongside [FandD](https://www.instagram.com/fanddstudio/)'s scenography. Once again, the lighting follows the exhibition's narrative and route: first a bourgeois interior, then more scenographic, contrasted rooms, and elsewhere a more dramatic atmosphere. Always focused on the works, it plays with the sculptures' shadows to make them one more presence in the space, while balancing visitor comfort with the works' preservation.
+Animal Realism. In the 19th century, animals became a subject in their own right: the [musée Courbet](https://musee-courbet.fr/) devotes [an exhibition](https://musee-courbet.fr/exposition/realisme-animal/) to this artistic revolution. For the second year, I worked alongside [FandD](https://www.instagram.com/fanddstudio/)'s scenography. Once again, the lighting follows the exhibition's narrative and route: first a bourgeois interior, then more scenographic, contrasted rooms, and elsewhere a more dramatic atmosphere. Always focused on the works, it plays with the sculptures' shadows to make them one more presence in the space, while balancing visitor comfort with the works' preservation.
 
 Curators: Benjamin Foudral, Thierry Laugée and&nbsp;Olivier&nbsp;Vayron
 Museum team: Camille Cios, Lonnie Baverel
