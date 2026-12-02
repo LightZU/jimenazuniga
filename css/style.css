@@ -661,6 +661,18 @@ h1.libelle {
   object-position: 50% 50%;
 }
 
+/* Photo toujours entière : jamais plus haute que l'écran. Si elle l'est,
+   elle se réduit sans recadrage (contain), calée du côté de son ancrage. */
+.visuel:not(.visuel--plein) {
+  max-height: 100vh;
+  object-fit: contain;
+  object-position: right top;
+}
+
+.page-projet--projet .visuel:not(.visuel--plein) {
+  object-position: left top;
+}
+
 /* 6. Points de rupture --------------------------------------------------- */
 
 /* Grands écrans */

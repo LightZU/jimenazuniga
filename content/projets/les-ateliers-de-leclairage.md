@@ -13,7 +13,7 @@ images:
   - les-ateliers-de-leclairage-02.jpg | 5
   - les-ateliers-de-leclairage-03.jpg | 5
   - les-ateliers-de-leclairage-conception-lumiere-chalet-suisse-01.jpg | 7
-  - les-ateliers-de-leclairage-conception-lumiere-chalet-suisse-02.jpg | 6 | plein
+  - les-ateliers-de-leclairage-conception-lumiere-chalet-suisse-02.jpg | 7
   - les-ateliers-de-leclairage-conception-lumiere-chalet-suisse-03.jpg | 5
   - les-ateliers-de-leclairage-mise-en-lumiere-abbaye-lerins-01.jpg | 5
   - les-ateliers-de-leclairage-mise-en-lumiere-abbaye-lerins-02.jpg | 5
