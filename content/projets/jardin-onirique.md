@@ -1,15 +1,14 @@
 ---
 titre: Jardin Onirique
-rubrique: projets
-ordre: 11
-accueil: Jardin Onirique, 2014
+detail: Fête des Lumières, Lyon, 2014
+domaine: objets
+liste: non
+annee: 2014
 apercu: jardin-onirique-apercu.jpg
-apercu_position: centre-gauche
-suivant: pedalo-dynamo
-suivant_libelle: projet
+suivant: micro-architecture-lumiere
 images:
-  - jardin-onirique-01.jpg | 7
-  - jardin-onirique-02.jpg | 6 | plein
+  - jardin-onirique-01.jpg
+  - jardin-onirique-02.jpg
 ---
 
 ## fr
@@ -19,6 +18,16 @@ Jardin Onirique est une installation lumière réalisée dans le cadre des Fête
 ## en
 
 Jardin Onirique is a light installation created for the Fête des Lumières in Lyon in 2014. It is the result of a workshop between students from the Leipzig school of architecture, the Wismar school and the IAE Lyon. A lighting atmosphere suggests the softness of a dream which, from time to time - thanks to DMX programming - becomes jerky and psychedelic. When the dream is steeped in revolution: coloured yet contrasting lights raise the paradox and the balance of these two subjects.
+
+## faits fr
+
+- Cadre : Fête des Lumières de Lyon
+- Année : 2014
+
+## faits en
+
+- Event: Fête des Lumières, Lyon
+- Year: 2014
 
 ## photos fr
 

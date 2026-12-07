@@ -1,15 +1,16 @@
 ---
 titre: Nuit de la Poésie
-rubrique: events
-ordre: 1
-accueil: Nuit de la Poésie
+detail: atelier, Arles, 2023
+detail_en: workshop, Arles, 2023
+domaine: ateliers
+ordre: 20
+annee: 2023
 apercu: nuit-de-la-poesie-apercu.jpg
-apercu_position: haut-droite
 images:
-  - nuit-de-la-poesie-01.jpg | 6 | plein
-  - nuit-de-la-poesie-02.jpg | 5
-  - nuit-de-la-poesie-03.jpg | 5
-  - nuit-de-la-poesie-04.jpg | 6 | plein
+  - nuit-de-la-poesie-01.jpg
+  - nuit-de-la-poesie-02.jpg
+  - nuit-de-la-poesie-03.jpg
+  - nuit-de-la-poesie-04.jpg
 ---
 
 ## fr
@@ -19,6 +20,18 @@ Nuit de la Poésie, deuxième édition du Festival à Arles. L'association [CLSF
 ## en
 
 Nuit de la Poésie, second edition of the festival in Arles. The [CLSF](https://www.facebook.com/Arlesnuitdelapoesie/?locale=fr_FR) association, with the support of the [ACE](https://www.ace-fr.org/), brings together a team of volunteers to help the residents of the neighbourhood create "home-made" lighting atmospheres to host their performances, stories and poems.
+
+## faits fr
+
+- Lieu : Arles
+- Année : 2023
+- Avec : l'association CLSF et l'ACE
+
+## faits en
+
+- Location: Arles
+- Year: 2023
+- With: the CLSF association and the ACE
 
 ## photos fr
 

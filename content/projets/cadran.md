@@ -1,34 +1,46 @@
 ---
 titre: Cadran
-rubrique: projets
-ordre: 6
-accueil: Cadran, 2020
+detail: objet lumineux en granit, 2020, avec Victor Mauro
+detail_en: granite light object, 2020, with Victor Mauro
+domaine: objets
+ordre: 8
+une: oui
+annee: 2020
 apercu: cadran-luminaire-granit-sidobre-apercu.jpg
-apercu_position: haut-gauche
-suivant: luna
-suivant_libelle: projet
 auteurs: Jimena Zúñiga, Victor Mauro
 images:
-  - cadran-01.jpg | 6
-  - cadran-02.jpg | 6
-  - cadran-03.jpg | 7
-  - cadran-04.jpg | 6 | plein
-  - cadran-05.jpg | 5
+  - cadran-01.jpg
+  - cadran-02.jpg
+  - cadran-03.jpg
+  - cadran-04.jpg
+  - cadran-05.jpg
 ---
 
 ## fr
 
-Cadran est un objet lumineux en granit du Sidobre qui s'inspire des cadrans solaires. Il remplace la lumière du soleil par une lumière artificielle laquelle, grâce à une fine tige, génère une ombre projetée. Luminaire et horloge, Cadran appelle à une relecture du temps. Seule une aiguille est révélée. Le temps passe mais l'angoisse d'être à la minute près n'existe pas. Un système mécanique et électronique permet à l'ombre de tourner subtilement selon les heures dans la journée. En collaboration avec [Victor Mauro](https://cavafairedubruit.fr/cadran). Réalisé avec les ateliers de Vabre, Benjamin Troupel, Michel Attal et iGuzzini.
-
-[voir la vidéo](https://vimeo.com/458698606)
-[presse](https://www.ladepeche.fr/2020/09/08/le-granit-du-sidobre-montre-un-autre-visage-a-la-paris-design-week-9056320.php)
+Cadran est un objet lumineux en granit du Sidobre qui s'inspire des cadrans solaires. Il remplace la lumière du soleil par une lumière artificielle laquelle, grâce à une fine tige, génère une ombre projetée. Luminaire et horloge, Cadran appelle à une relecture du temps. Seule une aiguille est révélée. Le temps passe mais l'angoisse d'être à la minute près n'existe pas. Un système mécanique et électronique permet à l'ombre de tourner subtilement selon les heures dans la journée.
 
 ## en
 
-Cadran is a luminous object in Sidobre granite inspired by sundials. It replaces sunlight with artificial light which, thanks to a thin rod, casts a shadow. Both lamp and clock, Cadran invites us to rethink time. Only one hand is revealed. Time passes, but the anxiety of being on time to the minute disappears. A mechanical and electronic system lets the shadow turn subtly with the hours of the day. In collaboration with [Victor Mauro](https://cavafairedubruit.fr/cadran). Made with the Vabre workshops, Benjamin Troupel, Michel Attal and iGuzzini.
+Cadran is a luminous object in Sidobre granite inspired by sundials. It replaces sunlight with artificial light which, thanks to a thin rod, casts a shadow. Both lamp and clock, Cadran invites us to rethink time. Only one hand is revealed. Time passes, but the anxiety of being on time to the minute disappears. A mechanical and electronic system lets the shadow turn subtly with the hours of the day.
 
-[watch the video](https://vimeo.com/458698606)
-[press](https://www.ladepeche.fr/2020/09/08/le-granit-du-sidobre-montre-un-autre-visage-a-la-paris-design-week-9056320.php)
+## faits fr
+
+- Objet : luminaire et horloge en granit du Sidobre
+- Année : 2020
+- Conception : Jimena Zúñiga et [Victor Mauro](https://cavafairedubruit.fr/cadran)
+- Réalisation : ateliers de Vabre, Benjamin Troupel, Michel Attal, iGuzzini
+- Vidéo : [voir la vidéo](https://vimeo.com/458698606)
+- Presse : [La Dépêche, 8 septembre 2020](https://www.ladepeche.fr/2020/09/08/le-granit-du-sidobre-montre-un-autre-visage-a-la-paris-design-week-9056320.php)
+
+## faits en
+
+- Object: lamp and clock in Sidobre granite
+- Year: 2020
+- Design: Jimena Zúñiga and [Victor Mauro](https://cavafairedubruit.fr/cadran)
+- Made with: Vabre workshops, Benjamin Troupel, Michel Attal, iGuzzini
+- Video: [watch the video](https://vimeo.com/458698606)
+- Press: [La Dépêche, 8 September 2020](https://www.ladepeche.fr/2020/09/08/le-granit-du-sidobre-montre-un-autre-visage-a-la-paris-design-week-9056320.php)
 
 ## photos fr
 

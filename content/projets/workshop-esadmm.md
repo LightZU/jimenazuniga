@@ -1,20 +1,20 @@
 ---
 titre: Workshop à l'ESADMM
 titre_en: Workshop at ESADMM
-rubrique: events
-ordre: 2
-accueil: Workshop à l'ESADMM
-accueil_en: Workshop at ESADMM
+detail: atelier, Marseille, 2022
+detail_en: workshop, Marseille, 2022
+domaine: ateliers
+ordre: 21
+annee: 2022
 apercu: workshop-esadmm-apercu.jpg
-apercu_position: centre-droite
 images:
-  - workshop-esadmm-01.jpg | 6 | plein
-  - workshop-esadmm-02.jpg | 5
-  - workshop-esadmm-03.jpg | 7
-  - workshop-esadmm-04.jpg | 5
-  - workshop-esadmm-05.jpg | 7
-  - workshop-esadmm-06.jpg | 5
-  - workshop-esadmm-07.jpg | 6 | plein
+  - workshop-esadmm-01.jpg
+  - workshop-esadmm-02.jpg
+  - workshop-esadmm-03.jpg
+  - workshop-esadmm-04.jpg
+  - workshop-esadmm-05.jpg
+  - workshop-esadmm-06.jpg
+  - workshop-esadmm-07.jpg
 ---
 
 ## fr
@@ -24,6 +24,18 @@ Workshop à l'[ESADMM](http://esadmm.fr/), grâce à l'organisation de [Radiance
 ## en
 
 Workshop at [ESADMM](http://esadmm.fr/), organised by [Radiance35](https://www.radiance35.eu/fr/) with the support of the [ACE](https://www.ace-fr.org/). A 4-hour workshop to share an experience of light, material and space with the students. After working on a concept, then handling the different light sources, each group of students proposes a lighting scenography in a space of their own choice in the school garden.
+
+## faits fr
+
+- Lieu : ESADMM, Marseille
+- Année : 2022
+- Avec : Radiance35 et l'ACE
+
+## faits en
+
+- Location: ESADMM, Marseille
+- Year: 2022
+- With: Radiance35 and the ACE
 
 ## photos fr
 

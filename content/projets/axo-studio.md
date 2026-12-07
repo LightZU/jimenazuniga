@@ -1,14 +1,11 @@
 ---
 titre: Ax'o Studio
-rubrique: collaborations
-ordre: 4
-accueil: Ax’o studio, 2018
+detail: réglages lumière, Galeries Lafayette, depuis 2018
+detail_en: lighting focusing, Galeries Lafayette, since 2018
+liste: non
 apercu: axo-studio-apercu.jpg
-apercu_position: centre-droite
-suivant: aura-studio
-suivant_libelle: agence
 images:
-  - axo-studio-01.jpg | 7
+  - axo-studio-01.jpg
 ---
 
 ## fr

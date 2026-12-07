@@ -1,18 +1,19 @@
 ---
-titre: pLuz
-rubrique: collaborations
-ordre: 7
-accueil: pLuz, 2016
+titre: Arcoiris
+detail: Bogotá, 2016, avec pLuz
+detail_en: Bogotá, 2016, with pLuz
+domaine: espace-public
+ordre: 17
+annee: 2016
+agence: pLuz
 apercu: pluz-apercu.jpg
-apercu_position: centre-droite
-suivant: voyons-voir
-suivant_libelle: agence
+anciennes_pages: pluz
 images:
-  - pluz-01.jpg | 7
-  - pluz-02.jpg | 6
-  - pluz-03.jpg | 6 | plein
-  - pluz-04.jpg | 7
-  - pluz-05.jpg | 7
+  - pluz-01.jpg
+  - pluz-02.jpg
+  - pluz-03.jpg
+  - pluz-04.jpg
+  - pluz-05.jpg
 ---
 
 ## fr
@@ -22,6 +23,20 @@ pLuz, agence de conception lumière à Medellín, s'intéresse à l'éclairage s
 ## en
 
 pLuz, a lighting design agency in Medellín, focuses on social lighting. At its heart is a methodology of consultation that involves the residents of the neighbourhoods concerned in the creative process, raising their awareness of urban space and of the lighting of their city. In 2016 I worked alongside Raphael Girouard on the Quebrada Chiguaza in Bogotá. The ARCOIRIS project is the result of 2 months of collaboration, exchanges with the residents, night walks, on-site workshops and a genuine reflection on combining design and social identity.
+
+## faits fr
+
+- Lieu : Quebrada Chiguaza, Bogotá
+- Année : 2016
+- Conception lumière : pLuz
+- Mon rôle : ??à préciser??
+
+## faits en
+
+- Location: Quebrada Chiguaza, Bogotá
+- Year: 2016
+- Lighting design: pLuz
+- My role: ??to be confirmed??
 
 ## photos fr
 

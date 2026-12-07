@@ -1,40 +1,53 @@
 ---
 titre: Paysages de marche
-rubrique: projets
+detail: musée Courbet, Ornans, 2025
+domaine: expositions
 ordre: 3
-accueil: Paysages de marche, 2025
+une: oui
+annee: 2025
 apercu: paysages-de-marche-eclairage-musee-courbet-2025-apercu.jpg
-apercu_position: centre-gauche
-suivant: enso-variations
-suivant_libelle: projet
-texte_mobile_plein_ecran: oui
 auteurs: Benjamin Foudral, Pierre Wat
 avec: Jimena Zúñiga
+description: Paysages de marche. Le musée Courbet propose une exposition inspirée d’une citation du peintre Pierre-Henri de Valenciennes en 1799 : « L’artiste doit voyager…
 images:
-  - paysages-de-marche-eclairage-musee-courbet-2025-01.jpg | 6 | plein
-  - paysages-de-marche-eclairage-musee-courbet-2025-02.jpg | 5
-  - paysages-de-marche-eclairage-musee-courbet-2025-03.jpg | 6 | plein
-  - paysages-de-marche-eclairage-musee-courbet-2025-04.jpg | 5
-  - paysages-de-marche-eclairage-musee-courbet-2025-05.jpg | 6 | plein
+  - paysages-de-marche-eclairage-musee-courbet-2025-01.jpg
+  - paysages-de-marche-eclairage-musee-courbet-2025-02.jpg
+  - paysages-de-marche-eclairage-musee-courbet-2025-03.jpg
+  - paysages-de-marche-eclairage-musee-courbet-2025-04.jpg
+  - paysages-de-marche-eclairage-musee-courbet-2025-05.jpg
 ---
 
 ## fr
 
-Paysages de marche. Le [musée Courbet](https://musee-courbet.fr/) propose une exposition inspirée d’une citation du peintre Pierre-Henri de Valenciennes en 1799&nbsp;: «&nbsp;[L’artiste doit voyager à pied](https://musee-courbet.fr/exposition/paysages-de-marche/)&nbsp;». Dans la scénographie de [FandD](https://www.instagram.com/fanddstudio/), le projet éclairage accompagne la marche du visiteur. Le parcours passe d’ambiances sombres à des espaces plus clairs, au fil de chemins tantôt en pente, tantôt plus lisses. L’éclairage reste sobre, et renforce en chaque salle l’atmosphère en accord avec le récit de l’exposition. Il se concentre sur les œuvres et cherche le juste équilibre entre le confort visuel du public et la préservation de celles-ci.
-
-Commissariat : Benjamin Foudral et&nbsp;Pierre&nbsp;Wat
-Équipe musée : Camille Cios, Lonnie Baverel
-Graphisme : [Nicolas Turki Duchesnay](https://www.instagram.com/nclstd/)
-Assistance technique : Nicolas Nivet
+Le [musée Courbet](https://musee-courbet.fr/) propose une exposition inspirée d’une citation du peintre Pierre-Henri de Valenciennes en 1799&nbsp;: «&nbsp;[L’artiste doit voyager à pied](https://musee-courbet.fr/exposition/paysages-de-marche/)&nbsp;». Dans la scénographie de [FandD](https://www.instagram.com/fanddstudio/), le projet éclairage accompagne la marche du visiteur. Le parcours passe d’ambiances sombres à des espaces plus clairs, au fil de chemins tantôt en pente, tantôt plus lisses. L’éclairage reste sobre, et renforce en chaque salle l’atmosphère en accord avec le récit de l’exposition. Il se concentre sur les œuvres et cherche le juste équilibre entre le confort visuel du public et la préservation de celles-ci.
 
 ## en
 
 Paysages de marche (Walking Landscapes). The [musée Courbet](https://musee-courbet.fr/) presents an exhibition inspired by a quotation from the painter Pierre-Henri de Valenciennes in 1799: “[The artist must travel on foot](https://musee-courbet.fr/exposition/paysages-de-marche/)”. Within [FandD](https://www.instagram.com/fanddstudio/)’s scenography, the lighting design follows the visitor’s walk. The route moves from dark atmospheres to brighter spaces, along paths that are sometimes sloped, sometimes smoother. The lighting remains restrained, and in each room enhances an atmosphere in keeping with the exhibition’s narrative. It focuses on the works and seeks the right balance between visual comfort for visitors and their preservation.
 
-Curators: Benjamin Foudral and&nbsp;Pierre&nbsp;Wat
-Museum team: Camille Cios, Lonnie Baverel
-Graphic design: [Nicolas Turki Duchesnay](https://www.instagram.com/nclstd/)
-Technical assistance: Nicolas Nivet
+## faits fr
+
+- Lieu : musée Courbet, Ornans
+- Année : 2025
+- Scénographie : FandD
+- Conception lumière : Jimena Zúñiga
+- Mon rôle : ??à préciser??
+- Commissariat : Benjamin Foudral, Pierre Wat
+- Équipe musée : Camille Cios, Lonnie Baverel
+- Graphisme : [Nicolas Turki Duchesnay](https://www.instagram.com/nclstd/)
+- Assistance technique : Nicolas Nivet
+
+## faits en
+
+- Location: musée Courbet, Ornans
+- Year: 2025
+- Exhibition design: FandD
+- Lighting design: Jimena Zúñiga
+- My role: ??to be confirmed??
+- Curators: Benjamin Foudral, Pierre Wat
+- Museum team: Camille Cios, Lonnie Baverel
+- Graphic design: [Nicolas Turki Duchesnay](https://www.instagram.com/nclstd/)
+- Technical assistance: Nicolas Nivet
 
 ## photos fr
 

@@ -1,17 +1,17 @@
 ---
-titre: Scène Publique
-rubrique: collaborations
-ordre: 2
-accueil: Scène Publique, 2019-2024
+titre: ZAC du Moulon
+detail: Saclay, 2019–2024, avec Scène Publique
+detail_en: Saclay, 2019–2024, with Scène Publique
+domaine: espace-public
+ordre: 10
+agence: Scène Publique
 apercu: scene-publique-01.jpg
-apercu_position: haut-droite
-suivant: les-ateliers-de-leclairage
-suivant_libelle: agence
+anciennes_pages: scene-publique
 images:
-  - scene-publique-eclairage-zac-moulon-saclay-01.jpg | 7
-  - scene-publique-eclairage-zac-moulon-saclay-02.jpg | 5
-  - scene-publique-eclairage-zac-moulon-saclay-03.jpg | 7
-  - scene-publique-eclairage-zac-moulon-saclay-04.jpg | 5
+  - scene-publique-eclairage-zac-moulon-saclay-01.jpg
+  - scene-publique-eclairage-zac-moulon-saclay-02.jpg
+  - scene-publique-eclairage-zac-moulon-saclay-03.jpg
+  - scene-publique-eclairage-zac-moulon-saclay-04.jpg
 ---
 
 ## fr
@@ -22,8 +22,21 @@ Scène Publique est une agence de scénographie et de conception lumière situé
 
 Scène publique is a scenography and lighting design agency based in Paris and Marseille. Alongside Agathe Argod, I take part in managing the ZAC du Moulon project in Saclay. Since 2019, a new adventure in outdoor lighting and public space has begun: new methodologies to give users access to quality outdoor lighting and lively public spaces.
 
-## photos fr
+## faits fr
 
+- Lieu : Saclay
+- Années : 2019–2024
+- Conception lumière : Scène Publique
+- Mon rôle : ??à préciser??
+
+## faits en
+
+- Location: Saclay
+- Years: 2019–2024
+- Lighting design: Scène Publique
+- My role: ??to be confirmed??
+
+## photos fr
 
 - scene-publique-eclairage-zac-moulon-saclay-01.jpg : ZAC du Moulon à Saclay, éclairage de l'espace public avec Scène Publique : rue piétonne la nuit, mâts d'éclairage, vitrines et sol mouillé
 - scene-publique-eclairage-zac-moulon-saclay-02.jpg : ZAC du Moulon, Saclay : réglage des projecteurs d'un mât d'éclairage depuis une nacelle, la nuit

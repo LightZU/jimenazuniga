@@ -1,25 +1,36 @@
 ---
 titre: Narcisse & Écho
-rubrique: projets
-ordre: 9
-accueil: Narcisse & Écho, 2018
+detail: 2018, avec Victor Mauro
+detail_en: 2018, with Victor Mauro
+domaine: objets
+ordre: 19
+annee: 2018
 apercu: narcisse-echo-apercu.jpg
-apercu_position: centre-gauche
-suivant: outillage-vernissage
-suivant_libelle: projet
 auteurs: Jimena Zúñiga, Victor Mauro
 images:
-  - narcisse-echo-01.jpg | 7
-  - narcisse-echo-02.jpg | 6
+  - narcisse-echo-01.jpg
+  - narcisse-echo-02.jpg
 ---
 
 ## fr
 
-Narcisse & Écho est un projet inspiré par le mythe grec. Nous avons imaginé un espace de contemplation où le son et la lumière sont les protagonistes. Un lieu de contemplation aux reflets chatoyants qui, faisant appel à nos sens, nous amène vers de nouvelles perceptions. L’esprit de ces deux entités est réinjecté dans la chambre à travers les éléments de mobilier : un portique miroitant et une assise à l’acoustique spéciale. En collaboration avec [Victor Mauro](https://cavafairedubruit.fr/).
+Narcisse & Écho est un projet inspiré par le mythe grec. Nous avons imaginé un espace de contemplation où le son et la lumière sont les protagonistes. Un lieu de contemplation aux reflets chatoyants qui, faisant appel à nos sens, nous amène vers de nouvelles perceptions. L’esprit de ces deux entités est réinjecté dans la chambre à travers les éléments de mobilier : un portique miroitant et une assise à l’acoustique spéciale.
 
 ## en
 
-Narcisse & Écho is a project inspired by the Greek myth. We imagined a space of contemplation where sound and light are the protagonists. A place of contemplation with shimmering reflections which, appealing to our senses, leads us towards new perceptions. The spirit of these two figures is brought back into the room through the furniture: a mirrored portico and a seat with special acoustics. In collaboration with [Victor Mauro](https://cavafairedubruit.fr/).
+Narcisse & Écho is a project inspired by the Greek myth. We imagined a space of contemplation where sound and light are the protagonists. A place of contemplation with shimmering reflections which, appealing to our senses, leads us towards new perceptions. The spirit of these two figures is brought back into the room through the furniture: a mirrored portico and a seat with special acoustics.
+
+## faits fr
+
+- Projet : espace de contemplation, son et lumière
+- Année : 2018
+- Conception : Jimena Zúñiga et [Victor Mauro](https://cavafairedubruit.fr/)
+
+## faits en
+
+- Project: contemplation space, sound and light
+- Year: 2018
+- Design: Jimena Zúñiga and [Victor Mauro](https://cavafairedubruit.fr/)
 
 ## photos fr
 

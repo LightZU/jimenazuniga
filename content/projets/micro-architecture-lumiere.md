@@ -1,15 +1,15 @@
 ---
 titre: Micro-architecture lumière
-rubrique: projets
-ordre: 12
-accueil: Micro-architecture lumière, 2012
+detail: installation éphémère, 2012
+detail_en: temporary installation, 2012
+domaine: objets
+liste: non
+annee: 2012
 apercu: micro-architecture-lumiere-apercu.jpg
-apercu_position: bas-gauche
 suivant: jardin-onirique
-suivant_libelle: projet
 images:
-  - micro-architecture-lumiere-01.jpg | 7
-  - micro-architecture-lumiere-02.jpg | 5 | plein
+  - micro-architecture-lumiere-01.jpg
+  - micro-architecture-lumiere-02.jpg
 ---
 
 ## fr
@@ -19,6 +19,14 @@ Cette micro-architecture lumière est un travail, en équipe, résultant d'une r
 ## en
 
 This light micro-architecture is a team project resulting from plastic research for an ephemeral installation. A diffuse glow inside invites us to enter this "cocoon". Backlighting reveals the graphic forms of the structure. A warm light reinforces the installation's sense of refuge and seeks to welcome us gently.
+
+## faits fr
+
+- Année : 2012
+
+## faits en
+
+- Year: 2012
 
 ## photos fr
 

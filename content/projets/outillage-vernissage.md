@@ -1,19 +1,17 @@
 ---
 titre: Outillage Vernissage
-rubrique: projets
-ordre: 8
-accueil: Outillage Vernissage, 2018
+detail: Paris Design Week, 2018
+domaine: objets
+ordre: 15
+annee: 2018
 apercu: outillage-vernissage-apercu.jpg
-apercu_position: haut-gauche
-suivant: disruptive-rain
-suivant_libelle: projet
 auteurs: Céline Pelcé
 avec: Jimena Zúñiga
 images:
-  - outillage-vernissage-01.jpg | 7 | plein
-  - outillage-vernissage-02.jpg | 6
-  - outillage-vernissage-03.jpg | 7
-  - outillage-vernissage-04.jpg | 6
+  - outillage-vernissage-01.jpg
+  - outillage-vernissage-02.jpg
+  - outillage-vernissage-03.jpg
+  - outillage-vernissage-04.jpg
 ---
 
 ## fr
@@ -23,6 +21,18 @@ Outillage Vernissage de [Céline Pelcé](https://www.celinepelce.fr/) dans le ca
 ## en
 
 Outillage Vernissage by [Céline Pelcé](https://www.celinepelce.fr/) as part of Paris Design Week 2018. A lighting design favouring warm tones to accompany and welcome the guests in this culinary experience. The food, its colours, its textures and the materials that go with it create a play of light, reflections and shine that stimulates our senses during the tasting.
+
+## faits fr
+
+- Cadre : Paris Design Week 2018
+- Création : Céline Pelcé
+- Mise en lumière : Jimena Zúñiga
+
+## faits en
+
+- Event: Paris Design Week 2018
+- Created by: Céline Pelcé
+- Lighting: Jimena Zúñiga
 
 ## photos fr
 
