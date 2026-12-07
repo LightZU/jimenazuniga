@@ -1,18 +1,30 @@
 /* ==========================================================================
-   Jimena Zúñiga — feuille de style unique du site
+   Jimena Zúñiga — feuille de style unique du site (version B4, décembre 2026)
    --------------------------------------------------------------------------
-   Remplace webflow.css, normalize.css et jimenazuniga.webflow.css.
    Organisation :
      1. Police et variables (couleurs, tailles de texte, décalages)
-     2. Base (html, body, images)
-     3. Éléments communs (libellés, liens de texte)
-     4. Accueil : fond, rond central, panneaux, sélecteur de langue, aperçus
-     5. Pages projet : fiche texte, liens back / suivant, diaporama, visuels
-     6. Points de rupture : ≥1280px, ≤991px, ≤767px, ≤479px (mobile)
+     2. Base (html, body, liens, images)
+     3. Éléments communs (libellés, lignes de liste, liens de texte, repères)
+     4. Accueil : fond, rond central, huit points, panneaux, aperçus
+     5. Pages intérieures : fr/en, ligne basse, tous les projets, page projet
+     6. Points de rupture : ≤991px, ≤699px (téléphone), écran bas
+   Les règles de la version B4 :
+     - Trois couleurs : bleu, orange, blanc. Orange : tout ce qui est écrit.
+       Bleu : ce qui est sous le pointeur, ce qui est actif (langue, filtre) et
+       les liens à l'intérieur d'un texte. Le survol ne va que de l'orange vers
+       le bleu ; ce qui est déjà bleu reçoit un soulignement bleu, seul
+       soulignement du site.
+     - Deux tailles : la grande (32, 24, 20 px) pour ce qui se lit, la petite
+       (17, 16, 15 px) pour les renseignements.
+     - Rien ne fond, rien ne glisse : tout change sur place. Seul le halo s'anime.
+     - Des points fixes, aucun retrait : les mots et les photos touchent les bords.
    Les états sont des classes ajoutées par js/site.js :
-     body.mode-blanc   fond blanc après le premier survol (accueil)
-     body.jimena-ouverte  texte « Jimena » ouvert (masque contact et news)
-     .est-ouvert / .est-ferme  panneau ouvert / refermé
+     body.mode-blanc     écran allumé : fond blanc, mots orange (accueil)
+     body.liste-ouverte  une liste est ouverte : le halo s'atténue (accueil)
+     .est-ouvert         panneau ouvert
+     .est-visible        aperçu affiché
+     .est-active         photo affichée (page projet)
+     .filtre / .dans     un domaine est choisi / projet de ce domaine (tous les projets)
    ========================================================================== */
 
 /* 1. Police et variables ------------------------------------------------- */
@@ -22,6 +34,7 @@
   src: url('../fonts/Graphik-Regular.otf') format('opentype');
   font-weight: 400;
   font-style: normal;
+  font-display: swap;
 }
 
 :root {
@@ -29,13 +42,23 @@
   --bleu: #0093d4;
   --blanc: #fff;
 
-  /* Taille du texte (libellés, listes, descriptions) */
+  /* La grande taille : les mots, l'accroche, le texte d'un projet */
   --taille: 32px;
   --interligne: 38.5px;
 
-  /* Décalages optiques pour coller le texte aux bords haut et bas de l'écran */
+  /* La petite taille : lieux, dates, crédits */
+  --petit: 17px;
+
+  /* Décalages optiques pour coller le texte aux bords de l'écran (réglés pour Graphik :
+     la ligne de base à 4 ou 5 px du bas, pour ne pas couper les jambages de « projet suivant ») */
   --decalage-haut: -5px;
-  --decalage-bas: -9px;
+  --decalage-bas: -5px;
+  --decalage-cote: -3px;
+
+  /* Largeur des listes de l'accueil : le tiers central */
+  --liste: max(33.333%, 450px);
+
+  color-scheme: light;
 }
 
 /* 2. Base ---------------------------------------------------------------- */
@@ -51,108 +74,168 @@ html {
 }
 
 body {
-  height: 100vh;
-  min-height: 100%;
-  margin: 0;
-  overflow: auto;
-  background-color: var(--blanc);
-  color: #333;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  line-height: 20px;
-}
-
-img {
-  max-width: 100%;
-  vertical-align: middle;
-  display: inline-block;
-}
-
-::selection {
-  color: #fff6fc;
-  background: var(--blanc);
-}
-
-/* 3. Éléments communs ---------------------------------------------------- */
-
-/* Libellé : les mots en grand (projets, contact, back…) */
-.libelle {
   position: relative;
-  z-index: 15;
-  color: var(--blanc);
-  font-family: Graphik, sans-serif;
-  font-size: var(--taille);
-  line-height: var(--interligne);
-  text-decoration: none;
-}
-
-/* Titre principal de la page (h1, pour le référencement) : même rendu qu'un libellé */
-h1.libelle {
+  height: 100vh;
+  height: 100dvh;
   margin: 0;
+  overflow: hidden;
+  background-color: var(--blanc);
+  color: var(--orange);
+  font-family: Graphik, 'Helvetica Neue', Arial, sans-serif;
+  font-size: var(--petit);
   font-weight: 400;
+  line-height: 1.32;
 }
 
-.libelle > a {
+a {
   color: inherit;
   text-decoration: none;
 }
 
-/* Contenu d'un panneau ou d'une fiche (masqué par défaut) */
-.contenu {
-  position: fixed;
-  z-index: 15;
-  display: none;
-  width: 33.33%;
-  color: var(--orange);
-  font-family: Graphik, sans-serif;
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+p,
+ol,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+
+ol {
+  list-style: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+::selection {
+  color: var(--blanc);
+  background: var(--bleu);
+}
+
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* 3. Éléments communs ---------------------------------------------------- */
+
+/* Libellé : les mots en grand (projets, contact, retour, titres…) */
+.libelle {
   font-size: var(--taille);
   font-weight: 400;
   line-height: var(--interligne);
 }
 
-/* Liens dans les textes : orange, bleu au survol */
-.lien-texte,
+/* Une ligne de liste : le nom en grand, la ligne de détail en petit */
 .lien-liste {
-  color: var(--orange);
-  font-weight: 400;
-  text-decoration: none;
+  display: block;
 }
 
-.lien-texte:hover,
-.lien-liste:hover {
+.nom {
+  display: block;
+  font-size: var(--taille);
+  line-height: var(--interligne);
+}
+
+.detail {
+  display: block;
+  margin-top: -3px;
+  font-size: var(--petit);
+  line-height: 1.32;
+}
+
+/* Le survol : de l'orange vers le bleu (jamais l'inverse) */
+@media (hover: hover) {
+  a:hover,
+  button:hover {
+    color: var(--bleu);
+  }
+}
+
+/* Liens à l'intérieur d'un texte : bleus, et ils le restent sous le pointeur */
+.lien-texte {
   color: var(--bleu);
 }
 
-/* Ordinateur et tablette : les liens dans les textes (bio, fiches projet, news)
-   sont signalés en bleu, comme sur mobile ; orange et soulignés au survol.
-   Les listes (projets, collaborations, events) et le contact restent orange. */
-@media screen and (min-width: 480px) {
-  .lien-texte {
-    color: var(--bleu);
-  }
-
-  .lien-texte:hover {
-    color: var(--orange);
+/* Ce qui est déjà bleu se souligne en bleu sous le pointeur : un petit repère,
+   et le seul soulignement du site (liens d'un texte, « tous les projets »,
+   projets du domaine choisi). */
+@media (hover: hover) {
+  .lien-texte:hover,
+  .mode-blanc .lien-liste--tous:hover,
+  .index__liste .dans a:hover .nom {
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 0.15em;
   }
+}
 
-  .lien-texte--orange-mobile,
-  .panneau--events .lien-texte {
-    color: var(--orange);
-  }
+/* Ce qui reste à préciser (« ??…?? » dans les fiches) : un astérisque */
+.a-preciser {
+  cursor: help;
+}
 
-  .lien-texte--orange-mobile:hover,
-  .panneau--events .lien-texte:hover {
-    color: var(--bleu);
-    text-decoration: none;
-  }
+.a-preciser::after {
+  content: "*";
+}
+
+/* Sélecteur de langue « fr/en » : en haut à droite sur toutes les pages,
+   posé sur la photo, sans fond. La langue active est en bleu. */
+.langues {
+  position: absolute;
+  top: var(--decalage-haut);
+  right: 0;
+  z-index: 25;
+  font-size: var(--taille);
+  line-height: var(--interligne);
+  white-space: nowrap;
+}
+
+.langues > .langue-active {
+  color: var(--bleu);
 }
 
 /* 4. Accueil ------------------------------------------------------------- */
 
-/* Fond bleu plein écran (blanc en mode blanc) */
+.accueil {
+  color: var(--blanc);
+  font-size: var(--taille);
+  line-height: var(--interligne);
+}
+
+.accueil.mode-blanc {
+  color: var(--orange);
+}
+
+/* Fond bleu plein écran (blanc en mode blanc) : aucun fondu */
 .fond-couleur {
   position: fixed;
   inset: 0;
@@ -164,57 +247,36 @@ h1.libelle {
   background-color: var(--blanc);
 }
 
-.mode-blanc .libelle {
-  color: var(--orange);
+/* Écran bleu : il ne contient que du bleu et du blanc, l'orange arrive avec la lumière */
+.accueil:not(.mode-blanc) a:hover,
+.accueil:not(.mode-blanc) button:hover,
+.accueil:not(.mode-blanc) .langue-active {
+  color: var(--blanc);
 }
 
-/* Rond central : boîte de hauteur nulle au milieu de l'écran,
-   l'image (un tiers de la largeur) déborde de part et d'autre. */
+/* Rond central : un tiers de la largeur. C'est l'interrupteur : un clic allume,
+   un clic éteint. Halo blanc sur l'écran bleu, halo bleu sur l'écran blanc ;
+   il ne change pas de couleur sous le pointeur. Sa taille suit le mot survolé. */
 .rond {
   position: fixed;
-  inset: 50% 33.33%;
+  top: 50%;
+  left: 33.333%;
   z-index: 10;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  cursor: default;
+  width: 33.333%;
+  border-radius: 50%;
+  transform: translateY(-50%) scale(var(--echelle, 1));
+  transition: transform 800ms ease-out;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.rond--halo {
-  cursor: pointer;
-}
-
-/* Halo blanc du mode bleu : orange au survol, apparaît en grandissant.
-   PNG à fond transparent (points blancs) : pas de carré de couleur autour du
-   rond, donc rien ne se voit quel que soit l'écran. Au survol, la version
-   orange (même trame) se superpose, centrée au même endroit. */
-.rond__halo {
-  position: relative;
-  z-index: 24;
+.rond > img {
   width: 100%;
-  max-width: 100%;
-  border: 0 solid transparent;
-  /* Ombre transparente (invisible) : conservée car elle donne à la trame le
-     même lissage qu'à l'origine pendant l'animation */
-  box-shadow: 0 -6px 3px 9px transparent;
-  cursor: pointer;
-  /* scale3d : même rendu (lissage de l'image tramée) que l'animation d'origine */
-  transform: scale3d(1, 1, 1);
+  max-width: none;
+}
+
+/* Halo blanc : il apparaît en grandissant (PNG tramé à fond transparent) */
+.rond__halo {
   animation: apparition-opacite 200ms ease, apparition-taille 800ms ease-out;
-}
-
-.rond__halo--survol {
-  position: absolute;
-  z-index: 25;
-  visibility: hidden;
-}
-
-.rond--halo:hover > .rond__halo {
-  visibility: hidden;
-}
-
-.rond--halo:hover > .rond__halo--survol {
-  visibility: visible;
 }
 
 @keyframes apparition-opacite {
@@ -225,16 +287,7 @@ h1.libelle {
   from { transform: scale3d(.3, .3, 1); }
 }
 
-/* Halo bleu du mode blanc : sa taille change selon le panneau survolé */
-.rond__bleu {
-  position: relative;
-  display: none;
-  width: 100%;
-  max-width: 100%;
-  cursor: default;
-  transition: transform 800ms ease-out;
-}
-
+.rond__bleu,
 .mode-blanc .rond__halo {
   display: none;
 }
@@ -243,362 +296,361 @@ h1.libelle {
   display: block;
 }
 
-/* Panneau ouvert : le libellé disparaît, le contenu apparaît */
-.panneau.est-ouvert > .libelle {
+/* Sous une liste ouverte, le halo s'atténue pour laisser lire les détails */
+.liste-ouverte .rond {
+  opacity: .3;
+}
+
+/* Les huit points */
+.panneau,
+.cote {
+  position: fixed;
+  z-index: 15;
+}
+
+/* Panneau : le mot laisse place à son contenu, au survol ou au toucher */
+.panneau > .libelle {
+  display: block;
+}
+
+.panneau > .contenu {
   display: none;
 }
 
-/* Panneau sans contenu (ex. news avec image seule) : le libellé reste affiché */
-.panneau.est-ouvert > .libelle:only-child {
-  display: block;
+.panneau.est-ouvert > .libelle {
+  display: none;
 }
 
 .panneau.est-ouvert > .contenu {
   display: block;
 }
 
-/* Jimena (haut gauche) */
+/* Nom et métier (haut gauche) ; ouvert : l'accroche, jusqu'au bord gauche du halo réduit */
 .panneau--jimena {
-  position: absolute;
-  inset: 0 auto auto 0;
-  z-index: 25;
+  top: var(--decalage-haut);
+  left: 0;
   max-width: 41.66%;
-  margin-top: var(--decalage-haut);
-  overflow: auto;
-  color: var(--orange);
-  font-family: Graphik, sans-serif;
-  font-size: 25px;
-  line-height: 30px;
-}
-
-.panneau--jimena > .libelle {
-  display: block;
 }
 
 .panneau--jimena > .contenu {
-  position: relative;
-  inset: 0 auto auto 0;
-  width: auto;
-  max-width: 100%;
-  margin-top: 0;
-  overflow: auto;
-  background-color: transparent;
+  text-wrap: pretty;
 }
 
-/* Quand le texte de Jimena est ouvert, il passe sur « contact » et « news » */
-.jimena-ouverte .panneau--contact > .libelle,
-.jimena-ouverte .panneau--news > .libelle {
-  display: none;
+/* Projets (haut centre) et ateliers et conférences (bas centre) : listes centrées */
+.panneau--projets,
+.panneau--ateliers {
+  left: 50%;
+  width: max-content;
+  max-width: var(--liste);
+  text-align: center;
+  transform: translateX(-50%);
 }
 
-/* Projets (haut centre) : liste centrée sous le milieu de l'écran */
 .panneau--projets {
-  position: fixed;
-  inset: 0 50% auto;
-  z-index: 30;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin-top: var(--decalage-haut);
+  top: var(--decalage-haut);
 }
 
-.panneau--projets > .contenu {
-  width: auto;
-  max-width: 50%;
-  text-align: center;
+.panneau--ateliers {
+  bottom: var(--decalage-bas);
 }
 
-/* Collaborations (bas centre) */
-.panneau--collaborations {
-  position: fixed;
-  inset: auto 50% 0;
-  z-index: 30;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  align-items: center;
-  margin-bottom: var(--decalage-bas);
+.panneau--projets.est-ouvert,
+.panneau--ateliers.est-ouvert {
+  width: var(--liste);
 }
 
-.panneau--collaborations > .contenu {
-  flex-direction: column;
-  justify-content: flex-end;
-  align-items: center;
-  width: auto;
-  max-width: 50%;
-  text-align: center;
+.panneau .lien-liste > .detail {
+  padding-bottom: .42em;
 }
 
-.panneau--collaborations.est-ouvert > .contenu {
-  display: flex;
+.panneau--ateliers .lien-liste:last-child > .detail,
+.panneau--en-cours .detail {
+  padding-bottom: .1em;
 }
 
-/* Contact (milieu gauche, libellé vertical) */
+/* (une liste ouverte finit par une ligne en petit : elle se pose sur le bord, sans décalage) */
+.panneau--ateliers.est-ouvert,
+.panneau--en-cours.est-ouvert {
+  bottom: 5px;
+}
+
+/* « tous les projets » n'est pas un projet : il est bleu, au repos comme sous le pointeur */
+.mode-blanc .lien-liste--tous {
+  color: var(--bleu);
+}
+
+/* À propos (milieu gauche) et instagram (milieu droite) : verticaux */
+.cote {
+  top: 50%;
+  writing-mode: vertical-rl;
+  white-space: nowrap;
+}
+
+.cote--gauche {
+  left: 0;
+  margin-left: var(--decalage-cote);
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.cote--droite {
+  right: 0;
+  margin-right: var(--decalage-cote);
+  transform: translateY(-50%);
+}
+
+/* En cours (bas gauche) */
+.panneau--en-cours {
+  bottom: var(--decalage-bas);
+  left: 0;
+  max-width: calc((100% - var(--liste)) / 2);
+}
+
+/* Contact (bas droite) */
 .panneau--contact {
-  position: fixed;
-  inset: 50% auto 50% 0;
-  z-index: 15;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  width: 33.33%;
-}
-
-.panneau--contact > .libelle {
-  margin-left: -47px;
-  transform: rotate(-90deg);
+  right: 0;
+  bottom: var(--decalage-bas);
+  text-align: right;
 }
 
 .panneau--contact > .contenu {
-  position: absolute;
-  width: auto;
-  max-width: 100%;
-  text-align: left;
+  white-space: nowrap;
 }
 
-/* Instagram (milieu droite, libellé vertical) */
-.instagram {
-  position: fixed;
-  inset: 50% 0 50% auto;
-  z-index: 15;
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  width: 33.33%;
-}
-
-.instagram > .libelle {
-  margin-right: -61px;
-  transform: rotate(90deg);
-}
-
-.mode-blanc .instagram > .libelle:hover {
-  color: var(--bleu);
-}
-
-/* News (bas gauche) */
-.panneau--news {
-  position: fixed;
-  inset: auto auto 0 0;
-  z-index: 25;
-  margin-bottom: var(--decalage-bas);
-}
-
-.panneau--news > .libelle {
+.panneau--contact > .contenu > a {
   display: block;
 }
 
-.panneau--news > .contenu {
-  inset: auto auto 0 0;
-  width: auto;
-  max-width: 33.33%;
-  margin-bottom: var(--decalage-bas);
-  background-color: var(--blanc);
-}
-
-/* Events (bas droite) */
-.panneau--events {
-  position: fixed;
-  inset: auto 0 0 auto;
-  z-index: 25;
-  margin-bottom: var(--decalage-bas);
-}
-
-.panneau--events > .libelle {
-  display: block;
-}
-
-.panneau--events > .contenu {
-  inset: auto 0 0 auto;
-  width: auto;
-  max-width: 33.33%;
-  margin-bottom: var(--decalage-bas);
-  background-color: var(--blanc);
-  text-align: right;
-}
-
-/* Sélecteur de langue « fr/en » (haut droite sur l'accueil).
-   Mode bleu : texte blanc. Mode blanc : langue active en bleu, l'autre en orange. */
-.langues {
-  position: fixed;
-  inset: 0 0 auto auto;
-  z-index: 25;
-  display: flex;
-  align-items: center;
-  margin-top: var(--decalage-haut);
-  color: var(--blanc);
-  font-family: Graphik, sans-serif;
-  font-size: var(--taille);
-  line-height: var(--interligne);
-  text-align: right;
-}
-
-.langues > a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.mode-blanc .langues,
-.page-projet .langues {
-  color: var(--orange);
-}
-
-.mode-blanc .langues > .langue-active,
-.page-projet .langues > .langue-active {
-  color: var(--bleu);
-}
-
-.mode-blanc .langues > a:last-child {
-  margin-left: -2px;
-}
-
-/* Aperçus : image affichée au survol d'un lien des listes (un tiers de l'écran) */
+/* Aperçus : image affichée au survol d'une ligne des listes, collée au bord,
+   sur un tiers de l'écran. Jamais recadrée : une vignette 3:2 ou la photo entière. */
 .apercu {
   position: fixed;
   z-index: 25;
   display: none;
-  width: 33.33%;
+  width: calc((100% - var(--liste)) / 2);
+  max-width: none;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
 }
 
 .apercu.est-visible {
-  display: inline-block;
-}
-
-.apercu--haut-gauche { inset: 0 auto auto 0; }
-.apercu--bas-gauche { inset: auto auto 0 0; }
-.apercu--haut-droite { inset: 0 0 auto auto; }
-.apercu--bas-droite { inset: auto 0 0 auto; }
-.apercu--centre-gauche { inset: 50% auto auto 0; transform: translateY(-50%); }
-.apercu--centre-droite { inset: 50% 0 auto auto; transform: translateY(-50%); }
-
-/* 5. Pages projet -------------------------------------------------------- */
-
-/* Fiche : titre + texte. Agence = texte à gauche ; projet/event = texte à droite.
-   Le texte est visible au départ ; après un survol il se replie sur son titre. */
-.fiche {
-  position: absolute;
-  inset: 0 auto auto 0;
-  z-index: 20;
-  min-width: 41.66%;
-  max-width: 41.66%;
-  min-height: 90vh;
-  margin-top: var(--decalage-haut);
-  padding-right: 9%;
-  overflow: auto;
-}
-
-.page-projet--projet .fiche {
-  inset: 0 0 auto auto;
-  min-height: 80vh;
-  padding-left: 9%;
-  padding-right: 0;
-  text-align: right;
-}
-
-.fiche > .libelle {
-  display: none;
-  color: var(--orange);
-}
-
-.fiche > .contenu {
-  position: relative;
-  left: 0;
   display: block;
-  width: auto;
-  max-width: 100%;
+}
+
+.apercu--haut-gauche { inset: 0 auto auto 0; object-position: left top; }
+.apercu--bas-gauche { inset: auto auto 0 0; object-position: left bottom; }
+.apercu--haut-droite { inset: 0 0 auto auto; object-position: right top; }
+.apercu--bas-droite { inset: auto 0 0 auto; object-position: right bottom; }
+.apercu--centre-gauche { inset: 50% auto auto 0; object-position: left center; transform: translateY(-50%); }
+.apercu--centre-droite { inset: 50% 0 auto auto; object-position: right center; transform: translateY(-50%); }
+
+/* 5. Pages intérieures --------------------------------------------------- */
+
+/* Elles reprennent cinq points de l'accueil, aux mêmes places : titre en haut à
+   gauche, fr/en en haut à droite, compteur de photos au milieu à droite (vertical),
+   retour en bas à gauche, suite en bas à droite. Ces mots sont posés par-dessus la
+   page : sans fond sur une photo, avec un petit fond blanc sur du texte (« retour »). */
+
+/* Ligne basse : retour | suite */
+.bas {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.bas > * {
+  position: relative;
+  bottom: var(--decalage-bas);
+  pointer-events: auto;
+}
+
+.lien-retour {
+  padding-right: .3em;
   background-color: var(--blanc);
 }
 
-.fiche.est-ferme > .contenu {
-  display: none;
+/* « projet suivant » laisse place au nom du projet sous le pointeur :
+   le même geste que sur l'accueil */
+.lien-suivant {
+  display: grid;
+  justify-items: end;
+  min-width: 0;
+  max-width: 100%;
 }
 
-.fiche.est-ferme > .libelle {
-  display: inline;
+.lien-suivant > * {
+  grid-area: 1 / 1;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-/* Lien « back » (bas droite) */
-.lien-retour {
-  position: fixed;
-  inset: auto 0 0 auto;
-  z-index: 17;
-  margin-bottom: var(--decalage-bas);
-  color: var(--orange);
+.lien-suivant__nom {
+  visibility: hidden;
 }
 
-.lien-retour:hover,
-.lien-suivant:hover,
-.page-projet .langues > a:hover {
+@media (hover: hover) {
+  .lien-suivant:hover .lien-suivant__mot,
+  .lien-suivant:focus-visible .lien-suivant__mot {
+    visibility: hidden;
+  }
+
+  .lien-suivant:hover .lien-suivant__nom,
+  .lien-suivant:focus-visible .lien-suivant__nom {
+    visibility: visible;
+  }
+}
+
+/* Tous les projets : une seule liste sur trois colonnes, sans titre de rubrique */
+.index {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr);
+  height: 100%;
+}
+
+.index__titre {
+  margin-top: var(--decalage-haut);
+}
+
+/* Six mots, un seul actif à la fois, en bleu. « tous » l'est à l'arrivée : les
+   projets restent orange. On choisit un domaine : ce mot passe au bleu, ses projets
+   avec lui. Rien ne disparaît, rien ne bouge. */
+.index__filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.2em;
+  padding: .15em 0 1.3em;
+}
+
+.index__filtres > [aria-current] {
   color: var(--bleu);
 }
 
-/* Lien « projet suivant » (haut gauche) / « agence suivante » (haut droite) */
-.lien-suivant {
-  position: fixed;
-  inset: 0 0 auto auto;
-  z-index: 16;
-  display: block;
-  margin-top: var(--decalage-haut);
-  color: var(--orange);
-  font-family: Graphik, sans-serif;
-  font-size: var(--taille);
-  font-weight: 400;
-  line-height: var(--interligne);
-  text-align: right;
-  text-decoration: none;
+.index__defile {
+  min-height: 0;
+  padding-bottom: calc(var(--interligne) + 6px);
+  overflow: auto;
+  scrollbar-width: none;
 }
 
-.page-projet--projet .lien-suivant {
-  inset: 0 auto auto 0;
-  display: flex;
-  justify-content: flex-start;
-  margin-left: -2px;
+.index__defile::-webkit-scrollbar,
+.fiche::-webkit-scrollbar {
+  display: none;
 }
 
-/* Sélecteur de langue des pages projet (bas gauche, même niveau que « back ») */
-.page-projet .langues {
-  inset: auto auto 0 0;
-  z-index: 17;
-  margin-top: 0;
-  margin-bottom: var(--decalage-bas);
+.index__liste {
+  columns: 3;
+  column-gap: 0;
 }
 
-/* Diaporama plein écran : une diapositive visible à la fois, fondu enchaîné */
-.diaporama {
-  position: fixed;
-  inset: 0;
-  z-index: 10;
+.index__liste > li {
+  padding: 0 28px .5em 0;
+  break-inside: avoid;
+}
+
+.index__liste .dans > a {
+  color: var(--bleu);
+}
+
+/* Vignettes : sur téléphone seulement */
+.vignette {
+  display: none;
+}
+
+/* Page projet et page à propos. La grille du site, en douzièmes : texte sur quatre,
+   un de blanc, photo sur sept contre le haut et le bord droit. Texte et photo vont
+   jusqu'en bas de l'écran ; un texte trop long continue sous le bord (il défile, sans barre). */
+.projet {
+  --colonne: max(41.667%, 320px);
+  display: grid;
+  grid-template-columns: var(--colonne) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
   height: 100%;
+  overflow: hidden;
+}
+
+.fiche {
+  grid-column: 1;
+  grid-row: 1;
+  min-height: 0;
+  padding: 0 20% calc(var(--interligne) + 6px) 0; /* 20 % de cinq douzièmes = un douzième de blanc */
+  overflow: auto;
+  scrollbar-width: none;
+}
+
+.fiche__titre {
+  margin-top: var(--decalage-haut);
+  text-wrap: balance;
+}
+
+.fiche__texte {
+  margin-top: .75em;
+  font-size: var(--taille);
+  line-height: var(--interligne);
+  text-wrap: pretty;
+}
+
+/* Renseignements : lieu, dates, crédits, « mon rôle » */
+.faits {
+  display: grid;
+  gap: .26em 0;
+  margin-top: 1.6em;
+}
+
+.faits > div {
+  display: grid;
+  grid-template-columns: 9.6em minmax(0, 1fr);
+  gap: 10px;
+}
+
+/* Photos : entières (jamais recadrées), calées en haut à droite, remplacées sur place */
+.diaporama {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  min-height: 0;
   -webkit-tap-highlight-color: transparent;
 }
 
-.diaporama__masque {
-  position: relative;
-  z-index: 1;
-  height: 100%;
-  overflow: hidden;
-  cursor: default;
-}
-
+.diaporama__masque,
 .diaporama__diapo {
   position: absolute;
   inset: 0;
+}
+
+.diaporama__diapo {
   visibility: hidden;
-  transition: opacity 150ms ease;
 }
 
 .diaporama__diapo.est-active {
   visibility: visible;
 }
 
-/* Zones cliquables invisibles « précédent » et « suivant » */
+.visuel {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: contain;
+  object-position: right top;
+}
+
+/* Photo précédente ou suivante : on clique la moitié gauche ou droite de la photo ;
+   le pointeur devient une flèche bleue */
 .diaporama__fleche {
   position: absolute;
   top: 0;
   bottom: 0;
-  margin: auto;
-  overflow: hidden;
-  cursor: pointer;
+  z-index: 2;
+  width: 50%;
   user-select: none;
   -webkit-tap-highlight-color: transparent;
 }
@@ -607,387 +659,237 @@ h1.libelle {
   outline: 0;
 }
 
-.diaporama--une-image .diaporama__fleche {
-  display: none;
-}
-
-/* Projet : précédent = premier quart gauche, suivant = quart suivant */
-.page-projet--projet .diaporama__fleche--precedent {
+.diaporama__fleche--precedent {
   left: 0;
-  z-index: 3;
-  width: 29.16%;
-  height: 100%;
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M34 20H6M18 8L6 20l12 12' fill='none' stroke='%230093d4' stroke-width='3'/%3E%3C/svg%3E") 20 20, w-resize;
 }
 
-.page-projet--projet .diaporama__fleche--suivant {
-  top: 0;
-  bottom: auto;
-  left: 29.16%;
-  z-index: 4;
-  width: 29.16%;
-  height: 100%;
-}
-
-/* Agence : les deux zones sont à droite du texte */
-.page-projet--agence .diaporama__fleche--precedent {
-  left: 41.66%;
-  z-index: 3;
-  width: 29.16%;
-}
-
-.page-projet--agence .diaporama__fleche--suivant {
+.diaporama__fleche--suivant {
   right: 0;
-  z-index: 15;
-  width: 29.16%;
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M6 20h28M22 8l12 12-12 12' fill='none' stroke='%230093d4' stroke-width='3'/%3E%3C/svg%3E") 20 20, e-resize;
 }
 
-/* Visuels : largeur en douzièmes d'écran ; « plein » = toute la hauteur */
-.visuel {
+/* Compteur de photos : au milieu du bord droit, vertical, à la place d'« instagram » sur l'accueil */
+.diaporama__compteur {
   position: absolute;
-  inset: 0 0 auto auto;
-}
-
-.page-projet--projet .visuel {
-  inset: 0 auto auto 0;
-}
-
-.visuel--5 { width: 41.66%; max-width: 41.66%; }
-.visuel--6 { width: 50%; max-width: 50%; }
-.visuel--7 { width: 58.33%; max-width: 58.33%; }
-
-.visuel--plein {
-  height: 100%;
-  object-fit: cover;
-  object-position: 50% 50%;
-}
-
-/* Photo toujours entière : jamais plus haute que l'écran. Si elle l'est,
-   elle se réduit sans recadrage (contain), calée du côté de son ancrage. */
-.visuel:not(.visuel--plein) {
-  max-height: 100vh;
-  object-fit: contain;
-  object-position: right top;
-}
-
-.page-projet--projet .visuel:not(.visuel--plein) {
-  object-position: left top;
+  top: 50%;
+  right: 0;
+  z-index: 3;
+  margin-right: var(--decalage-cote);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  writing-mode: vertical-rl;
+  transform: translateY(-50%);
 }
 
 /* 6. Points de rupture --------------------------------------------------- */
 
-/* Grands écrans */
-@media screen and (min-width: 1280px) {
-  .instagram > .libelle {
-    margin-right: -60px;
-  }
-
-  /* Bordure transparente : le rond garde exactement sa taille d'origine */
-  .rond__halo {
-    border-width: 5px;
-    box-shadow: inset 0 0 0 4px transparent, 0 0 3px 8px transparent;
-  }
-}
-
-/* Tablette */
+/* Tablette et petit portable */
 @media screen and (max-width: 991px) {
   :root {
     --taille: 24px;
     --interligne: 28px;
+    --petit: 16px;
     --decalage-haut: -4px;
-    --decalage-bas: -6px;
+    --decalage-bas: -2px;
+    --decalage-cote: -2px;
+    --liste: max(33.333%, 360px);
   }
 
-  .instagram > .libelle {
-    margin-right: -46px;
-  }
-
-  .panneau--contact > .libelle {
-    margin-left: -35px;
+  .faits > div {
+    grid-template-columns: 8em minmax(0, 1fr);
   }
 }
 
-/* Petite tablette */
-@media screen and (max-width: 767px) {
-  .rond {
-    z-index: 40;
-  }
-
-  .panneau--jimena {
-    z-index: 45;
-  }
-
-  .panneau--projets,
-  .panneau--collaborations {
-    z-index: 42;
-  }
-
-  .panneau--news,
-  .panneau--events {
-    z-index: 35;
-  }
-
-  .panneau--contact {
-    width: 41.66%;
-  }
-
-  .panneau--news > .contenu,
-  .panneau--events > .contenu {
-    max-width: 41.66%;
-  }
-
-  .lien-liste {
-    cursor: default;
-  }
-
-  /* Pas d'aperçus sur petit écran */
-  .apercu {
-    max-width: 0;
-  }
-
-  /* Le texte de la fiche est replié : on touche le titre pour l'ouvrir */
-  .fiche > .contenu {
-    display: none;
-  }
-
-  .fiche > .libelle {
-    display: inline;
-  }
-
-  .fiche.est-ouvert > .contenu {
-    display: block;
-  }
-
-  .fiche.est-ouvert > .libelle {
-    display: none;
+/* Écran bas (portable) : les renseignements se resserrent */
+@media screen and (max-height: 720px) and (min-width: 700px) {
+  :root {
+    --petit: 15px;
   }
 }
 
-/* Mobile */
-@media screen and (max-width: 479px) {
+/* Téléphone */
+@media screen and (max-width: 699px) {
   :root {
     --taille: 20px;
     --interligne: 24px;
+    --petit: 15px;
+    --decalage-haut: -2px;
+    --decalage-bas: -3px;
+    --decalage-cote: -1px;
   }
 
+  /* Accueil : mêmes huit points ; les coins passent à la verticale */
   .rond {
-    left: 16.66%;
-    right: 16.66%;
+    left: 16.667%;
+    width: 66.667%;
   }
 
-  .rond__halo {
-    border-width: 1px;
+  .panneau--jimena > .libelle,
+  .panneau--en-cours > .libelle {
+    margin-left: var(--decalage-cote);
+    white-space: nowrap;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
   }
 
-  /* Accueil : les libellés des bords deviennent verticaux */
-  .panneau--jimena {
-    max-width: 100%;
-    margin-top: -2px;
-  }
-
-  .panneau--jimena > .libelle {
-    position: fixed;
-    inset: 0 auto auto 0;
-    margin-top: 55px;
-    margin-left: -58px;
-    transform: rotate(-90deg);
-  }
-
-  .panneau--jimena > .contenu {
-    max-width: 83.33%;
-    background-color: var(--blanc);
-  }
-
-  .panneau--projets {
-    position: absolute;
-    margin-top: -2px;
-  }
-
-  .panneau--projets > .libelle {
-    position: fixed;
-  }
-
-  .panneau--projets > .contenu,
-  .panneau--collaborations > .contenu {
-    width: 90%;
-    max-width: none;
-  }
-
-  .panneau--collaborations {
-    z-index: 30;
-    margin-bottom: -4px;
-  }
-
-  .panneau--contact {
-    width: 83.33%;
-  }
-
+  .accueil .langues,
   .panneau--contact > .libelle {
-    margin-left: -29px;
-  }
-
-  .instagram > .libelle {
-    margin-right: -38px;
-  }
-
-  .panneau--news > .libelle {
-    position: fixed;
-    margin-top: -43px;
-    margin-left: -19px;
-    transform: rotate(-90deg);
-  }
-
-  .panneau--news > .contenu {
-    max-width: 83.33%;
-    margin-bottom: -4px;
-  }
-
-  .panneau--events {
-    margin-bottom: -5px;
-  }
-
-  .panneau--events > .libelle {
-    position: fixed;
-    margin-top: -49px;
-    margin-left: -38px;
-    transform: rotate(90deg);
-  }
-
-  .panneau--events > .contenu {
-    width: 83.33%;
-    max-width: 83.33%;
-    margin-bottom: -4px;
+    margin-right: var(--decalage-cote);
+    writing-mode: vertical-rl;
   }
 
   .accueil .langues {
-    margin-top: 11px;
-    margin-right: -11.5px;
-    transform: rotate(90deg);
+    top: 0;
   }
 
-  /* Liens de texte : bleus sur mobile (sauf contact et vidéos externes) */
-  .lien-texte {
-    color: var(--bleu);
+  .panneau--jimena,
+  .panneau--en-cours,
+  .panneau--contact {
+    top: auto;
+    max-width: 83.33%;
   }
 
-  .lien-texte--orange-mobile {
-    color: var(--orange);
+  .panneau--jimena {
+    top: 0;
   }
 
-  .lien-texte--orange-mobile:hover {
-    color: var(--bleu);
+  .panneau--en-cours,
+  .panneau--contact {
+    bottom: 0;
   }
 
-  /* Pages projet : titre en haut à gauche, « back » en haut à droite,
-     « suivant » en bas à droite, images calées en bas de l'écran. */
-  .fiche,
-  .page-projet--projet .fiche {
-    inset: 0 auto auto 0;
-    min-width: auto;
-    max-width: 100%;
-    min-height: auto;
-    margin-top: -3px;
-    padding-right: 0;
-    overflow: visible;
+  .panneau--contact > .libelle {
+    margin-left: auto;
+  }
+
+  .panneau--contact > .contenu {
+    white-space: normal;
+  }
+
+  .panneau--projets,
+  .panneau--ateliers {
+    max-width: 80%;
+  }
+
+  .panneau--projets.est-ouvert,
+  .panneau--ateliers.est-ouvert {
+    width: 80%;
+  }
+
+  .panneau.est-ouvert {
+    z-index: 30;
+  }
+
+  .panneau.est-ouvert > .contenu {
     background-color: var(--blanc);
   }
 
-  .page-projet--projet .fiche {
-    min-width: 83%;
-    min-height: 123px;
-    padding-left: 0;
-    text-align: left;
+  /* Pas d'aperçus au survol : les photos sont dans « tous les projets » */
+  .apercu,
+  .apercu.est-visible {
+    display: none;
   }
 
-  .fiche > .libelle {
-    position: fixed;
-  }
-
-  .fiche > .contenu {
-    max-width: 83.33%;
-    margin-bottom: 4px;
-  }
-
-  .fiche > .contenu--plein-ecran {
+  /* Pages intérieures : une colonne qui défile, la ligne basse reste en bas de l'écran */
+  .page-liste,
+  .page-projet {
+    display: flex;
+    flex-direction: column;
+    height: auto;
     min-height: 100vh;
+    min-height: 100dvh;
+    overflow: visible;
+  }
+
+  .bas {
+    position: sticky;
+    margin-top: auto;
+    padding-top: 6px;
+    background-color: var(--blanc);
+    pointer-events: auto;
   }
 
   .lien-retour {
-    inset: 0 0 auto auto;
-    z-index: 25;
-    margin-top: -3px;
-    margin-bottom: 0;
+    padding-right: 0;
   }
 
-  .lien-suivant,
-  .page-projet--projet .lien-suivant {
-    inset: auto 0 0 auto;
+  .lien-suivant__nom {
+    display: none;
+  }
+
+  .index__titre,
+  .fiche__titre {
+    padding-right: 3.4em;
+  }
+
+  .index {
     display: flex;
-    justify-content: flex-end;
-    align-items: flex-end;
-    margin-top: 120px;
-    margin-bottom: -1px;
+    flex-direction: column;
+    height: auto;
   }
 
-  .page-projet--agence .lien-suivant {
-    margin-bottom: -5px;
+  .index__filtres {
+    padding-bottom: 1em;
   }
 
-  .page-projet .langues {
-    margin-bottom: -1px;
+  .index__defile {
+    padding-bottom: 0;
+    overflow: visible;
   }
+
+  .index__liste {
+    columns: 1;
+  }
+
+  .index__liste > li {
+    padding: 0 0 1.1em;
+  }
+
+  .vignette {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: .35em;
+  }
+
+  /* Au doigt, la liste est longue : le filtre ne garde que son domaine */
+  .index__liste.filtre > li:not(.dans) {
+    display: none;
+  }
+
+  .projet {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+  }
+
+  .fiche {
+    display: contents;
+  }
+
+  .fiche__titre { order: 1; }
+  .fiche__detail { order: 2; }
 
   .diaporama {
-    margin-top: 120px;
-    padding-bottom: 120px;
+    order: 3;
+    height: 82vw;
+    margin-top: 10px;
   }
 
-  .diaporama__fleche,
-  .page-projet--projet .diaporama__fleche--precedent,
-  .page-projet--projet .diaporama__fleche--suivant,
-  .page-projet--agence .diaporama__fleche--precedent,
-  .page-projet--agence .diaporama__fleche--suivant {
-    position: fixed;
-    inset: 0 auto 0 0;
-    z-index: 15;
-    width: 50%;
-    height: auto;
-    margin: 120px 0 0;
-  }
-
-  .page-projet .diaporama__fleche--suivant {
-    inset: 0 0 0 auto;
-  }
-
-  .page-projet--projet .diaporama__fleche--precedent {
-    z-index: 3;
-  }
-
-  .page-projet--projet .diaporama__fleche--suivant {
-    z-index: 4;
-  }
-
-  /* Visuels : 11/12 de la largeur, calés en bas à gauche ou à droite
-     (reprend exactement la disposition d'origine) */
   .visuel {
-    width: 91.66%;
-    max-width: 91.66%;
-    inset: auto 0 0 auto;
+    object-position: left top;
   }
 
-  .page-projet--agence .visuel--7,
-  .page-projet--projet .visuel--6 {
-    inset: auto auto 0 0;
+  .fiche__texte {
+    order: 4;
+    margin-top: .8em;
   }
 
-  .page-projet--projet .visuel--5,
-  .page-projet--projet .visuel--7 {
-    inset: auto 0 0 auto;
-  }
-
-  .visuel--plein,
-  .page-projet .visuel--plein {
-    inset: 0 auto auto 0;
-    width: 100%;
-    max-width: 100%;
+  .faits {
+    order: 5;
+    margin-top: 1.1em;
+    padding-bottom: 1.4em;
   }
 }

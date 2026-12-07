@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- Page générée par build.mjs à partir de templates/projets.html et content/projets/ : ne pas modifier à la main. -->
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <title>{{titre_onglet}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+{{seo}}
+{{liens_langues}}
+  <link href="{{racine}}css/style.css" rel="stylesheet">
+  <link href="{{racine}}images/favicon.jpg" rel="icon" type="image/jpeg">
+  <link href="{{racine}}images/webclip.jpg" rel="apple-touch-icon">
+</head>
+<body class="page-liste">
+  <main class="index">
+    <h1 class="libelle index__titre">{{titre}}</h1>
+    <!-- Six mots, un seul actif à la fois (en bleu). Le filtre est dans l'adresse : projets.html#expositions -->
+    <nav class="index__filtres" aria-label="{{aria_filtres}}">{{filtres}}</nav>
+    <div class="index__defile">
+      <ol class="index__liste">
+{{liste}}
+      </ol>
+    </div>
+  </main>
+
+  <nav class="langues">{{selecteur_langue}}</nav>
+
+  <nav class="bas">
+    <a href="index.html" class="libelle lien-retour">{{libelle_retour}}</a>
+  </nav>
+
+  <script src="{{racine}}js/site.js"></script>
+</body>
+</html>

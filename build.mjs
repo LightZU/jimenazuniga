@@ -2,12 +2,31 @@
 /* ==========================================================================
    build.mjs — génère les pages HTML du site (FR à la racine, EN dans /en/)
    --------------------------------------------------------------------------
-   Usage :  node build.mjs
+   Usage :  node build.mjs                  (les trous « ??…?? » restent visibles, suivis d'un astérisque)
+            node build.mjs --masquer-trous  (ce qui reste à préciser n'est pas affiché)
    Entrées : content/accueil.md, content/projets/*.md,
-             templates/accueil.html, templates/projet.html
-   Sorties : index.html, <slug>.html, en/index.html, en/<slug>.html,
+             templates/accueil.html, templates/projets.html, templates/projet.html
+   Sorties : index.html (accueil), projets.html (tous les projets), a-propos.html,
+             <slug>.html (une page par projet), les mêmes dans en/,
              sitemap.xml, robots.txt, llms.txt (référencement)
    Aucune dépendance : Node 18 ou plus suffit.
+
+   Fiche projet (content/projets/<slug>.md), version « B4 » :
+     titre, titre_en     nom du projet (le même partout)
+     detail, detail_en   la ligne de détail, en petit : lieu, année, « avec telle agence »
+     domaine             expositions | architecture | espace-public | objets | ateliers
+     ordre               place dans « tous les projets » (et dans les listes de l'accueil)
+     une: oui            à la une : dans la liste « projets » de l'accueil
+     liste: non          page gardée en ligne mais absente des listes
+     apercu              vignette 3:2 (sinon la première photo, entière)
+     annee, agence, auteurs, avec, description(_en)   référencement
+     page: non + lien    pas de page : la ligne renvoie vers un site extérieur
+     anciennes_pages     anciennes adresses redirigées vers cette page
+     suivant             page suivante (seulement pour les pages hors liste)
+     images              une photo par ligne ; elles s'affichent toujours entières
+   Sections : « ## fr », « ## en » (texte), « ## faits fr », « ## faits en »
+   (renseignements, une ligne « - Intitulé : valeur »), « ## photos fr », « ## photos en »
+   (description de chaque photo). « ??texte?? » marque ce qui reste à préciser.
    ========================================================================== */
 
 import fs from 'node:fs';
@@ -17,30 +36,49 @@ import { fileURLToPath } from 'node:url';
 const RACINE = path.dirname(fileURLToPath(import.meta.url));
 const SITE = 'https://www.jimenazuniga.com/';
 const LANGUES = ['fr', 'en'];
+const MASQUER_TROUS = process.argv.includes('--masquer-trous');
+
+// Domaines : l'ordre est celui des filtres de « tous les projets »
+const DOMAINES = ['expositions', 'architecture', 'espace-public', 'objets', 'ateliers'];
 
 // Textes fixes de l'interface, par langue
 const TEXTES = {
   fr: {
     projets: 'projets',
-    suivant: { projet: 'projet suivant', agence: 'agence suivante' },
+    tous_les_projets: 'tous les projets',
+    a_propos: 'à propos',
+    a_propos_titre: 'À propos',
+    en_cours: 'en cours',
+    retour: 'retour',
+    suivant: { projet: 'projet suivant', atelier: 'atelier suivant' },
+    filtres: { '': 'tous', expositions: 'expositions', architecture: 'architecture et intérieurs', 'espace-public': 'espace public', objets: 'objets et installations', ateliers: 'ateliers et conférences' },
+    aria_filtres: 'Filtrer par domaine',
+    aria_halo: "Allumer ou éteindre l'écran",
     precedent_aria: 'image précédente',
     suivant_aria: 'image suivante',
+    contact: 'Contact',
+    a_preciser: 'À préciser',
   },
   en: {
     projets: 'projects',
-    suivant: { projet: 'next project', agence: 'next studio' },
+    tous_les_projets: 'all projects',
+    a_propos: 'about',
+    a_propos_titre: 'About',
+    en_cours: 'currently',
+    retour: 'back',
+    suivant: { projet: 'next project', atelier: 'next workshop' },
+    filtres: { '': 'all', expositions: 'exhibitions', architecture: 'architecture & interiors', 'espace-public': 'public space', objets: 'objects & installations', ateliers: 'workshops & talks' },
+    aria_filtres: 'Filter by field',
+    aria_halo: 'Switch the screen on or off',
     precedent_aria: 'previous image',
     suivant_aria: 'next image',
+    contact: 'Contact',
+    a_preciser: 'To be confirmed',
   },
 };
 
-// Largeur d'affichage des visuels (pour l'attribut sizes des images)
-const TAILLES = {
-  5: '(max-width: 479px) 92vw, 42vw',
-  6: '(max-width: 479px) 92vw, 50vw',
-  7: '(max-width: 479px) 92vw, 59vw',
-  plein: '(max-width: 479px) 200vw, 65vw',
-};
+// Largeur d'affichage des photos (attribut sizes) : sept douzièmes de l'écran, toute la largeur sur téléphone
+const TAILLE_PHOTO = '(max-width: 699px) 100vw, 58vw';
 const VARIANTES = [800, 1600]; // images/<nom>-800.jpg, images/<nom>-1600.jpg
 
 let avertissements = 0;
@@ -93,9 +131,26 @@ function lireFichier(chemin) {
   return { meta, sections };
 }
 
+/* --- Ce qui reste à préciser -----------------------------------------------
+   « ??texte?? » dans une fiche = un trou : un rôle, une année, un texte que
+   Jimena doit encore donner. Affiché tel quel, suivi d'un astérisque ; jamais
+   repris dans le référencement. Avec --masquer-trous, il n'est pas affiché. */
+const TROU = /\?\?([^?]+)\?\?/g;
+const aDesTrous = (texte = '') => /\?\?[^?]+\?\?/.test(texte);
+
+function sansTrous(texte = '') {
+  return texte
+    .replace(/[ \t]*\?\?[^?]+\?\?/g, '')
+    .replace(/[ \t]*,([ \t]*[.:;])/g, '$1')
+    .replace(/[ \t]*,[ \t]*$/gm, '')
+    .replace(/[ \t]{2,}/g, ' ')
+    .trim();
+}
+
 /* --- Texte → HTML ---------------------------------------------------------
-   [texte](url) devient un lien ; un retour à la ligne devient <br> ;
-   une ligne vide devient <br><br>. */
+   [texte](url) devient un lien (dans un nouvel onglet s'il sort du site) ;
+   un retour à la ligne devient <br> ; une ligne vide devient <br><br> ;
+   « // » coupe une ligne à l'intérieur d'un renseignement. */
 // « &nbsp; » (espace insécable) est conservé tel quel dans les textes
 function echapper(texte) {
   return String(texte).replace(/&(?!nbsp;)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -105,16 +160,20 @@ function echapperAttribut(texte) {
   return echapper(texte).replace(/"/g, '&quot;');
 }
 
-function texteEnHtml(texte, classeLien = 'lien-texte') {
-  return echapper(texte)
-    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, url) =>
-      `<a href="${url.replace(/"/g, '&quot;')}" target="_blank" class="${classeLien}">${t}</a>`)
+function texteEnHtml(texte = '', lang = 'fr') {
+  return echapper(MASQUER_TROUS ? sansTrous(texte) : texte)
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, url) => {
+      const externe = /^(https?:)?\/\//.test(url);
+      return `<a href="${url.replace(/"/g, '&quot;')}"${externe ? ' target="_blank" rel="noopener"' : ''} class="lien-texte">${t}</a>`;
+    })
+    .replace(TROU, (_, t) => `<span class="a-preciser" title="${TEXTES[lang].a_preciser}">${t}</span>`)
+    .replace(/ \/\/ /g, '<br>')
     .replace(/\n/g, '<br>');
 }
 
 /* --- Images ----------------------------------------------------------------
    Lit la largeur d'un JPEG (sans dépendance) pour construire le srcset. */
-function largeurJpeg(chemin) {
+function dimensionsJpeg(chemin) {
   const d = fs.readFileSync(chemin);
   let i = 2;
   while (i < d.length) {
@@ -122,11 +181,19 @@ function largeurJpeg(chemin) {
     const marqueur = d[i + 1];
     const longueur = d.readUInt16BE(i + 2);
     if (marqueur >= 0xc0 && marqueur <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marqueur)) {
-      return d.readUInt16BE(i + 7);
+      return { hauteur: d.readUInt16BE(i + 5), largeur: d.readUInt16BE(i + 7) };
     }
     i += 2 + longueur;
   }
   return null;
+}
+const largeurJpeg = (chemin) => dimensionsJpeg(chemin)?.largeur ?? null;
+
+// Attributs width et height d'une image (la place est réservée avant son chargement)
+function attributsTaille(nom) {
+  const chemin = path.join(RACINE, 'images', nom);
+  const d = /\.jpe?g$/i.test(nom) && fs.existsSync(chemin) ? dimensionsJpeg(chemin) : null;
+  return d ? ` width="${d.largeur}" height="${d.hauteur}"` : '';
 }
 
 function verifierImage(nom, contexte) {
@@ -147,8 +214,27 @@ function balisesSrcset(nom, racine) {
   return ` srcset="${candidats.join(', ')}"`;
 }
 
+// Version légère d'une photo (800 px) si elle existe : pour les vignettes sans fichier « apercu »
+function petiteImage(nom) {
+  const petite = nom.replace(/\.jpe?g$/i, '') + '-800.jpg';
+  return fs.existsSync(path.join(RACINE, 'images', petite)) ? petite : nom;
+}
+
 /* --- Chargement du contenu ----------------------------------------------- */
 const accueil = lireFichier(path.join(RACINE, 'content', 'accueil.md'));
+
+/* Renseignements (sections « ## faits fr » et « ## faits en »), une ligne par
+   renseignement :  - Intitulé : valeur   (la valeur accepte liens et « ??…?? ») */
+function lireFaits(texte, contexte) {
+  const faits = [];
+  for (const ligne of (texte || '').split('\n')) {
+    if (!ligne.trim()) continue;
+    const m = ligne.match(/^\s*-\s*(.+?)\s*:\s+(.+)$/);
+    if (m) faits.push({ intitule: m[1].trim(), valeur: m[2].trim() });
+    else avertir(`${contexte} : renseignement incompris « ${ligne.trim()} »`);
+  }
+  return faits;
+}
 
 const dossierProjets = path.join(RACINE, 'content', 'projets');
 const projets = fs.readdirSync(dossierProjets)
@@ -160,20 +246,23 @@ const projets = fs.readdirSync(dossierProjets)
       slug,
       ...meta,
       aUnePage: meta.page !== 'non',
+      listee: meta.liste !== 'non',
+      aLaUne: meta.une === 'oui',
       sections,
-      images: (meta.images || []).map((ligne) => {
-        const [fichier, largeur = '6', option = ''] = ligne.split('|').map((x) => x.trim());
-        if (!['5', '6', '7'].includes(largeur)) avertir(`${slug} : largeur « ${largeur} » inconnue pour ${fichier} (5, 6 ou 7)`);
-        return { fichier, largeur, plein: option === 'plein' };
-      }),
+      // (une ancienne ligne « fichier | largeur | plein » est acceptée : seul le nom du fichier compte)
+      images: (meta.images || []).map((ligne) => ({ fichier: ligne.split('|')[0].trim() })),
+      faits: Object.fromEntries(LANGUES.map((lang) => [lang, lireFaits(sections[`faits ${lang}`], `${slug} (faits ${lang})`)])),
     };
-  });
+  })
+  .sort((a, b) => (Number(a.ordre) || 999) - (Number(b.ordre) || 999) || a.slug.localeCompare(b.slug));
 const parSlug = Object.fromEntries(projets.map((p) => [p.slug, p]));
+const listes = projets.filter((p) => p.listee); // l'ordre de « tous les projets »
 
 /* Descriptions des photos (attribut alt : accessibilité et Google Images).
    Sections « ## photos fr » et « ## photos en » d'une fiche projet, une ligne
    par photo :  - nom-du-fichier.jpg : description
-   Sans description, l'image reprend le titre du projet. */
+   Sans description, l'image reprend le titre du projet.
+   Depuis la version B4, aucune légende n'est affichée : ces descriptions en tiennent lieu. */
 function lireDescriptions(texte) {
   const descriptions = {};
   for (const ligne of (texte || '').split('\n')) {
@@ -193,60 +282,30 @@ for (const p of projets) {
 }
 const altImage = (p, fichier, lang) => p.descriptions[lang][fichier] || traduit(p, 'titre', lang);
 
-/* Crédits par projet (pages d'agence regroupant plusieurs projets).
-   Sections « ## crédits fr » et « ## crédits en » d'une fiche, découpées en
-   blocs « ### clé » : chaque bloc s'applique aux images dont le nom commence
-   par cette clé, et s'affiche sous le texte quand l'une d'elles est à l'écran.
-     ## crédits fr
-     ### voyons-voir-vca
-     Boutique VCA Munich.
-     Architecte intérieur : Landmark. */
-function lireCredits(texte) {
-  const blocs = [];
-  for (const ligne of (texte || '').split('\n')) {
-    const h = ligne.match(/^###\s+(\S+)\s*$/);
-    if (h) blocs.push({ cle: h[1], lignes: [] });
-    else if (blocs.length) blocs[blocs.length - 1].lignes.push(ligne);
-  }
-  return blocs.map((b) => ({ cle: b.cle, texte: b.lignes.join('\n').trim() }));
-}
-for (const p of projets) {
-  p.credits = {};
-  for (const lang of LANGUES) p.credits[lang] = lireCredits(p.sections[`crédits ${lang}`] ?? p.sections[`credits ${lang}`]);
-  const cles = [...new Set(LANGUES.flatMap((lang) => p.credits[lang].map((b) => b.cle)))];
-  if (!cles.length) continue;
-  for (const lang of LANGUES) {
-    for (const cle of cles) if (!p.credits[lang].some((b) => b.cle === cle)) avertir(`${p.slug} : crédits « ${cle} » absents de « crédits ${lang} »`);
-  }
-  for (const img of p.images) {
-    // la clé la plus longue qui commence le nom du fichier
-    img.groupe = cles.filter((cle) => img.fichier.startsWith(cle)).sort((a, b) => b.length - a.length)[0];
-    if (!img.groupe) avertir(`${p.slug} : aucun bloc de crédits pour ${img.fichier}`);
-  }
-  for (const cle of cles) if (!p.images.some((img) => img.groupe === cle)) avertir(`${p.slug} : crédits « ${cle} » sans image correspondante`);
-}
-
-// Texte de la fiche + crédits : seuls ceux de l'image affichée sont visibles
-function texteFiche(p, lang) {
-  const texte = texteEnHtml(p.sections[lang] || '');
-  const blocs = p.credits[lang];
-  if (!blocs.length) return texte;
-  const visible = p.images[0]?.groupe;
-  // (un bloc vide est permis : aucune ligne de crédits pour ces images)
-  const credits = blocs.map((b) =>
-    `<span class="credits" data-credits="${echapperAttribut(b.cle)}"${b.cle === visible ? '' : ' hidden'}>${texte && b.texte ? '<br>' : ''}${texteEnHtml(b.texte)}</span>`).join('');
-  return texte + credits;
+// La suite : les projets entre eux, les ateliers entre eux, dans l'ordre de la liste (et retour au premier)
+function pageSuivante(p) {
+  if (!p.listee) return p.suivant ? parSlug[p.suivant] : null;
+  const atelier = p.domaine === 'ateliers';
+  const serie = listes.filter((x) => x.aUnePage && (x.domaine === 'ateliers') === atelier);
+  return serie.length > 1 ? serie[(serie.indexOf(p) + 1) % serie.length] : null;
 }
 
 // Vérifications
 for (const p of projets) {
-  if (!['projets', 'collaborations', 'events'].includes(p.rubrique)) avertir(`${p.slug} : rubrique « ${p.rubrique} » inconnue`);
+  if (p.listee && !DOMAINES.includes(p.domaine)) avertir(`${p.slug} : domaine « ${p.domaine} » inconnu (${DOMAINES.join(', ')})`);
+  if (p.listee && !p.ordre) avertir(`${p.slug} : « ordre » manquant`);
+  if (p.listee && !p.detail) avertir(`${p.slug} : ligne de détail (« detail ») manquante`);
   if (p.apercu) verifierImage(p.apercu, p.slug);
-  if (!p.aUnePage) continue;
+  if (!p.aUnePage) {
+    if (!p.lien) avertir(`${p.slug} : ni page ni lien`);
+    if (!p.apercu) avertir(`${p.slug} : pas de vignette (« apercu »)`);
+    continue;
+  }
   if (!p.images.length) avertir(`${p.slug} : aucune image`);
   p.images.forEach((img) => verifierImage(img.fichier, p.slug));
   if (p.suivant && !parSlug[p.suivant]?.aUnePage) avertir(`${p.slug} : page suivante « ${p.suivant} » introuvable`);
   for (const lang of LANGUES) if (!p.sections[lang]) avertir(`${p.slug} : section « ## ${lang} » manquante`);
+  if (p.faits.fr.length !== p.faits.en.length) avertir(`${p.slug} : « faits fr » et « faits en » n'ont pas le même nombre de lignes`);
 }
 
 /* --- Éléments partagés ----------------------------------------------------- */
@@ -265,6 +324,8 @@ function ecrire(relatif, contenu) {
   fs.writeFileSync(cible, contenu);
   ecrits.add(path.normalize(relatif));
 }
+
+const gabarit = (nom) => fs.readFileSync(path.join(RACINE, 'templates', nom), 'utf8');
 
 // <link rel="alternate" hreflang> : même page dans les deux langues
 function liensLangues(fichier) {
@@ -288,29 +349,49 @@ function selecteurLangue(fichier, lang) {
 
 const traduit = (p, cle, lang) => (lang === 'en' && p[`${cle}_en`]) || p[cle];
 
+// Renseignements → <dl> (une rangée par renseignement)
+function faitsEnHtml(faits, lang, retrait = '      ') {
+  return faits
+    .filter((f) => !MASQUER_TROUS || sansTrous(f.valeur))
+    .map((f) => `${retrait}  <div><dt>${echapper(f.intitule)}</dt><dd>${texteEnHtml(f.valeur, lang)}</dd></div>`)
+    .join('\n');
+}
+
+// Une ligne de liste : le nom en grand, la ligne de détail en petit
+function ligneListe(p, lang, { apercu = false, vignette = '' } = {}) {
+  const nom = `<span class="nom">${echapper(traduit(p, 'titre', lang))}</span>`;
+  const detail = p.detail ? `<span class="detail">${echapper(traduit(p, 'detail', lang))}</span>` : '';
+  const cible = p.aUnePage ? ` href="${p.slug}.html"` : ` href="${echapperAttribut(p.lien)}" target="_blank" rel="noopener"`;
+  return `<a${cible} class="lien-liste"${apercu ? ` data-apercu="${p.slug}"` : ''}>${vignette}${nom}${detail}</a>`;
+}
+
+// Vignette d'un projet : son fichier « apercu » (3:2), sinon sa première photo, entière
+const imageApercu = (p) => p.apercu || (p.images[0] ? petiteImage(p.images[0].fichier) : null);
+
 /* --- Référencement (invisible à l'écran) ----------------------------------
    Description, aperçus de partage (Open Graph), données structurées
    schema.org (JSON-LD), sitemap.xml, robots.txt et llms.txt.
-   Règle : on ne présente jamais Jimena comme autrice d'un projet ; une page
-   « collaborations » parle de l'agence, une page projet décrit le projet,
-   et c'est le texte de la page qui dit quel a été son rôle. */
+   Règle : on ne présente jamais Jimena comme autrice d'un projet d'agence ;
+   la page dit qui a conçu la lumière (« agence ») et quel a été son rôle. */
 const A = accueil.meta;
 const NOM = A.nom || 'Jimena Zúñiga';
 const LINKEDIN = typeof A.linkedin === 'string' ? A.linkedin : '';
 // Titre d'onglet et d'aperçu de partage : « Jimena Zúñiga – Conceptrice lumière »,
-// précédé du nom du projet sur les pages projet
+// précédé du nom de la page sur les pages intérieures
 const JIMENA = { '@type': 'Person', '@id': `${SITE}#jimena`, name: NOM }; // référence à sa fiche
 const titreSite = (lang) => `${NOM} – ${lang === 'en' ? A.metier_en : A.metier}`;
+const metier = (lang) => (lang === 'en' ? A.metier_en : A.metier).toLowerCase();
 // « Jimena Zúñiga, Victor Mauro » → personnes schema.org (Jimena = sa fiche)
 const personnes = (liste = '') => liste.split(',').map((n) => n.trim()).filter(Boolean)
   .map((nom) => (nom === NOM ? JIMENA : { '@type': 'Person', name: nom }));
 const urlPage = (fichier, lang) => SITE + (lang === 'en' ? 'en/' : '') + (fichier === 'index.html' ? '' : fichier);
 
-// Texte brut à partir du Markdown (liens, retours à la ligne, &nbsp;)
+// Texte brut à partir du Markdown (liens, retours à la ligne, &nbsp;) ; sans ce qui reste à préciser
 function texteBrut(texte = '') {
-  return texte
+  return sansTrous(texte)
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/&nbsp;/g, ' ')
+    .replace(/ \/\/ /g, ', ')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -362,8 +443,10 @@ function balisesSeo({ lang, fichier, titre, description, image, donnees }) {
 
 const SITE_WEB = { '@type': 'WebSite', '@id': `${SITE}#site`, url: SITE, name: NOM, inLanguage: ['fr', 'en'], author: JIMENA };
 
+const lignesAdresse = () => (accueil.sections.adresse || '').split('\n').map((l) => l.trim()).filter(Boolean);
+
 function personne(lang) {
-  const lignes = (accueil.sections.adresse || '').split('\n').map((l) => l.trim()).filter(Boolean);
+  const lignes = lignesAdresse();
   const ville = (lignes[lignes.length - 1] || '').match(/^(\d{5})\s+(.+)$/);
   return {
     '@type': 'Person',
@@ -388,62 +471,50 @@ function personne(lang) {
 }
 
 function descriptionProjet(p, lang) {
-  return (lang === 'en' && p.description_en) || p.description || resumer(p.sections[lang]);
+  const description = (lang === 'en' && p.description_en) || p.description || resumer(p.sections[lang]);
+  if (!description) avertir(`${p.slug} : pas de description (${lang}) : texte à écrire, ou champ « description »`);
+  return description || `${traduit(p, 'titre', lang)}, ${traduit(p, 'detail', lang) || ''}`;
 }
 
-/* --- Accueil --------------------------------------------------------------- */
-function listeAccueil(rubrique, lang) {
-  const elements = projets
-    .filter((p) => p.rubrique === rubrique && p.accueil && p.accueil !== 'non')
-    .sort((a, b) => Number(a.ordre) - Number(b.ordre));
-  return elements.map((p) => {
-    const libelle = echapper(traduit(p, 'accueil', lang));
-    const apercu = p.apercu ? ` data-apercu="${p.slug}"` : '';
-    // Events : liens de texte (bleus sur mobile, sauf vidéos externes) ; sinon liens de liste
-    let classe = rubrique === 'events' ? 'lien-texte' : 'lien-liste';
-    if (rubrique === 'events' && p.lien) classe += ' lien-texte--orange-mobile';
-    if (p.lien) return `<a href="${echapperAttribut(p.lien)}" target="_blank" class="${classe}"${apercu}>${libelle}</a>`;
-    if (p.aUnePage) return `<a href="${p.slug}.html" class="${classe}"${apercu}>${libelle}</a>`;
-    return libelle;
-  });
-}
-
-/* News : le texte est un lien vers news_lien. L'aperçu s'affiche au survol
-   de tout l'encart (data-apercu sur le bloc, dans templates/accueil.html).
-   Si une ligne contient elle-même un lien [texte](url), le lien principal
-   s'arrête avant cette ligne (un lien ne peut pas en contenir un autre). */
-function construireNews(texte, lien) {
-  const lignes = (texte || '').split('\n');
-  let i = lignes.findIndex((l) => /\[[^\]]+\]\([^)\s]+\)/.test(l));
-  if (i === -1) i = lignes.length;
-  const principal = lignes.slice(0, i).join('\n');
-  const reste = lignes.slice(i).join('\n');
-  const morceaux = [];
-  if (principal) morceaux.push(`<a href="${echapperAttribut(lien)}" target="_blank" class="lien-texte">${texteEnHtml(principal)}</a>`);
-  if (reste) morceaux.push(texteEnHtml(reste));
-  return morceaux.join('<br>');
-}
-
+/* --- Accueil ---------------------------------------------------------------
+   Huit points fixes : nom et métier, projets, fr/en, à propos, instagram,
+   en cours, ateliers et conférences, contact. Les listes sont écrites dans la page. */
 function construireAccueil(lang) {
   const racine = lang === 'fr' ? '' : '../';
   const a = accueil.meta;
-  const contact = [
-    `<a href="${echapperAttribut(a.adresse_lien)}" target="_blank" class="lien-texte lien-texte--orange-mobile">${texteEnHtml(accueil.sections.adresse)}</a>`,
-    `<a href="tel:${a.telephone.replace(/\s/g, '')}" class="lien-texte lien-texte--orange-mobile">${echapper(a.telephone)}</a>`,
-    `<a href="mailto:${a.email}" class="lien-texte lien-texte--orange-mobile">${echapper(a.email)}</a>`,
-  ].join('<br>');
-  // News : texte facultatif (sans texte, seule l'image s'affiche au survol de « news »)
-  const texteNews = construireNews(accueil.sections[`news ${lang}`], a.news_lien);
-  const news = texteNews ? `    <div class="contenu">${texteNews}</div>` : '';
+  const T = TEXTES[lang];
 
-  const apercus = projets
-    .filter((p) => p.apercu && p.accueil && p.accueil !== 'non')
-    .map((p) => ({ id: p.slug, image: p.apercu, position: p.apercu_position }))
-    .concat([{ id: 'news', image: a.news_apercu, position: a.news_apercu_position }])
-    .map((x) => `  <img src="${racine}images/${x.image}" alt="" id="apercu-${x.id}" class="apercu apercu--${x.position}">`)
+  const aLaUne = listes.filter((p) => p.aLaUne);
+  const ateliers = listes.filter((p) => p.domaine === 'ateliers');
+  const listeProjets = aLaUne.map((p) => ligneListe(p, lang, { apercu: true })).join('') +
+    `<a href="projets.html" class="lien-liste lien-liste--tous">${T.tous_les_projets}</a>`;
+  const listeAteliers = ateliers.map((p) => ligneListe(p, lang, { apercu: true })).join('');
+
+  // Aperçus : un tiers de l'écran, à trois hauteurs en alternance ; projets à gauche, ateliers à droite
+  const hauteurs = ['haut', 'centre', 'bas'];
+  const apercus = [[aLaUne, 'gauche'], [ateliers, 'droite']]
+    .flatMap(([liste, cote]) => liste.map((p, i) => ({ id: p.slug, image: imageApercu(p), position: `${hauteurs[i % 3]}-${cote}` })))
+    .filter((x) => x.image)
+    .map((x) => `  <img src="${racine}images/${x.image}"${attributsTaille(x.image)} alt="" id="apercu-${x.id}" class="apercu apercu--${x.position}" loading="lazy">`)
     .join('\n');
 
-  const html = remplir(fs.readFileSync(path.join(RACINE, 'templates', 'accueil.html'), 'utf8'), {
+  const adresse = lignesAdresse().join(', ');
+  const contact = [
+    `<a href="mailto:${a.email}">${echapper(a.email)}</a>`,
+    `<a href="tel:${a.telephone.replace(/\s/g, '')}">${echapper(a.telephone)}</a>`,
+    `<a href="${echapperAttribut(a.adresse_lien)}" target="_blank" rel="noopener">${echapper(adresse)}</a>`,
+    ...(LINKEDIN ? [`<a href="${echapperAttribut(LINKEDIN)}" target="_blank" rel="noopener">linkedin</a>`] : []),
+  ].join('');
+
+  // En cours : la première ligne en grand, la suite en petit
+  const brutEnCours = accueil.sections[`en cours ${lang}`] || '';
+  const [premiere, ...suite] = (MASQUER_TROUS ? sansTrous(brutEnCours) : brutEnCours).split('\n').filter((l) => l.trim());
+  const enCours = premiere
+    ? `<span class="nom">${texteEnHtml(premiere, lang)}</span>` + (suite.length ? `<span class="detail">${texteEnHtml(suite.join('\n'), lang)}</span>` : '')
+    : '';
+  if (!premiere && !MASQUER_TROUS) avertir(`accueil : section « ## en cours ${lang} » vide (le mot « ${T.en_cours} » est masqué)`);
+
+  const html = remplir(gabarit('accueil.html'), {
     lang,
     racine,
     titre: echapper(titreSite(lang)),
@@ -467,89 +538,244 @@ function construireAccueil(lang) {
         }],
       },
     }),
-    bio: texteEnHtml(accueil.sections[`bio ${lang}`]),
-    libelle_projets: TEXTES[lang].projets,
-    liste_projets: listeAccueil('projets', lang).join('<br>'),
-    liste_collaborations: listeAccueil('collaborations', lang).join(''),
-    liste_events: listeAccueil('events', lang).join('<br>'),
+    aria_halo: T.aria_halo,
+    metier: echapper(metier(lang)),
+    accroche: texteEnHtml(accueil.sections[`accroche ${lang}`], lang),
+    libelle_projets: T.projets,
+    liste_projets: listeProjets,
+    libelle_a_propos: T.a_propos,
+    libelle_en_cours: T.en_cours,
+    en_cours: enCours,
+    en_cours_masque: enCours ? '' : ' hidden',
+    libelle_ateliers: echapper(T.filtres.ateliers),
+    liste_ateliers: listeAteliers,
     selecteur_langue: selecteurLangue('index.html', lang),
     contact,
     instagram: echapperAttribut(a.instagram),
-    news,
     apercus,
   });
   ecrire(`${lang === 'fr' ? '' : 'en/'}index.html`, html);
 }
 
-/* --- Pages projet ------------------------------------------------------------ */
-function construireProjet(p, lang) {
+/* --- Tous les projets (projets.html) -----------------------------------------
+   Une seule liste, dans l'ordre des fiches ; « tous » et cinq domaines en filtre.
+   Chaque projet est relié par un lien ordinaire. */
+function construireIndex(lang) {
   const racine = lang === 'fr' ? '' : '../';
-  const titre = echapper(traduit(p, 'titre', lang));
-  const diapos = p.images.map((img) => {
-    const classes = `visuel visuel--${img.largeur}${img.plein ? ' visuel--plein' : ''}`;
-    const sizes = TAILLES[img.plein ? 'plein' : img.largeur];
-    const srcset = balisesSrcset(img.fichier, racine);
-    const groupe = img.groupe ? ` data-credits="${echapperAttribut(img.groupe)}"` : '';
-    return `      <div class="diaporama__diapo"${groupe}><img src="${racine}images/${img.fichier}"${srcset}${srcset ? ` sizes="${sizes}"` : ''} alt="${echapperAttribut(altImage(p, img.fichier, lang))}" class="${classes}"></div>`;
+  const T = TEXTES[lang];
+  const fichier = 'projets.html';
+  const titre = `${T.tous_les_projets.replace(/^./, (c) => c.toUpperCase())} | ${titreSite(lang)}`;
+  const description = texteBrut(accueil.sections[`description projets ${lang}`]);
+
+  const filtres = ['', ...DOMAINES]
+    .map((d) => `<a href="#${d || 'tous'}" data-filtre="${d}"${d ? '' : ' aria-current="true"'}>${echapper(T.filtres[d])}</a>`)
+    .join('');
+  const liste = listes.map((p) => {
+    const image = imageApercu(p);
+    const vignette = image ? `<img src="${racine}images/${image}"${attributsTaille(image)} alt="" class="vignette" loading="lazy">` : '';
+    return `        <li data-domaine="${p.domaine}">${ligneListe(p, lang, { vignette })}</li>`;
   }).join('\n');
 
-  const lienSuivant = p.suivant
-    ? `  <a href="${p.suivant}.html" class="lien-suivant">${TEXTES[lang].suivant[p.suivant_libelle || 'projet']}</a>\n`
-    : '';
-
-  const html = remplir(fs.readFileSync(path.join(RACINE, 'templates', 'projet.html'), 'utf8'), {
+  const html = remplir(gabarit('projets.html'), {
     lang,
     racine,
-    slug: p.slug,
-    titre,
-    titre_onglet: echapper(`${traduit(p, 'titre', lang)} | ${titreSite(lang)}`),
-    liens_langues: liensLangues(`${p.slug}.html`),
+    titre: T.tous_les_projets,
+    titre_onglet: echapper(titre),
+    liens_langues: liensLangues(fichier),
     seo: balisesSeo({
       lang,
-      fichier: `${p.slug}.html`,
-      titre: `${traduit(p, 'titre', lang)} | ${titreSite(lang)}`,
-      description: descriptionProjet(p, lang),
+      fichier,
+      titre,
+      description,
+      image: urlImage(A.image_partage),
+      donnees: {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        '@id': urlPage(fichier, lang),
+        url: urlPage(fichier, lang),
+        name: T.tous_les_projets,
+        description,
+        inLanguage: lang,
+        isPartOf: SITE_WEB,
+        about: JIMENA,
+        mainEntity: {
+          '@type': 'ItemList',
+          numberOfItems: listes.length,
+          itemListElement: listes.map((p, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            name: traduit(p, 'titre', lang),
+            url: p.aUnePage ? urlPage(`${p.slug}.html`, lang) : p.lien,
+          })),
+        },
+      },
+    }),
+    aria_filtres: T.aria_filtres,
+    filtres,
+    liste,
+    libelle_retour: T.retour,
+    selecteur_langue: selecteurLangue(fichier, lang),
+  });
+  ecrire(`${lang === 'fr' ? '' : 'en/'}${fichier}`, html);
+}
+
+/* --- Pages projet ------------------------------------------------------------
+   Fiche contre le bord gauche (titre, ligne de détail, texte, renseignements),
+   photos entières contre le haut et le bord droit. */
+function baliseDiapo(fichier, alt, racine) {
+  const srcset = balisesSrcset(fichier, racine);
+  return `        <div class="diaporama__diapo"><img src="${racine}images/${fichier}"${srcset}${srcset ? ` sizes="${TAILLE_PHOTO}"` : ''} alt="${echapperAttribut(alt)}" class="visuel"></div>`;
+}
+
+function construireProjet(p, lang) {
+  const racine = lang === 'fr' ? '' : '../';
+  const T = TEXTES[lang];
+  const titre = echapper(traduit(p, 'titre', lang));
+  const fichier = `${p.slug}.html`;
+  const titreOnglet = `${traduit(p, 'titre', lang)} | ${titreSite(lang)}`;
+  const description = descriptionProjet(p, lang);
+
+  const texte = texteEnHtml(p.sections[lang] || '', lang);
+  const faits = faitsEnHtml(p.faits[lang], lang);
+  const fiche = [
+    p.detail ? `      <p class="fiche__detail">${echapper(traduit(p, 'detail', lang))}</p>` : '',
+    texte ? `      <p class="fiche__texte">${texte}</p>` : '',
+    faits ? `      <dl class="faits">\n${faits}\n      </dl>` : '',
+  ].filter(Boolean).join('\n');
+
+  const plusieurs = p.images.length > 1;
+  const commandes = plusieurs ? [
+    `      <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="${T.precedent_aria}"></div>`,
+    `      <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="${T.suivant_aria}"></div>`,
+    `      <button type="button" class="libelle diaporama__compteur" aria-label="${T.suivant_aria}">1/${p.images.length}</button>`,
+  ].join('\n') : '';
+
+  const suivante = pageSuivante(p);
+  const lienSuivant = suivante
+    ? `    <a href="${suivante.slug}.html" class="libelle lien-suivant"><span class="lien-suivant__mot">${T.suivant[suivante.domaine === 'ateliers' ? 'atelier' : 'projet']}</span><span class="lien-suivant__nom">${echapper(traduit(suivante, 'titre', lang))}</span></a>`
+    : '';
+
+  // De quoi parle la page : un projet (sans auteur déclaré, sauf indication de la fiche) ;
+  // un projet d'agence : l'agence en a conçu la lumière, Jimena y a contribué ;
+  // une page d'expérience en agence (hors liste, sans domaine) : l'agence.
+  const sujet = !p.domaine
+    ? { '@type': 'Organization', name: p.titre }
+    : {
+      '@type': 'CreativeWork',
+      name: traduit(p, 'titre', lang),
+      ...(p.annee ? { dateCreated: p.annee } : {}),
+      ...(p.agence ? { creator: { '@type': 'Organization', name: p.agence }, contributor: [JIMENA] } : {}),
+      ...(p.auteurs ? { creator: personnes(p.auteurs) } : {}),
+      ...(p.avec ? { contributor: personnes(p.avec) } : {}),
+    };
+
+  const html = remplir(gabarit('projet.html'), {
+    lang,
+    racine,
+    source: `content/projets/${p.slug}.md`,
+    titre,
+    titre_onglet: echapper(titreOnglet),
+    liens_langues: liensLangues(fichier),
+    seo: balisesSeo({
+      lang,
+      fichier,
+      titre: titreOnglet,
+      description,
       image: urlImage(p.images[0].fichier),
       donnees: {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        '@id': urlPage(`${p.slug}.html`, lang),
-        url: urlPage(`${p.slug}.html`, lang),
+        '@id': urlPage(fichier, lang),
+        url: urlPage(fichier, lang),
         name: traduit(p, 'titre', lang),
-        description: descriptionProjet(p, lang),
+        description,
         inLanguage: lang,
         isPartOf: SITE_WEB,
         primaryImageOfPage: urlImage(p.images[0].fichier),
-        // Collaborations : la page parle de l'agence ; sinon, du projet (sans auteur déclaré)
-        about: p.rubrique === 'collaborations'
-          ? { '@type': 'Organization', name: p.titre }
-          : {
-            '@type': 'CreativeWork',
-            name: traduit(p, 'titre', lang),
-            ...((p.accueil || '').match(/\b(19|20)\d{2}\b/) ? { dateCreated: p.accueil.match(/\b(19|20)\d{2}\b/)[0] } : {}),
-            // Auteurs et participants : uniquement s'ils sont indiqués dans le .md
-            ...(p.auteurs ? { creator: personnes(p.auteurs) } : {}),
-            ...(p.avec ? { contributor: personnes(p.avec) } : {}),
-          },
+        about: sujet,
       },
     }),
-    mise_en_page: p.rubrique === 'collaborations' ? 'agence' : 'projet',
-    classe_texte: p.texte_mobile_plein_ecran === 'oui' ? ' contenu--plein-ecran' : '',
-    texte: texteFiche(p, lang),
-    options_diaporama: p.diaporama === 'fixe' ? '' : ' data-auto data-delai="3000"',
-    diapos,
-    aria_precedent: TEXTES[lang].precedent_aria,
-    aria_suivant: TEXTES[lang].suivant_aria,
+    fiche,
+    options_diaporama: plusieurs && p.diaporama !== 'fixe' ? ' data-auto data-delai="5000"' : '',
+    diapos: p.images.map((img) => baliseDiapo(img.fichier, altImage(p, img.fichier, lang), racine)).join('\n'),
+    commandes_diaporama: commandes,
+    libelle_retour: T.retour,
     lien_suivant: lienSuivant,
-    selecteur_langue: selecteurLangue(`${p.slug}.html`, lang),
+    selecteur_langue: selecteurLangue(fichier, lang),
   });
-  ecrire(`${lang === 'fr' ? '' : 'en/'}${p.slug}.html`, html);
+  ecrire(`${lang === 'fr' ? '' : 'en/'}${fichier}`, html);
 }
+
+/* --- À propos (a-propos.html) : le gabarit d'une page projet ---------------------
+   Texte « ## a propos fr/en », renseignements « ## faits fr/en » de content/accueil.md,
+   puis le contact (tiré de l'en-tête), et une photo. */
+function construireAPropos(lang) {
+  const racine = lang === 'fr' ? '' : '../';
+  const T = TEXTES[lang];
+  const a = accueil.meta;
+  const fichier = 'a-propos.html';
+  const titreOnglet = `${T.a_propos_titre} | ${titreSite(lang)}`;
+  const description = texteBrut(accueil.sections[`description a propos ${lang}`]) || resumer(accueil.sections[`a propos ${lang}`]);
+
+  const contact = [
+    `<a href="mailto:${a.email}" class="lien-texte">${echapper(a.email)}</a>`,
+    `<a href="tel:${a.telephone.replace(/\s/g, '')}" class="lien-texte">${echapper(a.telephone)}</a>`,
+    `<a href="${echapperAttribut(a.adresse_lien)}" target="_blank" rel="noopener" class="lien-texte">${echapper(lignesAdresse().join(', '))}</a>`,
+    [`<a href="${echapperAttribut(a.instagram)}" target="_blank" rel="noopener" class="lien-texte">instagram</a>`,
+      ...(LINKEDIN ? [`<a href="${echapperAttribut(LINKEDIN)}" target="_blank" rel="noopener" class="lien-texte">linkedin</a>`] : [])].join(', '),
+  ].join('<br>');
+  const faits = [
+    faitsEnHtml(lireFaits(accueil.sections[`faits ${lang}`], `accueil (faits ${lang})`), lang),
+    `        <div><dt>${T.contact}</dt><dd>${contact}</dd></div>`,
+  ].filter(Boolean).join('\n');
+
+  const html = remplir(gabarit('projet.html'), {
+    lang,
+    racine,
+    source: 'content/accueil.md',
+    titre: `${echapper(NOM)}<br>${echapper(metier(lang))}`,
+    titre_onglet: echapper(titreOnglet),
+    liens_langues: liensLangues(fichier),
+    seo: balisesSeo({
+      lang,
+      fichier,
+      titre: titreOnglet,
+      description,
+      image: urlImage(a.photo_a_propos),
+      donnees: {
+        '@context': 'https://schema.org',
+        '@graph': [SITE_WEB, personne(lang), {
+          '@type': 'AboutPage',
+          '@id': urlPage(fichier, lang),
+          url: urlPage(fichier, lang),
+          name: titreOnglet,
+          description,
+          inLanguage: lang,
+          isPartOf: { '@id': `${SITE}#site` },
+          mainEntity: { '@id': `${SITE}#jimena` },
+        }],
+      },
+    }),
+    fiche: [
+      `      <p class="fiche__texte">${texteEnHtml(accueil.sections[`a propos ${lang}`], lang)}</p>`,
+      `      <dl class="faits">\n${faits}\n      </dl>`,
+    ].join('\n'),
+    options_diaporama: '',
+    diapos: baliseDiapo(a.photo_a_propos, texteBrut(accueil.sections[`photo a propos ${lang}`]) || NOM, racine),
+    commandes_diaporama: '',
+    libelle_retour: T.retour,
+    lien_suivant: '',
+    selecteur_langue: selecteurLangue(fichier, lang),
+  });
+  ecrire(`${lang === 'fr' ? '' : 'en/'}${fichier}`, html);
+}
+verifierImage(A.photo_a_propos, 'accueil (photo_a_propos)');
 
 /* --- Anciennes adresses ------------------------------------------------------
    « anciennes_pages: a, b » dans une fiche : a.html et b.html (et en/…)
    renvoient vers la page de la fiche, pour ne pas casser les liens existants
-   (ex. pages d'agence fusionnées). Absentes du sitemap. */
+   (pages d'agence remplacées par une page par projet). Absentes du sitemap. */
+const redirections = [];
 function construireRedirection(ancien, p, lang) {
   const cible = `${p.slug}.html`;
   const html = `<!DOCTYPE html>
@@ -569,23 +795,29 @@ function construireRedirection(ancien, p, lang) {
 </html>
 `;
   ecrire(`${lang === 'fr' ? '' : 'en/'}${ancien}.html`, html);
+  if (lang === 'fr') redirections.push(`${ancien}.html → ${cible}`);
 }
 
 /* --- Génération ---------------------------------------------------------------- */
+const RESERVES = ['index', 'projets', 'a-propos'];
+for (const p of projets) if (RESERVES.includes(p.slug)) avertir(`${p.slug} : ce nom de fiche est réservé à une page du site`);
+
 for (const lang of LANGUES) {
   construireAccueil(lang);
+  construireIndex(lang);
+  construireAPropos(lang);
   for (const p of projets) if (p.aUnePage) construireProjet(p, lang);
   for (const p of projets) {
     if (!p.aUnePage || !p.anciennes_pages) continue;
     for (const ancien of p.anciennes_pages.split(',').map((x) => x.trim()).filter(Boolean)) {
-      if (parSlug[ancien]) avertir(`${p.slug} : ancienne page « ${ancien} » encore utilisée par content/projets/${ancien}.md`);
+      if (parSlug[ancien] || RESERVES.includes(ancien)) avertir(`${p.slug} : ancienne page « ${ancien} » encore utilisée par une page du site`);
       else construireRedirection(ancien, p, lang);
     }
   }
 }
 
 /* --- sitemap.xml, robots.txt, llms.txt -------------------------------------- */
-const fichiersPages = ['index.html', ...projets.filter((p) => p.aUnePage).map((p) => `${p.slug}.html`)];
+const fichiersPages = ['index.html', 'projets.html', 'a-propos.html', ...projets.filter((p) => p.aUnePage).map((p) => `${p.slug}.html`)];
 ecrire('sitemap.xml', [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
@@ -603,18 +835,16 @@ ecrire('sitemap.xml', [
 ecrire('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 
 // llms.txt : résumé en texte simple pour les assistants IA (convention llmstxt.org)
-const rubriquesLlms = [
-  ['projets', 'Projets'],
-  ['collaborations', 'Collaborations avec des agences de conception lumière (le texte précise le rôle de Jimena)'],
-  ['events', 'Événements, workshops et conférences'],
-];
-// Texte Markdown sur une ligne (liens conservés)
-const enLigne = (texte = '') => texte.replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+// Texte Markdown sur une ligne (liens conservés, sans ce qui reste à préciser)
+const enLigne = (texte = '') => sansTrous(texte).replace(/&nbsp;/g, ' ').replace(/ \/\/ /g, ', ').replace(/\s+/g, ' ').trim();
+// Liens internes d'un texte → adresses complètes
+const liensComplets = (texte) => texte.replace(/\]\((?!https?:)([^)\s]+)\)/g, (_, url) => `](${SITE}${url})`);
 const ligneLlms = (p) => {
-  if (!p.aUnePage) return p.lien ? `- [${p.titre}](${p.lien})` : `- ${p.titre}`;
-  const credits = [p.auteurs && `Auteurs : ${p.auteurs}`, p.avec && `Avec : ${p.avec}`].filter(Boolean).join(' ; ');
-  const projetsAgence = p.credits.fr.map((b) => enLigne(b.texte)).filter(Boolean).join(' / ');
-  return `- [${p.titre}](${urlPage(`${p.slug}.html`, 'fr')})${credits ? ` (${credits})` : ''} — ${enLigne(p.sections.fr)}${projetsAgence ? ` Projets : ${projetsAgence}` : ''}`;
+  const detail = p.detail ? `, ${p.detail}` : '';
+  if (!p.aUnePage) return `- [${p.titre}](${p.lien})${detail}`;
+  const faits = p.faits.fr.map((f) => `${f.intitule} : ${enLigne(f.valeur)}`).filter((l) => !/ : $/.test(l)).join(' ; ');
+  const texte = enLigne(p.sections.fr);
+  return `- [${p.titre}](${urlPage(`${p.slug}.html`, 'fr')})${detail}${texte ? ` — ${texte}` : ''}${faits ? ` (${faits})` : ''}`;
 };
 ecrire('llms.txt', [
   `# ${NOM}`,
@@ -622,20 +852,23 @@ ecrire('llms.txt', [
   `> ${texteBrut(accueil.sections['description fr'])}`,
   `> ${texteBrut(accueil.sections['description en'])}`,
   '',
-  enLigne(accueil.sections['bio fr']),
+  liensComplets(enLigne(accueil.sections['a propos fr'])),
   '',
-  ...rubriquesLlms.flatMap(([rubrique, intitule]) => [
-    `## ${intitule}`,
+  ...DOMAINES.flatMap((domaine) => [
+    `## ${TEXTES.fr.filtres[domaine].replace(/^./, (c) => c.toUpperCase())}`,
     '',
-    ...projets
-      .filter((p) => p.rubrique === rubrique)
-      .sort((a, b) => (Number(a.ordre) || 99) - (Number(b.ordre) || 99))
-      .map(ligneLlms),
+    ...listes.filter((p) => p.domaine === domaine).map(ligneLlms),
     '',
   ]),
+  '## Autres pages',
+  '',
+  `- [Tous les projets](${urlPage('projets.html', 'fr')})`,
+  `- [À propos](${urlPage('a-propos.html', 'fr')})`,
+  ...projets.filter((p) => !p.listee && p.aUnePage).map(ligneLlms),
+  '',
   '## Contact',
   '',
-  `- Atelier : ${texteBrut(accueil.sections.adresse)}`,
+  `- Adresse : ${lignesAdresse().join(', ')}`,
   `- Téléphone : ${A.telephone}`,
   `- E-mail : ${A.email}`,
   `- Instagram : ${A.instagram}`,
@@ -661,4 +894,27 @@ for (const dossier of ['', 'en']) {
   }
 }
 
-console.log(`${ecrits.size} fichiers générés${avertissements ? `, ${avertissements} avertissement(s)` : ''}.`);
+/* --- Ce qui reste à préciser (pour Jimena) ---------------------------------- */
+const trous = [];
+const noterTrous = (ou, quoi, texte) => { if (aDesTrous(texte)) trous.push(`${ou} — ${quoi} : ${[...texte.matchAll(TROU)].map((m) => m[1]).join(' | ')}`); };
+for (const cle of ['accroche fr', 'a propos fr', 'en cours fr']) noterTrous('accueil.md', cle, accueil.sections[cle] || '');
+for (const p of projets) {
+  if (!p.aUnePage) continue;
+  noterTrous(`${p.slug}.md`, 'texte', p.sections.fr || '');
+  for (const f of p.faits.fr) noterTrous(`${p.slug}.md`, f.intitule, f.valeur);
+  for (const lang of LANGUES) {
+    const compte = (t) => [...(t || '').matchAll(TROU)].length;
+    if (lang !== 'fr' && compte(p.sections[lang]) + p.faits[lang].reduce((n, f) => n + compte(f.valeur), 0) !==
+      compte(p.sections.fr) + p.faits.fr.reduce((n, f) => n + compte(f.valeur), 0)) avertir(`${p.slug} : les trous « ??…?? » ne sont pas les mêmes en fr et en ${lang}`);
+  }
+}
+if (trous.length) {
+  console.log(`\n✎ ${trous.length} point(s) à préciser${MASQUER_TROUS ? ' (masqués)' : ' (visibles, suivis d\'un astérisque)'} :`);
+  for (const t of trous) console.log('  ' + t);
+}
+if (redirections.length) {
+  console.log('\n↪ Redirections (fr et en) :');
+  for (const r of redirections) console.log('  ' + r);
+}
+
+console.log(`\n${ecrits.size} fichiers générés${avertissements ? `, ${avertissements} avertissement(s)` : ''}.`);

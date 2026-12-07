@@ -12,60 +12,53 @@
   <link href="{{racine}}images/webclip.jpg" rel="apple-touch-icon">
 </head>
 <body class="accueil">
+  <!-- Retour sur l'accueil pendant la visite : l'écran reste allumé, sans repasser par le bleu (voir js/site.js) -->
+  <script>try{var e=sessionStorage.getItem('jz-accueil-etat'),n=performance.getEntriesByType('navigation')[0];if(e&&!(n&&n.type==='reload')){document.body.className+=' mode-blanc';document.documentElement.style.setProperty('--echelle',e)}}catch(x){}</script>
   <!-- Fond bleu (blanc en « mode blanc ») -->
   <div class="fond-couleur"></div>
 
-  <!-- Rond central : halo bleu (mode blanc) puis halo blanc (mode bleu, cliquable) -->
-  <div class="rond"><img src="{{racine}}images/rond-bleu.png" alt="" class="rond__bleu"></div>
-  <div class="rond rond--halo"><img src="{{racine}}images/rond-halo-blanc.png" alt="" class="rond__halo"><img src="{{racine}}images/rond-halo-orange.png" alt="" class="rond__halo rond__halo--survol"></div>
+  <!-- Rond central : l'interrupteur. Halo blanc sur l'écran bleu, halo bleu sur l'écran blanc.
+       Un clic allume, un autre éteint. -->
+  <button type="button" class="rond" aria-label="{{aria_halo}}"><img src="{{racine}}images/rond-halo-blanc.png" alt="" class="rond__halo"><img src="{{racine}}images/rond-bleu.png" alt="" class="rond__bleu"></button>
 
-  <!-- Jimena (haut gauche) -->
-  <div class="panneau panneau--jimena" data-panneau="bascule" data-mode-blanc data-echelle="1">
-    <h1 class="libelle"><a href="#">Jimena Zúñiga</a></h1>
-    <div class="contenu">{{bio}}</div>
-  </div>
+  <!-- Nom et métier (haut gauche) ; au survol, l'accroche -->
+  <header class="panneau panneau--jimena" data-panneau="bascule" data-echelle="0.5">
+    <h1 class="libelle"><a href="a-propos.html">Jimena Zúñiga<br>{{metier}}</a></h1>
+    <p class="contenu">{{accroche}}</p>
+  </header>
 
-  <!-- Projets (haut centre) -->
-  <div class="panneau panneau--projets" data-panneau data-mode-blanc data-echelle="0.3">
-    <a href="#" class="libelle">{{libelle_projets}}</a>
+  <!-- Projets à la une (haut centre) -->
+  <div class="panneau panneau--projets" data-panneau data-echelle="0.3">
+    <a href="projets.html" class="libelle">{{libelle_projets}}</a>
     <div class="contenu">{{liste_projets}}</div>
   </div>
 
   <!-- Langue (haut droite) -->
-  <nav class="langues" data-mode-blanc data-echelle="0.7">{{selecteur_langue}}</nav>
+  <nav class="langues" data-echelle="0.7">{{selecteur_langue}}</nav>
 
-  <!-- Contact (milieu gauche) -->
-  <div class="panneau panneau--contact" data-panneau data-mode-blanc data-echelle="0.5">
-    <a href="#" class="libelle">contact</a>
-    <div class="contenu">{{contact}}</div>
+  <!-- À propos (milieu gauche) et Instagram (milieu droite) : les deux mots verticaux quittent l'accueil -->
+  <a href="a-propos.html" class="libelle cote cote--gauche" data-echelle="1">{{libelle_a_propos}}</a>
+  <a href="{{instagram}}" target="_blank" rel="noopener" class="libelle cote cote--droite" data-echelle="0.4">instagram</a>
+
+  <!-- En cours (bas gauche) -->
+  <div class="panneau panneau--en-cours" data-panneau data-echelle="0.8"{{en_cours_masque}}>
+    <button type="button" class="libelle">{{libelle_en_cours}}</button>
+    <p class="contenu">{{en_cours}}</p>
   </div>
 
-  <!-- Instagram (milieu droite) -->
-  <div class="instagram">
-    <a href="{{instagram}}" target="_blank" class="libelle" data-mode-blanc data-echelle="0.4">instagram</a>
+  <!-- Ateliers et conférences (bas centre) -->
+  <div class="panneau panneau--ateliers" data-panneau data-echelle="0.3">
+    <a href="projets.html#ateliers" class="libelle">{{libelle_ateliers}}</a>
+    <div class="contenu">{{liste_ateliers}}</div>
   </div>
 
-  <!-- News (bas gauche) -->
-  <!-- L'image de la news (news_apercu) s'affiche au survol de tout l'encart,
-       libellé compris ; le texte est facultatif -->
-  <div class="panneau panneau--news" data-panneau data-mode-blanc data-echelle="0.8" data-apercu="news">
-    <a href="#" class="libelle">news</a>
-{{news}}
+  <!-- Contact (bas droite) -->
+  <div class="panneau panneau--contact" data-panneau data-echelle="0.6">
+    <a href="a-propos.html" class="libelle">contact</a>
+    <p class="contenu">{{contact}}</p>
   </div>
 
-  <!-- Collaborations (bas centre) -->
-  <div class="panneau panneau--collaborations" data-panneau data-mode-blanc data-echelle="0.3">
-    <a href="#" class="libelle">collaborations</a>
-    <div class="contenu">{{liste_collaborations}}</div>
-  </div>
-
-  <!-- Events (bas droite) -->
-  <div class="panneau panneau--events" data-panneau data-mode-blanc data-echelle="0.6">
-    <a href="#" class="libelle">events</a>
-    <div class="contenu">{{liste_events}}</div>
-  </div>
-
-  <!-- Aperçus affichés au survol des listes -->
+  <!-- Aperçus affichés au survol des listes : projets à gauche, ateliers à droite -->
 {{apercus}}
 
   <script src="{{racine}}js/site.js"></script>
