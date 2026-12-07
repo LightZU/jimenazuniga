@@ -225,6 +225,13 @@ button:focus-visible,
 
 /* 4. Accueil ------------------------------------------------------------- */
 
+/* L'accueil tient dans l'écran et rien n'en dépasse : les mots collés aux bords
+   (décalages négatifs) sont coupés par la page elle-même, sans élargir l'écran
+   d'un téléphone. */
+.racine-accueil {
+  overflow: hidden;
+}
+
 .accueil {
   color: var(--blanc);
   font-size: var(--taille);
@@ -237,7 +244,7 @@ button:focus-visible,
 
 /* Fond bleu plein écran (blanc en mode blanc) : aucun fondu */
 .fond-couleur {
-  position: fixed;
+  position: absolute;
   inset: 0;
   z-index: 5;
   background-color: var(--bleu);
@@ -258,7 +265,7 @@ button:focus-visible,
    un clic éteint. Halo blanc sur l'écran bleu, halo bleu sur l'écran blanc ;
    il ne change pas de couleur sous le pointeur. Sa taille suit le mot survolé. */
 .rond {
-  position: fixed;
+  position: absolute;
   top: 50%;
   left: 33.333%;
   z-index: 10;
@@ -304,7 +311,7 @@ button:focus-visible,
 /* Les huit points */
 .panneau,
 .cote {
-  position: fixed;
+  position: absolute;
   z-index: 15;
 }
 
@@ -423,7 +430,7 @@ button:focus-visible,
 /* Aperçus : image affichée au survol d'une ligne des listes, collée au bord,
    sur un tiers de l'écran. Jamais recadrée : une vignette 3:2 ou la photo entière. */
 .apercu {
-  position: fixed;
+  position: absolute;
   z-index: 25;
   display: none;
   width: calc((100% - var(--liste)) / 2);
@@ -618,6 +625,7 @@ button:focus-visible,
   grid-row: 1;
   min-width: 0;
   min-height: 0;
+  overflow: hidden; /* le compteur, collé au bord, ne dépasse pas de l'écran */
   -webkit-tap-highlight-color: transparent;
 }
 
