@@ -67,27 +67,38 @@
   <link href="../images/favicon.jpg" rel="icon" type="image/jpeg">
   <link href="../images/webclip.jpg" rel="apple-touch-icon">
 </head>
-<body class="page-projet page-projet--projet">
-  <!-- Fiche : titre (visible quand le texte est replié) et texte -->
-  <div class="fiche" data-panneau="bascule">
-    <h1 class="libelle"><a href="#">Narcisse &amp; Écho</a></h1>
-    <div class="contenu">Narcisse &amp; Écho is a project inspired by the Greek myth. We imagined a space of contemplation where sound and light are the protagonists. A place of contemplation with shimmering reflections which, appealing to our senses, leads us towards new perceptions. The spirit of these two figures is brought back into the room through the furniture: a mirrored portico and a seat with special acoustics. In collaboration with <a href="https://cavafairedubruit.fr/" target="_blank" class="lien-texte">Victor Mauro</a>.</div>
-  </div>
-
-  <a href="index.html" class="libelle lien-retour">back</a>
-
-  <!-- Diaporama -->
-  <div class="diaporama" data-auto data-delai="3000">
-    <div class="diaporama__masque">
-      <div class="diaporama__diapo"><img src="../images/narcisse-echo-01.jpg" srcset="../images/narcisse-echo-01-800.jpg 800w, ../images/narcisse-echo-01-1600.jpg 1600w, ../images/narcisse-echo-01.jpg 2000w" sizes="(max-width: 479px) 92vw, 59vw" alt="Narcisse &amp; Écho, project visual: room with water reflections, shimmering portal and acoustic seat" class="visuel visuel--7"></div>
-      <div class="diaporama__diapo"><img src="../images/narcisse-echo-02.jpg" srcset="../images/narcisse-echo-02-800.jpg 800w, ../images/narcisse-echo-02-1600.jpg 1600w, ../images/narcisse-echo-02.jpg 2000w" sizes="(max-width: 479px) 92vw, 50vw" alt="Narcisse &amp; Écho: rippling light reflections, like on the surface of water" class="visuel visuel--6"></div>
+<body class="page-projet">
+  <main class="projet">
+    <!-- Fiche : titre, ligne de détail, texte, puis renseignements -->
+    <div class="fiche">
+      <h1 class="libelle fiche__titre">Narcisse &amp; Écho</h1>
+      <p class="fiche__detail">2018, with Victor Mauro</p>
+      <p class="fiche__texte">Narcisse &amp; Écho is a project inspired by the Greek myth. We imagined a space of contemplation where sound and light are the protagonists. A place of contemplation with shimmering reflections which, appealing to our senses, leads us towards new perceptions. The spirit of these two figures is brought back into the room through the furniture: a mirrored portico and a seat with special acoustics.</p>
+      <dl class="faits">
+        <div><dt>Project</dt><dd>contemplation space, sound and light</dd></div>
+        <div><dt>Year</dt><dd>2018</dd></div>
+        <div><dt>Design</dt><dd>Jimena Zúñiga and <a href="https://cavafairedubruit.fr/" target="_blank" rel="noopener" class="lien-texte">Victor Mauro</a></dd></div>
+      </dl>
     </div>
-    <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="previous image"></div>
-    <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="next image"></div>
-  </div>
-  <a href="outillage-vernissage.html" class="lien-suivant">next project</a>
+
+    <!-- Photos : entières, contre le haut et le bord droit, remplacées sur place -->
+    <div class="diaporama" data-auto data-delai="5000">
+      <div class="diaporama__masque">
+        <div class="diaporama__diapo"><img src="../images/narcisse-echo-01.jpg" srcset="../images/narcisse-echo-01-800.jpg 800w, ../images/narcisse-echo-01-1600.jpg 1600w, ../images/narcisse-echo-01.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Narcisse &amp; Écho, project visual: room with water reflections, shimmering portal and acoustic seat" class="visuel"></div>
+        <div class="diaporama__diapo"><img src="../images/narcisse-echo-02.jpg" srcset="../images/narcisse-echo-02-800.jpg 800w, ../images/narcisse-echo-02-1600.jpg 1600w, ../images/narcisse-echo-02.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Narcisse &amp; Écho: rippling light reflections, like on the surface of water" class="visuel"></div>
+      </div>
+      <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="previous image"></div>
+      <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="next image"></div>
+      <button type="button" class="libelle diaporama__compteur" aria-label="next image">1/2</button>
+    </div>
+  </main>
 
   <nav class="langues"><a href="../narcisse-echo.html" lang="fr" hreflang="fr">fr</a><span>/</span><a href="narcisse-echo.html" lang="en" hreflang="en" class="langue-active" aria-current="page">en</a></nav>
+
+  <nav class="bas">
+    <a href="index.html" class="libelle lien-retour">back</a>
+    <a href="realisme-animal.html" class="libelle lien-suivant"><span class="lien-suivant__mot">next project</span><span class="lien-suivant__nom">Animal Realism</span></a>
+  </nav>
 
   <script src="../js/site.js"></script>
 </body>

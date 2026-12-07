@@ -67,27 +67,38 @@
   <link href="images/favicon.jpg" rel="icon" type="image/jpeg">
   <link href="images/webclip.jpg" rel="apple-touch-icon">
 </head>
-<body class="page-projet page-projet--projet">
-  <!-- Fiche : titre (visible quand le texte est replié) et texte -->
-  <div class="fiche" data-panneau="bascule">
-    <h1 class="libelle"><a href="#">Narcisse &amp; Écho</a></h1>
-    <div class="contenu">Narcisse &amp; Écho est un projet inspiré par le mythe grec. Nous avons imaginé un espace de contemplation où le son et la lumière sont les protagonistes. Un lieu de contemplation aux reflets chatoyants qui, faisant appel à nos sens, nous amène vers de nouvelles perceptions. L’esprit de ces deux entités est réinjecté dans la chambre à travers les éléments de mobilier : un portique miroitant et une assise à l’acoustique spéciale. En collaboration avec <a href="https://cavafairedubruit.fr/" target="_blank" class="lien-texte">Victor Mauro</a>.</div>
-  </div>
-
-  <a href="index.html" class="libelle lien-retour">back</a>
-
-  <!-- Diaporama -->
-  <div class="diaporama" data-auto data-delai="3000">
-    <div class="diaporama__masque">
-      <div class="diaporama__diapo"><img src="images/narcisse-echo-01.jpg" srcset="images/narcisse-echo-01-800.jpg 800w, images/narcisse-echo-01-1600.jpg 1600w, images/narcisse-echo-01.jpg 2000w" sizes="(max-width: 479px) 92vw, 59vw" alt="Narcisse &amp; Écho, perspective du projet : chambre aux reflets d'eau, portique miroitant et assise acoustique" class="visuel visuel--7"></div>
-      <div class="diaporama__diapo"><img src="images/narcisse-echo-02.jpg" srcset="images/narcisse-echo-02-800.jpg 800w, images/narcisse-echo-02-1600.jpg 1600w, images/narcisse-echo-02.jpg 2000w" sizes="(max-width: 479px) 92vw, 50vw" alt="Narcisse &amp; Écho : reflets lumineux ondoyants, comme à la surface de l'eau" class="visuel visuel--6"></div>
+<body class="page-projet">
+  <main class="projet">
+    <!-- Fiche : titre, ligne de détail, texte, puis renseignements -->
+    <div class="fiche">
+      <h1 class="libelle fiche__titre">Narcisse &amp; Écho</h1>
+      <p class="fiche__detail">2018, avec Victor Mauro</p>
+      <p class="fiche__texte">Narcisse &amp; Écho est un projet inspiré par le mythe grec. Nous avons imaginé un espace de contemplation où le son et la lumière sont les protagonistes. Un lieu de contemplation aux reflets chatoyants qui, faisant appel à nos sens, nous amène vers de nouvelles perceptions. L’esprit de ces deux entités est réinjecté dans la chambre à travers les éléments de mobilier : un portique miroitant et une assise à l’acoustique spéciale.</p>
+      <dl class="faits">
+        <div><dt>Projet</dt><dd>espace de contemplation, son et lumière</dd></div>
+        <div><dt>Année</dt><dd>2018</dd></div>
+        <div><dt>Conception</dt><dd>Jimena Zúñiga et <a href="https://cavafairedubruit.fr/" target="_blank" rel="noopener" class="lien-texte">Victor Mauro</a></dd></div>
+      </dl>
     </div>
-    <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="image précédente"></div>
-    <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="image suivante"></div>
-  </div>
-  <a href="outillage-vernissage.html" class="lien-suivant">projet suivant</a>
+
+    <!-- Photos : entières, contre le haut et le bord droit, remplacées sur place -->
+    <div class="diaporama" data-auto data-delai="5000">
+      <div class="diaporama__masque">
+        <div class="diaporama__diapo"><img src="images/narcisse-echo-01.jpg" srcset="images/narcisse-echo-01-800.jpg 800w, images/narcisse-echo-01-1600.jpg 1600w, images/narcisse-echo-01.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Narcisse &amp; Écho, perspective du projet : chambre aux reflets d'eau, portique miroitant et assise acoustique" class="visuel"></div>
+        <div class="diaporama__diapo"><img src="images/narcisse-echo-02.jpg" srcset="images/narcisse-echo-02-800.jpg 800w, images/narcisse-echo-02-1600.jpg 1600w, images/narcisse-echo-02.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Narcisse &amp; Écho : reflets lumineux ondoyants, comme à la surface de l'eau" class="visuel"></div>
+      </div>
+      <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="image précédente"></div>
+      <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="image suivante"></div>
+      <button type="button" class="libelle diaporama__compteur" aria-label="image suivante">1/2</button>
+    </div>
+  </main>
 
   <nav class="langues"><a href="narcisse-echo.html" lang="fr" hreflang="fr" class="langue-active" aria-current="page">fr</a><span>/</span><a href="en/narcisse-echo.html" lang="en" hreflang="en">en</a></nav>
+
+  <nav class="bas">
+    <a href="index.html" class="libelle lien-retour">retour</a>
+    <a href="realisme-animal.html" class="libelle lien-suivant"><span class="lien-suivant__mot">projet suivant</span><span class="lien-suivant__nom">Réalisme animal</span></a>
+  </nav>
 
   <script src="js/site.js"></script>
 </body>

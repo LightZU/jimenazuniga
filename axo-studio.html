@@ -55,26 +55,30 @@
   <link href="images/favicon.jpg" rel="icon" type="image/jpeg">
   <link href="images/webclip.jpg" rel="apple-touch-icon">
 </head>
-<body class="page-projet page-projet--agence">
-  <!-- Fiche : titre (visible quand le texte est replié) et texte -->
-  <div class="fiche" data-panneau="bascule">
-    <h1 class="libelle"><a href="#">Ax'o Studio</a></h1>
-    <div class="contenu">Ax'o Studio, éclairagiste à Paris, m'intègre dans l'équipe de réglages lumière pour les Galeries Lafayette. Depuis 2018 plusieurs sessions ont été organisées dans les magasins Galeries Lafayette de Marseille et de Nice.</div>
-  </div>
-
-  <a href="index.html" class="libelle lien-retour">back</a>
-
-  <!-- Diaporama -->
-  <div class="diaporama" data-auto data-delai="3000">
-    <div class="diaporama__masque">
-      <div class="diaporama__diapo"><img src="images/axo-studio-01.jpg" srcset="images/axo-studio-01-800.jpg 800w, images/axo-studio-01-1600.jpg 1600w, images/axo-studio-01.jpg 2000w" sizes="(max-width: 479px) 92vw, 59vw" alt="Réglages lumière aux Galeries Lafayette avec Ax'o Studio : espace mode éclairé, mobilier orange et mannequins" class="visuel visuel--7"></div>
+<body class="page-projet">
+  <main class="projet">
+    <!-- Fiche : titre, ligne de détail, texte, puis renseignements -->
+    <div class="fiche">
+      <h1 class="libelle fiche__titre">Ax'o Studio</h1>
+      <p class="fiche__detail">réglages lumière, Galeries Lafayette, depuis 2018</p>
+      <p class="fiche__texte">Ax'o Studio, éclairagiste à Paris, m'intègre dans l'équipe de réglages lumière pour les Galeries Lafayette. Depuis 2018 plusieurs sessions ont été organisées dans les magasins Galeries Lafayette de Marseille et de Nice.</p>
     </div>
-    <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="image précédente"></div>
-    <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="image suivante"></div>
-  </div>
-  <a href="aura-studio.html" class="lien-suivant">agence suivante</a>
+
+    <!-- Photos : entières, contre le haut et le bord droit, remplacées sur place -->
+    <div class="diaporama">
+      <div class="diaporama__masque">
+        <div class="diaporama__diapo"><img src="images/axo-studio-01.jpg" srcset="images/axo-studio-01-800.jpg 800w, images/axo-studio-01-1600.jpg 1600w, images/axo-studio-01.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Réglages lumière aux Galeries Lafayette avec Ax'o Studio : espace mode éclairé, mobilier orange et mannequins" class="visuel"></div>
+      </div>
+
+    </div>
+  </main>
 
   <nav class="langues"><a href="axo-studio.html" lang="fr" hreflang="fr" class="langue-active" aria-current="page">fr</a><span>/</span><a href="en/axo-studio.html" lang="en" hreflang="en">en</a></nav>
+
+  <nav class="bas">
+    <a href="index.html" class="libelle lien-retour">retour</a>
+
+  </nav>
 
   <script src="js/site.js"></script>
 </body>

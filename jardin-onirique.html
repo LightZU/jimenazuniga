@@ -56,27 +56,37 @@
   <link href="images/favicon.jpg" rel="icon" type="image/jpeg">
   <link href="images/webclip.jpg" rel="apple-touch-icon">
 </head>
-<body class="page-projet page-projet--projet">
-  <!-- Fiche : titre (visible quand le texte est replié) et texte -->
-  <div class="fiche" data-panneau="bascule">
-    <h1 class="libelle"><a href="#">Jardin Onirique</a></h1>
-    <div class="contenu">Jardin Onirique est une installation lumière réalisée dans le cadre des Fête des Lumières de Lyon en 2014. Il est le fruit d'un workshop entre les élèves de l'école d'architecture de Leipzig, de l'école de Wismar et des étudiants de l'IAE de Lyon. Une ambiance lumière suggère la douceur d'un rêve qui, de temps en temps - grâce à une programmation DMX - prend des allures saccadées et psychédéliques. Quand le rêve s’imprègne de révolution : lumières colorées, mais contrastées, soulèvent le paradoxe et l'équilibre de ces deux sujets.</div>
-  </div>
-
-  <a href="index.html" class="libelle lien-retour">back</a>
-
-  <!-- Diaporama -->
-  <div class="diaporama" data-auto data-delai="3000">
-    <div class="diaporama__masque">
-      <div class="diaporama__diapo"><img src="images/jardin-onirique-01.jpg" srcset="images/jardin-onirique-01-800.jpg 800w, images/jardin-onirique-01-1600.jpg 1600w, images/jardin-onirique-01.jpg 2000w" sizes="(max-width: 479px) 92vw, 59vw" alt="Jardin Onirique, Fête des Lumières de Lyon 2014 : sphères lumineuses et feuillages éclairés en rouge" class="visuel visuel--7"></div>
-      <div class="diaporama__diapo"><img src="images/jardin-onirique-02.jpg" srcset="images/jardin-onirique-02-800.jpg 800w, images/jardin-onirique-02.jpg 1500w" sizes="(max-width: 479px) 200vw, 65vw" alt="Jardin Onirique : arbre éclairé en rose et bleu devant une façade, installation lumière à Lyon" class="visuel visuel--6 visuel--plein"></div>
+<body class="page-projet">
+  <main class="projet">
+    <!-- Fiche : titre, ligne de détail, texte, puis renseignements -->
+    <div class="fiche">
+      <h1 class="libelle fiche__titre">Jardin Onirique</h1>
+      <p class="fiche__detail">Fête des Lumières, Lyon, 2014</p>
+      <p class="fiche__texte">Jardin Onirique est une installation lumière réalisée dans le cadre des Fête des Lumières de Lyon en 2014. Il est le fruit d'un workshop entre les élèves de l'école d'architecture de Leipzig, de l'école de Wismar et des étudiants de l'IAE de Lyon. Une ambiance lumière suggère la douceur d'un rêve qui, de temps en temps - grâce à une programmation DMX - prend des allures saccadées et psychédéliques. Quand le rêve s’imprègne de révolution : lumières colorées, mais contrastées, soulèvent le paradoxe et l'équilibre de ces deux sujets.</p>
+      <dl class="faits">
+        <div><dt>Cadre</dt><dd>Fête des Lumières de Lyon</dd></div>
+        <div><dt>Année</dt><dd>2014</dd></div>
+      </dl>
     </div>
-    <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="image précédente"></div>
-    <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="image suivante"></div>
-  </div>
-  <a href="pedalo-dynamo.html" class="lien-suivant">projet suivant</a>
+
+    <!-- Photos : entières, contre le haut et le bord droit, remplacées sur place -->
+    <div class="diaporama" data-auto data-delai="5000">
+      <div class="diaporama__masque">
+        <div class="diaporama__diapo"><img src="images/jardin-onirique-01.jpg" srcset="images/jardin-onirique-01-800.jpg 800w, images/jardin-onirique-01-1600.jpg 1600w, images/jardin-onirique-01.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Jardin Onirique, Fête des Lumières de Lyon 2014 : sphères lumineuses et feuillages éclairés en rouge" class="visuel"></div>
+        <div class="diaporama__diapo"><img src="images/jardin-onirique-02.jpg" srcset="images/jardin-onirique-02-800.jpg 800w, images/jardin-onirique-02.jpg 1500w" sizes="(max-width: 699px) 100vw, 58vw" alt="Jardin Onirique : arbre éclairé en rose et bleu devant une façade, installation lumière à Lyon" class="visuel"></div>
+      </div>
+      <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="image précédente"></div>
+      <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="image suivante"></div>
+      <button type="button" class="libelle diaporama__compteur" aria-label="image suivante">1/2</button>
+    </div>
+  </main>
 
   <nav class="langues"><a href="jardin-onirique.html" lang="fr" hreflang="fr" class="langue-active" aria-current="page">fr</a><span>/</span><a href="en/jardin-onirique.html" lang="en" hreflang="en">en</a></nav>
+
+  <nav class="bas">
+    <a href="index.html" class="libelle lien-retour">retour</a>
+    <a href="micro-architecture-lumiere.html" class="libelle lien-suivant"><span class="lien-suivant__mot">projet suivant</span><span class="lien-suivant__nom">Micro-architecture lumière</span></a>
+  </nav>
 
   <script src="js/site.js"></script>
 </body>

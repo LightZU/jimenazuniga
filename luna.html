@@ -67,28 +67,40 @@
   <link href="images/favicon.jpg" rel="icon" type="image/jpeg">
   <link href="images/webclip.jpg" rel="apple-touch-icon">
 </head>
-<body class="page-projet page-projet--projet">
-  <!-- Fiche : titre (visible quand le texte est replié) et texte -->
-  <div class="fiche" data-panneau="bascule">
-    <h1 class="libelle"><a href="#">Luna</a></h1>
-    <div class="contenu contenu--plein-ecran">Luna est une applique murale en granit du Sidobre. Sa texture bouchardée éclairée par une lumière rasante nous dévoile une surface lunaire aux multiples brillances. En collaboration avec <a href="https://www.xn--avafairedubruit-dmb.fr/" target="_blank" class="lien-texte">Victor Mauro</a>. Réalisé avec les <a href="https://www.ateliersvabregranit.com/" target="_blank" class="lien-texte">Ateliers de Vabre Granit</a>, l'<a href="https://www.granit-pierres-sidobre.fr/objectifs" target="_blank" class="lien-texte">association Granit et Pierres du Sidobre</a>, <a href="http://www.svtu.fr/" target="_blank" class="lien-texte">SVTU</a> et <a href="https://www.iguzzini.com/fr/" target="_blank" class="lien-texte">iGuzzini</a>.<br><br>«La Madre Luna, hoy vestida de toda su redondez, los bañaba con su mejor luz…» Rafael Dumett, El espía del Inca.</div>
-  </div>
-
-  <a href="index.html" class="libelle lien-retour">back</a>
-
-  <!-- Diaporama -->
-  <div class="diaporama" data-auto data-delai="3000">
-    <div class="diaporama__masque">
-      <div class="diaporama__diapo"><img src="images/luna-01.jpg" srcset="images/luna-01-800.jpg 800w, images/luna-01.jpg 1500w" sizes="(max-width: 479px) 200vw, 65vw" alt="Luna, applique murale en granit du Sidobre : surface bouchardée en lumière rasante, aspect lunaire" class="visuel visuel--6 visuel--plein"></div>
-      <div class="diaporama__diapo"><img src="images/luna-02.jpg" srcset="images/luna-02-800.jpg 800w, images/luna-02.jpg 1000w" sizes="(max-width: 479px) 92vw, 50vw" alt="Luna allumée : halo de lumière autour du disque central sur le granit bouchardé" class="visuel visuel--6"></div>
-      <div class="diaporama__diapo"><img src="images/cadran-01.jpg" srcset="images/cadran-01-800.jpg 800w, images/cadran-01-1600.jpg 1600w, images/cadran-01.jpg 2000w" sizes="(max-width: 479px) 92vw, 50vw" alt="Cadran, autre luminaire en granit du Sidobre créé avec Victor Mauro, ici éteint" class="visuel visuel--6"></div>
+<body class="page-projet">
+  <main class="projet">
+    <!-- Fiche : titre, ligne de détail, texte, puis renseignements -->
+    <div class="fiche">
+      <h1 class="libelle fiche__titre">Luna</h1>
+      <p class="fiche__detail">applique en granit, 2021, avec Victor Mauro</p>
+      <p class="fiche__texte">Luna est une applique murale en granit du Sidobre. Sa texture bouchardée éclairée par une lumière rasante nous dévoile une surface lunaire aux multiples brillances.<br><br>«La Madre Luna, hoy vestida de toda su redondez, los bañaba con su mejor luz…» Rafael Dumett, El espía del Inca.</p>
+      <dl class="faits">
+        <div><dt>Objet</dt><dd>applique murale en granit du Sidobre</dd></div>
+        <div><dt>Année</dt><dd>2021</dd></div>
+        <div><dt>Conception</dt><dd>Jimena Zúñiga et <a href="https://www.xn--avafairedubruit-dmb.fr/" target="_blank" rel="noopener" class="lien-texte">Victor Mauro</a></dd></div>
+        <div><dt>Réalisation</dt><dd><a href="https://www.ateliersvabregranit.com/" target="_blank" rel="noopener" class="lien-texte">Ateliers de Vabre Granit</a>, <a href="https://www.granit-pierres-sidobre.fr/objectifs" target="_blank" rel="noopener" class="lien-texte">association Granit et Pierres du Sidobre</a>, <a href="http://www.svtu.fr/" target="_blank" rel="noopener" class="lien-texte">SVTU</a>, <a href="https://www.iguzzini.com/fr/" target="_blank" rel="noopener" class="lien-texte">iGuzzini</a></dd></div>
+      </dl>
     </div>
-    <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="image précédente"></div>
-    <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="image suivante"></div>
-  </div>
-  <a href="realisme-animal.html" class="lien-suivant">projet suivant</a>
+
+    <!-- Photos : entières, contre le haut et le bord droit, remplacées sur place -->
+    <div class="diaporama" data-auto data-delai="5000">
+      <div class="diaporama__masque">
+        <div class="diaporama__diapo"><img src="images/luna-01.jpg" srcset="images/luna-01-800.jpg 800w, images/luna-01.jpg 1500w" sizes="(max-width: 699px) 100vw, 58vw" alt="Luna, applique murale en granit du Sidobre : surface bouchardée en lumière rasante, aspect lunaire" class="visuel"></div>
+        <div class="diaporama__diapo"><img src="images/luna-02.jpg" srcset="images/luna-02-800.jpg 800w, images/luna-02.jpg 1000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Luna allumée : halo de lumière autour du disque central sur le granit bouchardé" class="visuel"></div>
+        <div class="diaporama__diapo"><img src="images/cadran-01.jpg" srcset="images/cadran-01-800.jpg 800w, images/cadran-01-1600.jpg 1600w, images/cadran-01.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Cadran, autre luminaire en granit du Sidobre créé avec Victor Mauro, ici éteint" class="visuel"></div>
+      </div>
+      <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="image précédente"></div>
+      <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="image suivante"></div>
+      <button type="button" class="libelle diaporama__compteur" aria-label="image suivante">1/3</button>
+    </div>
+  </main>
 
   <nav class="langues"><a href="luna.html" lang="fr" hreflang="fr" class="langue-active" aria-current="page">fr</a><span>/</span><a href="en/luna.html" lang="en" hreflang="en">en</a></nav>
+
+  <nav class="bas">
+    <a href="index.html" class="libelle lien-retour">retour</a>
+    <a href="zac-du-moulon.html" class="libelle lien-suivant"><span class="lien-suivant__mot">projet suivant</span><span class="lien-suivant__nom">ZAC du Moulon</span></a>
+  </nav>
 
   <script src="js/site.js"></script>
 </body>

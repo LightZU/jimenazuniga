@@ -49,7 +49,7 @@
         "telephone": "+33782840385",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "140 Rue Sainte",
+          "streetAddress": "140 rue Sainte",
           "postalCode": "13007",
           "addressLocality": "Marseille",
           "addressCountry": "FR"
@@ -104,87 +104,66 @@
   <link href="images/webclip.jpg" rel="apple-touch-icon">
 </head>
 <body class="accueil">
+  <!-- Retour sur l'accueil pendant la visite : l'écran reste allumé, sans repasser par le bleu (voir js/site.js) -->
+  <script>try{var e=sessionStorage.getItem('jz-accueil-etat'),n=performance.getEntriesByType('navigation')[0];if(e&&!(n&&n.type==='reload')){document.body.className+=' mode-blanc';document.documentElement.style.setProperty('--echelle',e)}}catch(x){}</script>
   <!-- Fond bleu (blanc en « mode blanc ») -->
   <div class="fond-couleur"></div>
 
-  <!-- Rond central : halo bleu (mode blanc) puis halo blanc (mode bleu, cliquable) -->
-  <div class="rond"><img src="images/rond-bleu.png" alt="" class="rond__bleu"></div>
-  <div class="rond rond--halo"><img src="images/rond-halo-blanc.png" alt="" class="rond__halo"><img src="images/rond-halo-orange.png" alt="" class="rond__halo rond__halo--survol"></div>
+  <!-- Rond central : l'interrupteur. Halo blanc sur l'écran bleu, halo bleu sur l'écran blanc.
+       Un clic allume, un autre éteint. -->
+  <button type="button" class="rond" aria-label="Allumer ou éteindre l'écran"><img src="images/rond-halo-blanc.png" alt="" class="rond__halo"><img src="images/rond-bleu.png" alt="" class="rond__bleu"></button>
 
-  <!-- Jimena (haut gauche) -->
-  <div class="panneau panneau--jimena" data-panneau="bascule" data-mode-blanc data-echelle="1">
-    <h1 class="libelle"><a href="#">Jimena Zúñiga</a></h1>
-    <div class="contenu">Suite à l’obtention de mon diplôme en Design d’Espace à l’<a href="https://ecole-boulle.org/" target="_blank" class="lien-texte">École Boulle</a> et une formation à l’<a href="https://www.escolamassana.cat/en" target="_blank" class="lien-texte">École de Design Massana</a> de Barcelone, je choisis de travailler la lumière comme médium principal. Une licence professionnelle en <a href="https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage" target="_blank" class="lien-texte">Conception et Management en Éclairage</a>, à Lyon, m’a permis d’approfondir mes connaissances techniques de cet outil, que je réfléchis et mets en application dans mes projets. Après une expérience en agences, je développe mes propres projets en mêlant design et lumière à travers une pratique indépendante. Aujourd’hui, mon activité trouve son équilibre entre une démarche de collaboration avec différents studios de conception lumière et une réflexion personnelle que je mène dans mes projets.</div>
-  </div>
+  <!-- Nom et métier (haut gauche) ; au survol, l'accroche -->
+  <header class="panneau panneau--jimena" data-panneau="bascule" data-echelle="0.5">
+    <h1 class="libelle"><a href="a-propos.html">Jimena Zúñiga<br>conceptrice lumière</a></h1>
+    <p class="contenu">Je conçois la lumière d'expositions, d'intérieurs et d'espaces publics, <span class="a-preciser" title="À préciser">de l'esquisse aux réglages sur site</span>. Depuis 2025, j'éclaire les expositions temporaires du musée Courbet, à Ornans, aux côtés des scénographes FandD. En indépendante, je conduis aussi des projets pour des agences de conception lumière : résidences privées, boutiques, patrimoine, espace public.</p>
+  </header>
 
-  <!-- Projets (haut centre) -->
-  <div class="panneau panneau--projets" data-panneau data-mode-blanc data-echelle="0.3">
-    <a href="#" class="libelle">projets</a>
-    <div class="contenu"><a href="realisme-animal.html" class="lien-liste" data-apercu="realisme-animal">Réalisme animal, 2026</a><br><a href="chambre-d-echo.html" class="lien-liste" data-apercu="chambre-d-echo">Chambre d’écho – Eva Jospin, 2025</a><br><a href="paysages-de-marche.html" class="lien-liste" data-apercu="paysages-de-marche">Paysages de marche, 2025</a><br><a href="enso-variations.html" class="lien-liste" data-apercu="enso-variations">Enso Variations, 2023</a><br><a href="luna.html" class="lien-liste" data-apercu="luna">Luna, 2021</a><br><a href="cadran.html" class="lien-liste" data-apercu="cadran">Cadran, 2020</a><br><a href="disruptive-rain.html" class="lien-liste" data-apercu="disruptive-rain">Disruptive rain, 2019</a><br><a href="outillage-vernissage.html" class="lien-liste" data-apercu="outillage-vernissage">Outillage Vernissage, 2018</a><br><a href="narcisse-echo.html" class="lien-liste" data-apercu="narcisse-echo">Narcisse &amp; Écho, 2018</a><br><a href="pedalo-dynamo.html" class="lien-liste" data-apercu="pedalo-dynamo">Pédalo Dynamo, 2017</a><br><a href="jardin-onirique.html" class="lien-liste" data-apercu="jardin-onirique">Jardin Onirique, 2014</a><br><a href="micro-architecture-lumiere.html" class="lien-liste" data-apercu="micro-architecture-lumiere">Micro-architecture lumière, 2012</a></div>
+  <!-- Projets à la une (haut centre) -->
+  <div class="panneau panneau--projets" data-panneau data-echelle="0.3">
+    <a href="projets.html" class="libelle">projets</a>
+    <div class="contenu"><a href="realisme-animal.html" class="lien-liste" data-apercu="realisme-animal"><span class="nom">Réalisme animal</span><span class="detail">musée Courbet, Ornans, 2026</span></a><a href="chambre-d-echo.html" class="lien-liste" data-apercu="chambre-d-echo"><span class="nom">Chambre d’écho – Eva Jospin</span><span class="detail">Atelier Courbet, Ornans, 2025</span></a><a href="paysages-de-marche.html" class="lien-liste" data-apercu="paysages-de-marche"><span class="nom">Paysages de marche</span><span class="detail">musée Courbet, Ornans, 2025</span></a><a href="tour-monastere-de-lerins.html" class="lien-liste" data-apercu="tour-monastere-de-lerins"><span class="nom">Tour-monastère de Lérins</span><span class="detail">Cannes, 2026, avec Les Ateliers de l'Eclairage</span></a><a href="chalet-prive.html" class="lien-liste" data-apercu="chalet-prive"><span class="nom">Chalet privé</span><span class="detail">Suisse, avec Les Ateliers de l'Eclairage</span></a><a href="pop-lamborghini.html" class="lien-liste" data-apercu="pop-lamborghini"><span class="nom">Pop Lamborghini</span><span class="detail">Cité de l'automobile, Mulhouse, avec Aura Studio</span></a><a href="enso-variations.html" class="lien-liste" data-apercu="enso-variations"><span class="nom">Enso Variations</span><span class="detail">Nuit Blanche, Paris, 2023</span></a><a href="cadran.html" class="lien-liste" data-apercu="cadran"><span class="nom">Cadran</span><span class="detail">objet lumineux en granit, 2020, avec Victor Mauro</span></a><a href="projets.html" class="lien-liste lien-liste--tous">tous les projets</a></div>
   </div>
 
   <!-- Langue (haut droite) -->
-  <nav class="langues" data-mode-blanc data-echelle="0.7"><a href="index.html" lang="fr" hreflang="fr" class="langue-active" aria-current="page">fr</a><span>/</span><a href="en/index.html" lang="en" hreflang="en">en</a></nav>
+  <nav class="langues" data-echelle="0.7"><a href="index.html" lang="fr" hreflang="fr" class="langue-active" aria-current="page">fr</a><span>/</span><a href="en/index.html" lang="en" hreflang="en">en</a></nav>
 
-  <!-- Contact (milieu gauche) -->
-  <div class="panneau panneau--contact" data-panneau data-mode-blanc data-echelle="0.5">
-    <a href="#" class="libelle">contact</a>
-    <div class="contenu"><a href="https://www.google.com/maps/search/?api=1&amp;query=140+Rue+Sainte,+13007+Marseille" target="_blank" class="lien-texte lien-texte--orange-mobile">MOA Architecture<br>140 Rue Sainte<br>13007 Marseille</a><br><a href="tel:+33782840385" class="lien-texte lien-texte--orange-mobile">+33 7 82 84 03 85</a><br><a href="mailto:contact@jimenazuniga.com" class="lien-texte lien-texte--orange-mobile">contact@jimenazuniga.com</a></div>
+  <!-- À propos (milieu gauche) et Instagram (milieu droite) : les deux mots verticaux quittent l'accueil -->
+  <a href="a-propos.html" class="libelle cote cote--gauche" data-echelle="1">à propos</a>
+  <a href="https://www.instagram.com/zu.jime/" target="_blank" rel="noopener" class="libelle cote cote--droite" data-echelle="0.4">instagram</a>
+
+  <!-- En cours (bas gauche) -->
+  <div class="panneau panneau--en-cours" data-panneau data-echelle="0.8">
+    <button type="button" class="libelle">en cours</button>
+    <p class="contenu"><span class="nom"><span class="a-preciser" title="À préciser">Une ligne à écrire</span></span><span class="detail"><span class="a-preciser" title="À préciser">Le projet du moment ou la prochaine exposition, avec sa date.</span></span></p>
   </div>
 
-  <!-- Instagram (milieu droite) -->
-  <div class="instagram">
-    <a href="https://www.instagram.com/zu.jime/" target="_blank" class="libelle" data-mode-blanc data-echelle="0.4">instagram</a>
+  <!-- Ateliers et conférences (bas centre) -->
+  <div class="panneau panneau--ateliers" data-panneau data-echelle="0.3">
+    <a href="projets.html#ateliers" class="libelle">ateliers et conférences</a>
+    <div class="contenu"><a href="nuit-de-la-poesie.html" class="lien-liste" data-apercu="nuit-de-la-poesie"><span class="nom">Nuit de la Poésie</span><span class="detail">atelier, Arles, 2023</span></a><a href="workshop-esadmm.html" class="lien-liste" data-apercu="workshop-esadmm"><span class="nom">Workshop à l'ESADMM</span><span class="detail">atelier, Marseille, 2022</span></a><a href="https://youtu.be/CzOUlxXxuaE" target="_blank" rel="noopener" class="lien-liste" data-apercu="pecha-kucha-ace"><span class="nom">Pecha Kucha ACE</span><span class="detail">conférence, 2019, vidéo</span></a><a href="https://youtu.be/-o8ZnuiqPxA" target="_blank" rel="noopener" class="lien-liste" data-apercu="parlons-lumiere"><span class="nom">Parlons Lumière</span><span class="detail">conférence, École Boulle, 2018, vidéo</span></a><a href="social-lightscapes.html" class="lien-liste" data-apercu="social-lightscapes"><span class="nom">Social Lightscapes</span><span class="detail">atelier, PLDC, Paris, 2017</span></a></div>
   </div>
 
-  <!-- News (bas gauche) -->
-  <!-- L'image de la news (news_apercu) s'affiche au survol de tout l'encart,
-       libellé compris ; le texte est facultatif -->
-  <div class="panneau panneau--news" data-panneau data-mode-blanc data-echelle="0.8" data-apercu="news">
-    <a href="#" class="libelle">news</a>
-
+  <!-- Contact (bas droite) -->
+  <div class="panneau panneau--contact" data-panneau data-echelle="0.6">
+    <a href="a-propos.html" class="libelle">contact</a>
+    <p class="contenu"><a href="mailto:contact@jimenazuniga.com">contact@jimenazuniga.com</a><a href="tel:+33782840385">+33 7 82 84 03 85</a><a href="https://www.google.com/maps/search/?api=1&amp;query=140+Rue+Sainte,+13007+Marseille" target="_blank" rel="noopener">140 rue Sainte, 13007 Marseille</a><a href="https://www.linkedin.com/in/jimena-zuniga-6135415b/" target="_blank" rel="noopener">linkedin</a></p>
   </div>
 
-  <!-- Collaborations (bas centre) -->
-  <div class="panneau panneau--collaborations" data-panneau data-mode-blanc data-echelle="0.3">
-    <a href="#" class="libelle">collaborations</a>
-    <div class="contenu"><a href="les-ateliers-de-leclairage.html" class="lien-liste" data-apercu="les-ateliers-de-leclairage">Les Ateliers de l'Eclairage, depuis 2020</a><a href="scene-publique.html" class="lien-liste" data-apercu="scene-publique">Scène Publique, 2019-2024</a><a href="aura-studio.html" class="lien-liste" data-apercu="aura-studio">Aura Studio, 2018-2020</a><a href="axo-studio.html" class="lien-liste" data-apercu="axo-studio">Ax’o studio, 2018</a><a href="8-18.html" class="lien-liste" data-apercu="8-18">8'18", 2018</a><a href="voyons-voir.html" class="lien-liste" data-apercu="voyons-voir">Voyons Voir, 2016-2018</a><a href="pluz.html" class="lien-liste" data-apercu="pluz">pLuz, 2016</a><a href="http://www.ingelux.com/" target="_blank" class="lien-liste" data-apercu="ingelux">Ingélux, 2014-2015</a><a href="dumas-lumiere.html" class="lien-liste" data-apercu="dumas-lumiere">Dumas lumière, 2012</a></div>
-  </div>
-
-  <!-- Events (bas droite) -->
-  <div class="panneau panneau--events" data-panneau data-mode-blanc data-echelle="0.6">
-    <a href="#" class="libelle">events</a>
-    <div class="contenu"><a href="nuit-de-la-poesie.html" class="lien-texte" data-apercu="nuit-de-la-poesie">Nuit de la Poésie</a><br><a href="workshop-esadmm.html" class="lien-texte" data-apercu="workshop-esadmm">Workshop à l'ESADMM</a><br><a href="social-lightscapes.html" class="lien-texte" data-apercu="social-lightscapes">Social Lightscapes</a><br><a href="https://youtu.be/CzOUlxXxuaE" target="_blank" class="lien-texte lien-texte--orange-mobile" data-apercu="pecha-kucha-ace">Pecha Kucha ACE</a><br><a href="https://youtu.be/-o8ZnuiqPxA" target="_blank" class="lien-texte lien-texte--orange-mobile" data-apercu="parlons-lumieres">Parlons Lumieres</a></div>
-  </div>
-
-  <!-- Aperçus affichés au survol des listes -->
-  <img src="images/8-18-apercu.jpg" alt="" id="apercu-8-18" class="apercu apercu--bas-droite">
-  <img src="images/aura-studio-apercu.jpg" alt="" id="apercu-aura-studio" class="apercu apercu--bas-droite">
-  <img src="images/axo-studio-apercu.jpg" alt="" id="apercu-axo-studio" class="apercu apercu--centre-droite">
-  <img src="images/cadran-luminaire-granit-sidobre-apercu.jpg" alt="" id="apercu-cadran" class="apercu apercu--haut-gauche">
-  <img src="images/chambre-d-echo-eclairage-atelier-courbet-2025-apercu.jpg" alt="" id="apercu-chambre-d-echo" class="apercu apercu--bas-gauche">
-  <img src="images/disruptive-rain-apercu.jpg" alt="" id="apercu-disruptive-rain" class="apercu apercu--bas-gauche">
-  <img src="images/dumas-lumiere-apercu.jpg" alt="" id="apercu-dumas-lumiere" class="apercu apercu--bas-droite">
-  <img src="images/enso-variations-conception-lumiere-nuit-blanche-2023-apercu.jpg" alt="" id="apercu-enso-variations" class="apercu apercu--bas-gauche">
-  <img src="images/ingelux-apercu.jpg" alt="" id="apercu-ingelux" class="apercu apercu--haut-droite">
-  <img src="images/jardin-onirique-apercu.jpg" alt="" id="apercu-jardin-onirique" class="apercu apercu--centre-gauche">
-  <img src="images/les-ateliers-de-leclairage-apercu.jpg" alt="" id="apercu-les-ateliers-de-leclairage" class="apercu apercu--bas-droite">
-  <img src="images/luna-applique-granit-sidobre-apercu.jpg" alt="" id="apercu-luna" class="apercu apercu--centre-gauche">
-  <img src="images/micro-architecture-lumiere-apercu.jpg" alt="" id="apercu-micro-architecture-lumiere" class="apercu apercu--bas-gauche">
-  <img src="images/narcisse-echo-apercu.jpg" alt="" id="apercu-narcisse-echo" class="apercu apercu--centre-gauche">
-  <img src="images/nuit-de-la-poesie-apercu.jpg" alt="" id="apercu-nuit-de-la-poesie" class="apercu apercu--haut-droite">
-  <img src="images/outillage-vernissage-apercu.jpg" alt="" id="apercu-outillage-vernissage" class="apercu apercu--haut-gauche">
-  <img src="images/parlons-lumieres-apercu.jpg" alt="" id="apercu-parlons-lumieres" class="apercu apercu--centre-droite">
-  <img src="images/paysages-de-marche-eclairage-musee-courbet-2025-apercu.jpg" alt="" id="apercu-paysages-de-marche" class="apercu apercu--centre-gauche">
-  <img src="images/pecha-kucha-ace-apercu.jpg" alt="" id="apercu-pecha-kucha-ace" class="apercu apercu--haut-droite">
-  <img src="images/pedalo-dynamo-apercu.jpg" alt="" id="apercu-pedalo-dynamo" class="apercu apercu--haut-gauche">
-  <img src="images/pluz-apercu.jpg" alt="" id="apercu-pluz" class="apercu apercu--centre-droite">
-  <img src="images/realisme-animal-eclairage-musee-courbet-2026-apercu.jpg" alt="" id="apercu-realisme-animal" class="apercu apercu--haut-gauche">
-  <img src="images/scene-publique-01.jpg" alt="" id="apercu-scene-publique" class="apercu apercu--haut-droite">
-  <img src="images/social-lightscapes-apercu.jpg" alt="" id="apercu-social-lightscapes" class="apercu apercu--haut-droite">
-  <img src="images/voyons-voir-pierre-herme-02.jpg" alt="" id="apercu-voyons-voir" class="apercu apercu--haut-droite">
-  <img src="images/workshop-esadmm-apercu.jpg" alt="" id="apercu-workshop-esadmm" class="apercu apercu--centre-droite">
-  <img src="images/news-apercu.jpg" alt="" id="apercu-news" class="apercu apercu--haut-gauche">
+  <!-- Aperçus affichés au survol des listes : projets à gauche, ateliers à droite -->
+  <img src="images/realisme-animal-eclairage-musee-courbet-2026-apercu.jpg" width="800" height="533" alt="" id="apercu-realisme-animal" class="apercu apercu--haut-gauche" loading="lazy">
+  <img src="images/chambre-d-echo-eclairage-atelier-courbet-2025-apercu.jpg" width="800" height="600" alt="" id="apercu-chambre-d-echo" class="apercu apercu--centre-gauche" loading="lazy">
+  <img src="images/paysages-de-marche-eclairage-musee-courbet-2025-apercu.jpg" width="800" height="533" alt="" id="apercu-paysages-de-marche" class="apercu apercu--bas-gauche" loading="lazy">
+  <img src="images/les-ateliers-de-leclairage-mise-en-lumiere-abbaye-lerins-03-800.jpg" width="800" height="1067" alt="" id="apercu-tour-monastere-de-lerins" class="apercu apercu--haut-gauche" loading="lazy">
+  <img src="images/les-ateliers-de-leclairage-conception-lumiere-chalet-suisse-01-800.jpg" width="800" height="533" alt="" id="apercu-chalet-prive" class="apercu apercu--centre-gauche" loading="lazy">
+  <img src="images/aura-studio-pop-lamborghini-01-800.jpg" width="800" height="599" alt="" id="apercu-pop-lamborghini" class="apercu apercu--bas-gauche" loading="lazy">
+  <img src="images/enso-variations-conception-lumiere-nuit-blanche-2023-apercu.jpg" width="800" height="533" alt="" id="apercu-enso-variations" class="apercu apercu--haut-gauche" loading="lazy">
+  <img src="images/cadran-luminaire-granit-sidobre-apercu.jpg" width="800" height="533" alt="" id="apercu-cadran" class="apercu apercu--centre-gauche" loading="lazy">
+  <img src="images/nuit-de-la-poesie-apercu.jpg" width="800" height="533" alt="" id="apercu-nuit-de-la-poesie" class="apercu apercu--haut-droite" loading="lazy">
+  <img src="images/workshop-esadmm-apercu.jpg" width="800" height="533" alt="" id="apercu-workshop-esadmm" class="apercu apercu--centre-droite" loading="lazy">
+  <img src="images/pecha-kucha-ace-apercu.jpg" width="500" height="264" alt="" id="apercu-pecha-kucha-ace" class="apercu apercu--bas-droite" loading="lazy">
+  <img src="images/parlons-lumieres-apercu.jpg" width="500" height="263" alt="" id="apercu-parlons-lumiere" class="apercu apercu--haut-droite" loading="lazy">
+  <img src="images/social-lightscapes-apercu.jpg" width="800" height="533" alt="" id="apercu-social-lightscapes" class="apercu apercu--centre-droite" loading="lazy">
 
   <script src="js/site.js"></script>
 </body>

@@ -69,29 +69,40 @@
   <link href="../images/favicon.jpg" rel="icon" type="image/jpeg">
   <link href="../images/webclip.jpg" rel="apple-touch-icon">
 </head>
-<body class="page-projet page-projet--projet">
-  <!-- Fiche : titre (visible quand le texte est replié) et texte -->
-  <div class="fiche" data-panneau="bascule">
-    <h1 class="libelle"><a href="#">Pédalo Dynamo</a></h1>
-    <div class="contenu">Pédalo Dynamo is a piece of festival furniture born from a summery imagination. An installation proposed by <a href="https://cavafairedubruit.fr/pedalo-dynamo" target="_blank" class="lien-texte">Victor Mauro</a> for the We Love Green festival in 2017. A lantern to light your way: with a little effort, dynamo technology lets you recharge your phone battery and also light up a lantern to see and to signal, creating a meeting point for festival-goers. A light with cool shimmers, recalling moonlight during these musical nights.</div>
-  </div>
-
-  <a href="index.html" class="libelle lien-retour">back</a>
-
-  <!-- Diaporama -->
-  <div class="diaporama" data-auto data-delai="3000">
-    <div class="diaporama__masque">
-      <div class="diaporama__diapo"><img src="../images/pedalo-dynamo-01.jpg" srcset="../images/pedalo-dynamo-01-800.jpg 800w, ../images/pedalo-dynamo-01-1600.jpg 1600w, ../images/pedalo-dynamo-01.jpg 2000w" sizes="(max-width: 479px) 92vw, 59vw" alt="Pédalo Dynamo, We Love Green festival 2017: festival-goers lounging at dusk under the lantern" class="visuel visuel--7"></div>
-      <div class="diaporama__diapo"><img src="../images/pedalo-dynamo-02.jpg" srcset="../images/pedalo-dynamo-02-800.jpg 800w, ../images/pedalo-dynamo-02.jpg 1500w" sizes="(max-width: 479px) 200vw, 65vw" alt="Pédalo Dynamo: lantern glowing at the top of its mast against the evening sky" class="visuel visuel--6 visuel--plein"></div>
-      <div class="diaporama__diapo"><img src="../images/pedalo-dynamo-03.jpg" srcset="../images/pedalo-dynamo-03-800.jpg 800w, ../images/pedalo-dynamo-03-1600.jpg 1600w, ../images/pedalo-dynamo-03.jpg 2000w" sizes="(max-width: 479px) 92vw, 59vw" alt="Pédalo Dynamo: lantern detail, cool moiré light recalling moonlight" class="visuel visuel--7"></div>
-      <div class="diaporama__diapo"><img src="../images/pedalo-dynamo-04.jpg" srcset="../images/pedalo-dynamo-04-800.jpg 800w, ../images/pedalo-dynamo-04.jpg 1500w" sizes="(max-width: 479px) 200vw, 65vw" alt="Pédalo Dynamo by day: pedal deckchairs and lantern at the We Love Green festival" class="visuel visuel--5 visuel--plein"></div>
+<body class="page-projet">
+  <main class="projet">
+    <!-- Fiche : titre, ligne de détail, texte, puis renseignements -->
+    <div class="fiche">
+      <h1 class="libelle fiche__titre">Pédalo Dynamo</h1>
+      <p class="fiche__detail">We Love Green, 2017, with Victor Mauro</p>
+      <p class="fiche__texte">Pédalo Dynamo is a piece of festival furniture born from a summery imagination. An installation proposed by <a href="https://cavafairedubruit.fr/pedalo-dynamo" target="_blank" rel="noopener" class="lien-texte">Victor Mauro</a> for the We Love Green festival in 2017. A lantern to light your way: with a little effort, dynamo technology lets you recharge your phone battery and also light up a lantern to see and to signal, creating a meeting point for festival-goers. A light with cool shimmers, recalling moonlight during these musical nights.</p>
+      <dl class="faits">
+        <div><dt>Event</dt><dd>We Love Green festival, 2017</dd></div>
+        <div><dt>Created by</dt><dd>Victor Mauro</dd></div>
+        <div><dt>Lighting</dt><dd>Jimena Zúñiga</dd></div>
+      </dl>
     </div>
-    <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="previous image"></div>
-    <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="next image"></div>
-  </div>
-  <a href="narcisse-echo.html" class="lien-suivant">next project</a>
+
+    <!-- Photos : entières, contre le haut et le bord droit, remplacées sur place -->
+    <div class="diaporama" data-auto data-delai="5000">
+      <div class="diaporama__masque">
+        <div class="diaporama__diapo"><img src="../images/pedalo-dynamo-01.jpg" srcset="../images/pedalo-dynamo-01-800.jpg 800w, ../images/pedalo-dynamo-01-1600.jpg 1600w, ../images/pedalo-dynamo-01.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Pédalo Dynamo, We Love Green festival 2017: festival-goers lounging at dusk under the lantern" class="visuel"></div>
+        <div class="diaporama__diapo"><img src="../images/pedalo-dynamo-02.jpg" srcset="../images/pedalo-dynamo-02-800.jpg 800w, ../images/pedalo-dynamo-02.jpg 1500w" sizes="(max-width: 699px) 100vw, 58vw" alt="Pédalo Dynamo: lantern glowing at the top of its mast against the evening sky" class="visuel"></div>
+        <div class="diaporama__diapo"><img src="../images/pedalo-dynamo-03.jpg" srcset="../images/pedalo-dynamo-03-800.jpg 800w, ../images/pedalo-dynamo-03-1600.jpg 1600w, ../images/pedalo-dynamo-03.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Pédalo Dynamo: lantern detail, cool moiré light recalling moonlight" class="visuel"></div>
+        <div class="diaporama__diapo"><img src="../images/pedalo-dynamo-04.jpg" srcset="../images/pedalo-dynamo-04-800.jpg 800w, ../images/pedalo-dynamo-04.jpg 1500w" sizes="(max-width: 699px) 100vw, 58vw" alt="Pédalo Dynamo by day: pedal deckchairs and lantern at the We Love Green festival" class="visuel"></div>
+      </div>
+      <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="previous image"></div>
+      <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="next image"></div>
+      <button type="button" class="libelle diaporama__compteur" aria-label="next image">1/4</button>
+    </div>
+  </main>
 
   <nav class="langues"><a href="../pedalo-dynamo.html" lang="fr" hreflang="fr">fr</a><span>/</span><a href="pedalo-dynamo.html" lang="en" hreflang="en" class="langue-active" aria-current="page">en</a></nav>
+
+  <nav class="bas">
+    <a href="index.html" class="libelle lien-retour">back</a>
+    <a href="arcoiris.html" class="libelle lien-suivant"><span class="lien-suivant__mot">next project</span><span class="lien-suivant__nom">Arcoiris</span></a>
+  </nav>
 
   <script src="../js/site.js"></script>
 </body>

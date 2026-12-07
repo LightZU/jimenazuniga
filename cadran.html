@@ -67,30 +67,44 @@
   <link href="images/favicon.jpg" rel="icon" type="image/jpeg">
   <link href="images/webclip.jpg" rel="apple-touch-icon">
 </head>
-<body class="page-projet page-projet--projet">
-  <!-- Fiche : titre (visible quand le texte est replié) et texte -->
-  <div class="fiche" data-panneau="bascule">
-    <h1 class="libelle"><a href="#">Cadran</a></h1>
-    <div class="contenu">Cadran est un objet lumineux en granit du Sidobre qui s'inspire des cadrans solaires. Il remplace la lumière du soleil par une lumière artificielle laquelle, grâce à une fine tige, génère une ombre projetée. Luminaire et horloge, Cadran appelle à une relecture du temps. Seule une aiguille est révélée. Le temps passe mais l'angoisse d'être à la minute près n'existe pas. Un système mécanique et électronique permet à l'ombre de tourner subtilement selon les heures dans la journée. En collaboration avec <a href="https://cavafairedubruit.fr/cadran" target="_blank" class="lien-texte">Victor Mauro</a>. Réalisé avec les ateliers de Vabre, Benjamin Troupel, Michel Attal et iGuzzini.<br><br><a href="https://vimeo.com/458698606" target="_blank" class="lien-texte">voir la vidéo</a><br><a href="https://www.ladepeche.fr/2020/09/08/le-granit-du-sidobre-montre-un-autre-visage-a-la-paris-design-week-9056320.php" target="_blank" class="lien-texte">presse</a></div>
-  </div>
-
-  <a href="index.html" class="libelle lien-retour">back</a>
-
-  <!-- Diaporama -->
-  <div class="diaporama" data-auto data-delai="3000">
-    <div class="diaporama__masque">
-      <div class="diaporama__diapo"><img src="images/cadran-01.jpg" srcset="images/cadran-01-800.jpg 800w, images/cadran-01-1600.jpg 1600w, images/cadran-01.jpg 2000w" sizes="(max-width: 479px) 92vw, 50vw" alt="Cadran, objet lumineux et horloge en granit du Sidobre, éteint : disque de granit et pastille centrale" class="visuel visuel--6"></div>
-      <div class="diaporama__diapo"><img src="images/cadran-02.jpg" srcset="images/cadran-02-800.jpg 800w, images/cadran-02-1600.jpg 1600w, images/cadran-02.jpg 2000w" sizes="(max-width: 479px) 92vw, 50vw" alt="Cadran allumé : lumière rasante sur le granit bouchardé et ombre de la tige qui indique l'heure" class="visuel visuel--6"></div>
-      <div class="diaporama__diapo"><img src="images/cadran-03.jpg" srcset="images/cadran-03-800.jpg 800w, images/cadran-03-1600.jpg 1600w, images/cadran-03.jpg 2000w" sizes="(max-width: 479px) 92vw, 59vw" alt="Cadran vu de biais, objet lumineux mural en granit du Sidobre, la nuit" class="visuel visuel--7"></div>
-      <div class="diaporama__diapo"><img src="images/cadran-04.jpg" srcset="images/cadran-04-800.jpg 800w, images/cadran-04.jpg 1500w" sizes="(max-width: 479px) 200vw, 65vw" alt="Cadran de profil : source lumineuse cachée et tige qui projette son ombre sur le granit" class="visuel visuel--6 visuel--plein"></div>
-      <div class="diaporama__diapo"><img src="images/cadran-05.jpg" srcset="images/cadran-05-800.jpg 800w, images/cadran-05-1600.jpg 1600w, images/cadran-05.jpg 2000w" sizes="(max-width: 479px) 92vw, 42vw" alt="Gros plan sur Cadran : texture du granit bouchardé révélée par la lumière rasante, ombre de l'aiguille" class="visuel visuel--5"></div>
+<body class="page-projet">
+  <main class="projet">
+    <!-- Fiche : titre, ligne de détail, texte, puis renseignements -->
+    <div class="fiche">
+      <h1 class="libelle fiche__titre">Cadran</h1>
+      <p class="fiche__detail">objet lumineux en granit, 2020, avec Victor Mauro</p>
+      <p class="fiche__texte">Cadran est un objet lumineux en granit du Sidobre qui s'inspire des cadrans solaires. Il remplace la lumière du soleil par une lumière artificielle laquelle, grâce à une fine tige, génère une ombre projetée. Luminaire et horloge, Cadran appelle à une relecture du temps. Seule une aiguille est révélée. Le temps passe mais l'angoisse d'être à la minute près n'existe pas. Un système mécanique et électronique permet à l'ombre de tourner subtilement selon les heures dans la journée.</p>
+      <dl class="faits">
+        <div><dt>Objet</dt><dd>luminaire et horloge en granit du Sidobre</dd></div>
+        <div><dt>Année</dt><dd>2020</dd></div>
+        <div><dt>Conception</dt><dd>Jimena Zúñiga et <a href="https://cavafairedubruit.fr/cadran" target="_blank" rel="noopener" class="lien-texte">Victor Mauro</a></dd></div>
+        <div><dt>Réalisation</dt><dd>ateliers de Vabre, Benjamin Troupel, Michel Attal, iGuzzini</dd></div>
+        <div><dt>Vidéo</dt><dd><a href="https://vimeo.com/458698606" target="_blank" rel="noopener" class="lien-texte">voir la vidéo</a></dd></div>
+        <div><dt>Presse</dt><dd><a href="https://www.ladepeche.fr/2020/09/08/le-granit-du-sidobre-montre-un-autre-visage-a-la-paris-design-week-9056320.php" target="_blank" rel="noopener" class="lien-texte">La Dépêche, 8 septembre 2020</a></dd></div>
+      </dl>
     </div>
-    <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="image précédente"></div>
-    <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="image suivante"></div>
-  </div>
-  <a href="luna.html" class="lien-suivant">projet suivant</a>
+
+    <!-- Photos : entières, contre le haut et le bord droit, remplacées sur place -->
+    <div class="diaporama" data-auto data-delai="5000">
+      <div class="diaporama__masque">
+        <div class="diaporama__diapo"><img src="images/cadran-01.jpg" srcset="images/cadran-01-800.jpg 800w, images/cadran-01-1600.jpg 1600w, images/cadran-01.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Cadran, objet lumineux et horloge en granit du Sidobre, éteint : disque de granit et pastille centrale" class="visuel"></div>
+        <div class="diaporama__diapo"><img src="images/cadran-02.jpg" srcset="images/cadran-02-800.jpg 800w, images/cadran-02-1600.jpg 1600w, images/cadran-02.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Cadran allumé : lumière rasante sur le granit bouchardé et ombre de la tige qui indique l'heure" class="visuel"></div>
+        <div class="diaporama__diapo"><img src="images/cadran-03.jpg" srcset="images/cadran-03-800.jpg 800w, images/cadran-03-1600.jpg 1600w, images/cadran-03.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Cadran vu de biais, objet lumineux mural en granit du Sidobre, la nuit" class="visuel"></div>
+        <div class="diaporama__diapo"><img src="images/cadran-04.jpg" srcset="images/cadran-04-800.jpg 800w, images/cadran-04.jpg 1500w" sizes="(max-width: 699px) 100vw, 58vw" alt="Cadran de profil : source lumineuse cachée et tige qui projette son ombre sur le granit" class="visuel"></div>
+        <div class="diaporama__diapo"><img src="images/cadran-05.jpg" srcset="images/cadran-05-800.jpg 800w, images/cadran-05-1600.jpg 1600w, images/cadran-05.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="Gros plan sur Cadran : texture du granit bouchardé révélée par la lumière rasante, ombre de l'aiguille" class="visuel"></div>
+      </div>
+      <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="image précédente"></div>
+      <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="image suivante"></div>
+      <button type="button" class="libelle diaporama__compteur" aria-label="image suivante">1/5</button>
+    </div>
+  </main>
 
   <nav class="langues"><a href="cadran.html" lang="fr" hreflang="fr" class="langue-active" aria-current="page">fr</a><span>/</span><a href="en/cadran.html" lang="en" hreflang="en">en</a></nav>
+
+  <nav class="bas">
+    <a href="index.html" class="libelle lien-retour">retour</a>
+    <a href="luna.html" class="libelle lien-suivant"><span class="lien-suivant__mot">projet suivant</span><span class="lien-suivant__nom">Luna</span></a>
+  </nav>
 
   <script src="js/site.js"></script>
 </body>

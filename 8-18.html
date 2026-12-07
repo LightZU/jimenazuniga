@@ -55,26 +55,30 @@
   <link href="images/favicon.jpg" rel="icon" type="image/jpeg">
   <link href="images/webclip.jpg" rel="apple-touch-icon">
 </head>
-<body class="page-projet page-projet--agence">
-  <!-- Fiche : titre (visible quand le texte est replié) et texte -->
-  <div class="fiche" data-panneau="bascule">
-    <h1 class="libelle"><a href="#">8'18''</a></h1>
-    <div class="contenu">8'18'' conception lumière Marseille, m’accueille en 2018 en tant que conceptrice lumière indépendante. Une recherche technique afin de développer des solutions d'éclairage innovantes et selon leur imaginaire. Une collaboration ponctuelle portant sur des études lumière des différentes phases de leurs projets.</div>
-  </div>
-
-  <a href="index.html" class="libelle lien-retour">back</a>
-
-  <!-- Diaporama -->
-  <div class="diaporama" data-auto data-delai="3000">
-    <div class="diaporama__masque">
-      <div class="diaporama__diapo"><img src="images/8-18-01.jpg" srcset="images/8-18-01-800.jpg 800w, images/8-18-01-1600.jpg 1600w, images/8-18-01.jpg 2000w" sizes="(max-width: 479px) 200vw, 65vw" alt="8'18'' conception lumière, Marseille : étude d'effet lumineux, halo circulaire projeté à travers une lentille" class="visuel visuel--6 visuel--plein"></div>
+<body class="page-projet">
+  <main class="projet">
+    <!-- Fiche : titre, ligne de détail, texte, puis renseignements -->
+    <div class="fiche">
+      <h1 class="libelle fiche__titre">8'18''</h1>
+      <p class="fiche__detail">conception lumière, Marseille, 2018</p>
+      <p class="fiche__texte">8'18'' conception lumière Marseille, m’accueille en 2018 en tant que conceptrice lumière indépendante. Une recherche technique afin de développer des solutions d'éclairage innovantes et selon leur imaginaire. Une collaboration ponctuelle portant sur des études lumière des différentes phases de leurs projets.</p>
     </div>
-    <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="image précédente"></div>
-    <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="image suivante"></div>
-  </div>
-  <a href="axo-studio.html" class="lien-suivant">agence suivante</a>
+
+    <!-- Photos : entières, contre le haut et le bord droit, remplacées sur place -->
+    <div class="diaporama">
+      <div class="diaporama__masque">
+        <div class="diaporama__diapo"><img src="images/8-18-01.jpg" srcset="images/8-18-01-800.jpg 800w, images/8-18-01-1600.jpg 1600w, images/8-18-01.jpg 2000w" sizes="(max-width: 699px) 100vw, 58vw" alt="8'18'' conception lumière, Marseille : étude d'effet lumineux, halo circulaire projeté à travers une lentille" class="visuel"></div>
+      </div>
+
+    </div>
+  </main>
 
   <nav class="langues"><a href="8-18.html" lang="fr" hreflang="fr" class="langue-active" aria-current="page">fr</a><span>/</span><a href="en/8-18.html" lang="en" hreflang="en">en</a></nav>
+
+  <nav class="bas">
+    <a href="index.html" class="libelle lien-retour">retour</a>
+
+  </nav>
 
   <script src="js/site.js"></script>
 </body>
