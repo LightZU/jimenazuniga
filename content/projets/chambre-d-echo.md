@@ -36,7 +36,6 @@ Chambre d'écho (Echo Chamber). After its restoration, the Atelier Courbet in Or
 
 - Lieu : Atelier Courbet, Ornans
 - Dates : 28 juin – 19 octobre 2025
-- Conception lumière : Jimena Zúñiga
 - Mon rôle : conception, plans, réglages
 - Commissariat : Benjamin Foudral, Eva Jospin, Pierre Wat
 - Équipe musée : Camille Cios, Lonnie Baverel
@@ -47,7 +46,6 @@ Chambre d'écho (Echo Chamber). After its restoration, the Atelier Courbet in Or
 
 - Location: Atelier Courbet, Ornans
 - Dates: 28 June – 19 October 2025
-- Lighting design: Jimena Zúñiga
 - My role: design, drawings, focusing
 - Curators: Benjamin Foudral, Eva Jospin, Pierre Wat
 - Museum team: Camille Cios, Lonnie Baverel

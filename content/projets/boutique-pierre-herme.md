@@ -29,7 +29,7 @@ images:
 - Lieu : Paris
 - Année : ??à préciser??
 - Architecte d'intérieur : Jeff van Dyck
-- Conception lumière : Voyons Voir
+- Conception lumière : [Voyons Voir](https://vvlighting.com/)
 - Mon rôle : ??à préciser??
 
 ## faits en
@@ -37,7 +37,7 @@ images:
 - Location: Paris
 - Year: ??to be confirmed??
 - Interior architect: Jeff van Dyck
-- Lighting design: Voyons Voir
+- Lighting design: [Voyons Voir](https://vvlighting.com/)
 - My role: ??to be confirmed??
 
 ## photos fr

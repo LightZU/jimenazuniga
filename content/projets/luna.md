@@ -29,14 +29,14 @@ Luna is a wall light in Sidobre granite. Its bush-hammered texture, lit by grazi
 
 - Objet : applique murale en granit du Sidobre
 - Année : 2021
-- Conception : Jimena Zúñiga et [Victor Mauro](https://www.xn--avafairedubruit-dmb.fr/)
+- Conception : Jimena Zúñiga et [Victor Mauro](https://cavafairedubruit.fr/)
 - Réalisation : [Ateliers de Vabre Granit](https://www.ateliersvabregranit.com/), [association Granit et Pierres du Sidobre](https://www.granit-pierres-sidobre.fr/objectifs), [SVTU](http://www.svtu.fr/), [iGuzzini](https://www.iguzzini.com/fr/)
 
 ## faits en
 
 - Object: wall light in Sidobre granite
 - Year: 2021
-- Design: Jimena Zúñiga and [Victor Mauro](https://www.xn--avafairedubruit-dmb.fr/)
+- Design: Jimena Zúñiga and [Victor Mauro](https://cavafairedubruit.fr/)
 - Made with: [Ateliers de Vabre Granit](https://www.ateliersvabregranit.com/), [Granit et Pierres du Sidobre association](https://www.granit-pierres-sidobre.fr/objectifs), [SVTU](http://www.svtu.fr/), [iGuzzini](https://www.iguzzini.com/fr/)
 
 ## photos fr

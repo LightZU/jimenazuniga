@@ -41,7 +41,6 @@ In the 19th century, animals became a subject in their own right: the [Musée Co
 - Lieu : [Musée Courbet](https://musee-courbet.fr/), Ornans
 - Dates : 27 juin – 8 novembre 2026
 - Scénographie : [FandD](https://www.instagram.com/fanddstudio/)
-- Conception lumière : Jimena Zúñiga
 - Mon rôle : conception, plans, réglages
 - Commissariat : Benjamin Foudral, Thierry Laugée, Olivier Vayron
 - Équipe musée : Camille Cios, Lonnie Baverel
@@ -54,7 +53,6 @@ In the 19th century, animals became a subject in their own right: the [Musée Co
 - Location: [Musée Courbet](https://musee-courbet.fr/), Ornans
 - Dates: 27 June – 8 November 2026
 - Exhibition design: [FandD](https://www.instagram.com/fanddstudio/)
-- Lighting design: Jimena Zúñiga
 - My role: design, drawings, focusing
 - Curators: Benjamin Foudral, Thierry Laugée, Olivier Vayron
 - Museum team: Camille Cios, Lonnie Baverel

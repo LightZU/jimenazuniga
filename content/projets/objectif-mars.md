@@ -28,7 +28,7 @@ images:
 - Lieu : Futuroscope
 - Année : ??à préciser??
 - Scénographie : Les crayons
-- Conception lumière : Aura Studio
+- Conception lumière : [Aura Studio](https://www.aurastudio.fr/projects/domain:musees)
 - Mon rôle : ??à préciser??
 - Photos : © JL Audy / Futuroscope
 
@@ -37,7 +37,7 @@ images:
 - Location: Futuroscope
 - Year: ??to be confirmed??
 - Exhibition design: Les crayons
-- Lighting design: Aura Studio
+- Lighting design: [Aura Studio](https://www.aurastudio.fr/projects/domain:musees)
 - My role: ??to be confirmed??
 - Photos: © JL Audy / Futuroscope
 

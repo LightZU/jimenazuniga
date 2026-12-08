@@ -29,7 +29,7 @@ images:
 - Lieu : Cité de l'automobile, Mulhouse
 - Année : ??à préciser??
 - Scénographie : Franck Sikorski & Yann Le Saec
-- Conception lumière : Aura Studio
+- Conception lumière : [Aura Studio](https://www.aurastudio.fr/projects/domain:musees)
 - Mon rôle : ??responsable de projet??
 - Photos : © Culturespaces / Francis Kech
 
@@ -38,7 +38,7 @@ images:
 - Location: Cité de l'automobile, Mulhouse
 - Year: ??to be confirmed??
 - Exhibition design: Franck Sikorski & Yann Le Saec
-- Lighting design: Aura Studio
+- Lighting design: [Aura Studio](https://www.aurastudio.fr/projects/domain:musees)
 - My role: ??project lead??
 - Photos: © Culturespaces / Francis Kech
 

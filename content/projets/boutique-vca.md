@@ -28,7 +28,7 @@ images:
 - Lieu : Munich
 - Année : ??à préciser??
 - Architecte d'intérieur : Landmark
-- Conception lumière : Voyons Voir
+- Conception lumière : [Voyons Voir](https://vvlighting.com/)
 - Mon rôle : ??à préciser??
 
 ## faits en
@@ -36,7 +36,7 @@ images:
 - Location: Munich
 - Year: ??to be confirmed??
 - Interior architect: Landmark
-- Lighting design: Voyons Voir
+- Lighting design: [Voyons Voir](https://vvlighting.com/)
 - My role: ??to be confirmed??
 
 ## photos fr

@@ -26,13 +26,11 @@ Outillage Vernissage by [Céline Pelcé](https://www.celinepelce.fr/) as part of
 
 - Cadre : Paris Design Week 2018
 - Création : Céline Pelcé
-- Mise en lumière : Jimena Zúñiga
 
 ## faits en
 
 - Event: Paris Design Week 2018
 - Created by: Céline Pelcé
-- Lighting: Jimena Zúñiga
 
 ## photos fr
 

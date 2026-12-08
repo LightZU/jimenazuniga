@@ -13,11 +13,11 @@ images:
 
 ## fr
 
-Une structure lumineuse en forme de nuage, au contour dessiné comme le pictogramme des prévisions météo. Mais la pluie monte au lieu de tomber : ce phénomène optique renvoie l’image d’une météo détraquée et pose la question du climat, en imaginant que l'impossible devienne possible.
+Une structure lumineuse en forme de nuage, au contour dessiné comme le pictogramme des prévisions météo. Mais la pluie monte au lieu de tomber : ce phénomène optique renvoie l’image d’une météo détraquée et pose la question du climat : et si l'impossible devenait possible ?
 
 ## en
 
-A light structure shaped like a cloud, outlined like the weather-forecast icon. But the rain rises instead of falling: this optical phenomenon reflects a weather gone haywire and raises the question of climate, imagining that the impossible could become possible.
+A light structure shaped like a cloud, outlined like the weather-forecast icon. But the rain rises instead of falling: this optical phenomenon reflects a weather gone haywire and raises the question of climate: what if the impossible became possible?
 
 ## texte long fr
 
@@ -30,21 +30,21 @@ Disruptive Rain is a light structure: a rain cloud. Yet this outlined cloud - ec
 ## faits fr
 
 - Objet : structure lumineuse
-- Cadre : festival à Amsterdam
+- Cadre : [Amsterdam Light Festival](https://amsterdamlightfestival.com/en)
 - Année : 2019
 - Conception : Jimena Zúñiga et [Victor Mauro](https://cavafairedubruit.fr/)
 
 ## faits en
 
 - Object: light structure
-- Event: festival in Amsterdam
+- Event: [Amsterdam Light Festival](https://amsterdamlightfestival.com/en)
 - Year: 2019
 - Design: Jimena Zúñiga and [Victor Mauro](https://cavafairedubruit.fr/)
 
 ## photos fr
 
-- disruptive-rain-01.jpg : Disruptive Rain, installation lumineuse pour un festival à Amsterdam : deux nuages de lumière au-dessus d'un canal, de nuit, reflétés dans l'eau
+- disruptive-rain-01.jpg : Disruptive Rain, projet d'installation lumineuse pour l'Amsterdam Light Festival, photomontage : deux nuages de lumière au-dessus d'un canal, de nuit, reflétés dans l'eau
 
 ## photos en
 
-- disruptive-rain-01.jpg : Disruptive Rain, light installation for a festival in Amsterdam: two luminous rain clouds above a canal at night, reflected in the water
+- disruptive-rain-01.jpg : Disruptive Rain, light installation proposal for the Amsterdam Light Festival, photomontage: two luminous rain clouds above a canal at night, reflected in the water

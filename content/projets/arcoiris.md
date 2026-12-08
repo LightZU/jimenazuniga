@@ -18,11 +18,11 @@ images:
 
 ## fr
 
-Une lumière qui allie design et identité sociale, imaginée avec les habitants de la Quebrada Chiguaza, à Bogotá. Avec pLuz, agence de Medellín engagée dans l'éclairage social, et aux côtés de Raphael Girouard : deux mois de visites nocturnes, d'ateliers in situ et d'échanges avec le quartier.
+Un projet d'éclairage social, où design et identité du quartier se rejoignent, imaginé avec les habitants de la Quebrada Chiguaza, à Bogotá. Avec le collectif pLuz, sous la direction de Raphael Girouard, j'ai animé des ateliers participatifs et produit concepts et lignes directrices pour sensibiliser les habitants d'abord à la lumière, puis à l'éclairage de leur quartier.
 
 ## en
 
-A light that combines design and social identity, imagined with the residents of the Quebrada Chiguaza in Bogotá. With pLuz, a Medellín practice committed to social lighting, and alongside Raphael Girouard: two months of night walks, on-site workshops and exchanges with the neighbourhood.
+A social lighting project, where design and neighbourhood identity meet, imagined with the residents of Quebrada Chiguaza, in Bogotá. With the pLuz collective, under the direction of Raphael Girouard, I ran participatory workshops and produced concepts and guidelines to make residents aware first of light, then of the lighting of their neighbourhood.
 
 ## texte long fr
 
@@ -37,14 +37,14 @@ pLuz, a lighting design agency in Medellín, focuses on social lighting. At its 
 - Lieu : Quebrada Chiguaza, Bogotá
 - Année : 2016
 - Conception lumière : pLuz
-- Mon rôle : ??à préciser??
+- Mon rôle : ateliers participatifs, concepts, lignes directrices
 
 ## faits en
 
 - Location: Quebrada Chiguaza, Bogotá
 - Year: 2016
 - Lighting design: pLuz
-- My role: ??to be confirmed??
+- My role: participatory workshops, concepts, guidelines
 
 ## photos fr
 

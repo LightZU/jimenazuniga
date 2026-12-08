@@ -9,8 +9,8 @@ annee: 2020
 apercu: cadran-luminaire-granit-sidobre-apercu.jpg
 auteurs: Jimena Zúñiga, Victor Mauro
 images:
-  - cadran-01.jpg
   - cadran-02.jpg
+  - cadran-01.jpg
   - cadran-03.jpg
   - cadran-04.jpg
   - cadran-05.jpg
@@ -18,11 +18,11 @@ images:
 
 ## fr
 
-Inspiré des cadrans solaires, Cadran remplace le soleil par une lumière artificielle : une fine tige projette son ombre sur le granit du Sidobre. Luminaire et horloge, il ne révèle qu'une aiguille, qui tourne doucement au fil de la journée. Le temps passe, sans l'angoisse d'être à la minute près.
+Inspiré des cadrans solaires, Cadran remplace le soleil par une lumière artificielle : une fine tige projette son ombre sur le granit du Sidobre. Éloge de la lenteur, cette sculpture lumineuse laisse son aiguille tourner doucement au fil de la journée. Le temps passe, sans l'angoisse d'être à la minute près.
 
 ## en
 
-Inspired by sundials, Cadran replaces the sun with artificial light: a thin rod casts its shadow on Sidobre granite. Both lamp and clock, it reveals a single hand, turning gently through the day. Time passes, without the anxiety of being on time to the minute.
+Inspired by sundials, Cadran replaces the sun with artificial light: a thin rod casts its shadow on Sidobre granite. In praise of slowness, this light sculpture lets its hand turn gently through the day. Time passes, without the anxiety of being on time to the minute.
 
 ## texte long fr
 
@@ -34,21 +34,21 @@ Cadran is a luminous object in Sidobre granite inspired by sundials. It replaces
 
 ## faits fr
 
-- Objet : luminaire et horloge en granit du Sidobre
+- Objet : luminaire et horloge en granit
 - Année : 2020
 - Conception : Jimena Zúñiga et [Victor Mauro](https://cavafairedubruit.fr/cadran)
 - Réalisation : ateliers de Vabre, Benjamin Troupel, Michel Attal, iGuzzini
 - Vidéo : [voir la vidéo](https://vimeo.com/458698606)
-- Presse : [La Dépêche, 8 septembre 2020](https://www.ladepeche.fr/2020/09/08/le-granit-du-sidobre-montre-un-autre-visage-a-la-paris-design-week-9056320.php)
+- Presse : [La Dépêche, 8 septembre 2020](https://www.ladepeche.fr/2020/09/08/le-granit-du-sidobre-montre-un-autre-visage-a-la-paris-design-week-9056320.php) // [Le Journal d'Ici, septembre 2020](images/cadran-presse-journal-d-ici-2020.jpg)
 
 ## faits en
 
-- Object: lamp and clock in Sidobre granite
+- Object: lamp and clock in granite
 - Year: 2020
 - Design: Jimena Zúñiga and [Victor Mauro](https://cavafairedubruit.fr/cadran)
 - Made with: Vabre workshops, Benjamin Troupel, Michel Attal, iGuzzini
 - Video: [watch the video](https://vimeo.com/458698606)
-- Press: [La Dépêche, 8 September 2020](https://www.ladepeche.fr/2020/09/08/le-granit-du-sidobre-montre-un-autre-visage-a-la-paris-design-week-9056320.php)
+- Press: [La Dépêche, 8 September 2020](https://www.ladepeche.fr/2020/09/08/le-granit-du-sidobre-montre-un-autre-visage-a-la-paris-design-week-9056320.php) // [Le Journal d'Ici, September 2020](../images/cadran-presse-journal-d-ici-2020.jpg)
 
 ## photos fr
 

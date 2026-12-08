@@ -36,26 +36,26 @@ Paysages de marche (Walking Landscapes). The [Musée Courbet](https://musee-cour
 ## faits fr
 
 - Lieu : [Musée Courbet](https://musee-courbet.fr/), Ornans
-- Année : 2025
+- Dates : 28 juin – 19 octobre 2025
 - Scénographie : [FandD](https://www.instagram.com/fanddstudio/)
-- Conception lumière : Jimena Zúñiga
 - Mon rôle : conception, plans, réglages
 - Commissariat : Benjamin Foudral, Pierre Wat
 - Équipe musée : Camille Cios, Lonnie Baverel
 - Graphisme : [Nicolas Turki Duchesnay](https://www.instagram.com/nclstd/)
 - Assistance technique : Nicolas Nivet – Artelia
+- Photos : © Jimena Zúñiga
 
 ## faits en
 
 - Location: [Musée Courbet](https://musee-courbet.fr/), Ornans
-- Year: 2025
+- Dates: 28 June – 19 October 2025
 - Exhibition design: [FandD](https://www.instagram.com/fanddstudio/)
-- Lighting design: Jimena Zúñiga
 - My role: design, drawings, focusing
 - Curators: Benjamin Foudral, Pierre Wat
 - Museum team: Camille Cios, Lonnie Baverel
 - Graphic design: [Nicolas Turki Duchesnay](https://www.instagram.com/nclstd/)
 - Technical assistance: Nicolas Nivet – Artelia
+- Photos: © Jimena Zúñiga
 
 ## photos fr
 
