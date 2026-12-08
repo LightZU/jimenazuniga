@@ -32,28 +32,28 @@ formations:
 
 ## accroche fr
 
-Je conçois la lumière d'expositions, d'intérieurs et d'espaces publics, ??de l'esquisse aux réglages sur site??. Depuis 2025, j'éclaire les expositions temporaires du musée Courbet, à Ornans, aux côtés des scénographes FandD. En indépendante, je conduis aussi des projets pour des agences de conception lumière : résidences privées, boutiques, patrimoine, espace public.
+Je conçois la lumière d'expositions, d'intérieurs et d'espaces publics, ??de l'esquisse aux réglages sur site??. Depuis 2025, j'éclaire les expositions temporaires du Musée Courbet, à Ornans, aux côtés des scénographes FandD. En indépendante, je conduis aussi des projets pour des agences de conception lumière : résidences privées, boutiques, patrimoine, espace public.
 
 ## accroche en
 
-I design lighting for exhibitions, interiors and public spaces, ??from first sketch to on-site focusing??. Since 2025 I have lit the temporary exhibitions at the musée Courbet in Ornans, alongside exhibition designers FandD. As a freelance designer I also lead projects for lighting design practices: private homes, boutiques, heritage sites and public spaces.
+I design lighting for exhibitions, interiors and public spaces, ??from first sketch to on-site focusing??. Since 2025 I have lit the temporary exhibitions at the Musée Courbet in Ornans, alongside exhibition designers FandD. As a freelance designer I also lead projects for lighting design practices: private homes, boutiques, heritage sites and public spaces.
 
 ## a propos fr
 
-Je conçois la lumière d'expositions, d'intérieurs et d'espaces publics, ??de l'esquisse aux réglages sur site??. Depuis 2025, j'éclaire les [expositions temporaires du musée Courbet](projets.html#expositions), à Ornans, aux côtés des scénographes FandD. En indépendante, je conduis aussi des projets pour des agences de conception lumière : [résidences privées, boutiques, patrimoine](projets.html#architecture), [espace public](projets.html#espace-public). Avec le designer [Victor Mauro](https://cavafairedubruit.fr/), je dessine des [objets lumineux](projets.html#objets) en granit du Sidobre.
+Je conçois la lumière d'expositions, d'intérieurs et d'espaces publics, ??de l'esquisse aux réglages sur site??. Depuis 2025, j'éclaire les [expositions temporaires du Musée Courbet](projets.html#expositions), à Ornans, aux côtés des scénographes FandD. En indépendante, je conduis aussi des projets pour des agences de conception lumière : [résidences privées, boutiques, patrimoine](projets.html#architecture), [espace public](projets.html#espace-public). Avec le designer [Victor Mauro](https://cavafairedubruit.fr/), je dessine des [objets lumineux](projets.html#objets) en granit du Sidobre.
 
 ## a propos en
 
-I design lighting for exhibitions, interiors and public spaces, ??from first sketch to on-site focusing??. Since 2025 I have lit the [temporary exhibitions at the musée Courbet](projets.html#expositions) in Ornans, alongside exhibition designers FandD. As a freelance designer I also lead projects for lighting design practices: [private homes, boutiques, heritage sites](projets.html#architecture) and [public spaces](projets.html#espace-public). With designer [Victor Mauro](https://cavafairedubruit.fr/), I make [light objects](projets.html#objets) in Sidobre granite.
+I design lighting for exhibitions, interiors and public spaces, ??from first sketch to on-site focusing??. Since 2025 I have lit the [temporary exhibitions at the Musée Courbet](projets.html#expositions) in Ornans, alongside exhibition designers FandD. As a freelance designer I also lead projects for lighting design practices: [private homes, boutiques, heritage sites](projets.html#architecture) and [public spaces](projets.html#espace-public). With designer [Victor Mauro](https://cavafairedubruit.fr/), I make [light objects](projets.html#objets) in Sidobre granite.
 
 ## faits fr
 
-- Avec et pour : musée Courbet, FandD, Les Ateliers de l'Eclairage, Scène Publique, Aura Studio, Voyons Voir, [8'18"](8-18.html), [Ax'o studio](axo-studio.html), pLuz, Ingélux, [Dumas lumière](dumas-lumiere.html), Victor Mauro
+- Avec et pour : Musée Courbet, FandD, Les Ateliers de l'Eclairage, Scène Publique, Aura Studio, Voyons Voir, [8'18"](8-18.html), [Ax'o studio](axo-studio.html), pLuz, Ingélux, [Dumas lumière](dumas-lumiere.html), Victor Mauro
 - Formation : [École Boulle](https://ecole-boulle.org/), design d'espace // [Escola Massana](https://www.escolamassana.cat/en), Barcelone // [Licence Conception et management en éclairage](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage), Lyon
 
 ## faits en
 
-- With and for: musée Courbet, FandD, Les Ateliers de l'Eclairage, Scène Publique, Aura Studio, Voyons Voir, [8'18"](8-18.html), [Ax'o studio](axo-studio.html), pLuz, Ingélux, [Dumas lumière](dumas-lumiere.html), Victor Mauro
+- With and for: Musée Courbet, FandD, Les Ateliers de l'Eclairage, Scène Publique, Aura Studio, Voyons Voir, [8'18"](8-18.html), [Ax'o studio](axo-studio.html), pLuz, Ingélux, [Dumas lumière](dumas-lumiere.html), Victor Mauro
 - Training: [École Boulle](https://ecole-boulle.org/), spatial design // [Escola Massana](https://www.escolamassana.cat/en), Barcelona // [Degree in lighting design and management](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage), Lyon
 
 ## photo a propos fr

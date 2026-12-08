@@ -6,7 +6,7 @@ ordre: 7
 une: oui
 annee: 2023
 apercu: enso-variations-conception-lumiere-nuit-blanche-2023-apercu.jpg
-auteurs: Céline Thibault, Géraud Pellottiero
+auteurs: [Céline Thibault](https://www.instagram.com/_celinethibault_/), [Géraud Pellottiero](https://www.instagram.com/geraudpellottiero/)
 avec: Jimena Zúñiga
 images:
   - enso-variations-conception-lumiere-nuit-blanche-2023-01.jpg
@@ -18,17 +18,25 @@ images:
 
 ## fr
 
-ENSŌ, « cercle » en japonais, est ce geste calligraphique tracé d’un seul trait, où le corps et l’esprit se libèrent. [Céline Thibault](https://www.instagram.com/_celinethibault_/) et [Géraud Pellottiero](https://www.instagram.com/geraudpellottiero/) en ont fait un agrès-sculpture monumental : deux parenthèses d’acier cintré et un anneau en rotation, suspendus dans le vide. Conception lumière pour la [Nuit Blanche 2023](https://www.paris.fr/nuit-blanche), à la Halle des Blancs-Manteaux. La lumière accompagne les courbes de l’acier et prolonge le geste des acrobates par leurs ombres projetées. Une teinte rosée répond au bleu du sol, dans l’esprit d’une salle de sport utopiste. Ce contraste fait aussi vibrer la lumière texturée dessinée au sol.
+ENSŌ, « cercle » en japonais : un geste calligraphique d’un seul trait, devenu agrès-sculpture. La lumière suit les courbes de l’acier et prolonge le geste des acrobates par leurs ombres. Une teinte rosée répond au bleu du sol, comme dans une salle de sport utopiste, et fait vibrer la lumière texturée.
 
 ## en
+
+ENSŌ, “circle” in Japanese: a calligraphic gesture drawn in a single stroke, turned into a sculptural apparatus. The light follows the curves of the steel and extends the acrobats’ movements through their shadows. A rosy hue answers the blue floor, as in a utopian gym, and makes the textured light vibrate.
+
+## texte long fr
+
+ENSŌ, « cercle » en japonais, est ce geste calligraphique tracé d’un seul trait, où le corps et l’esprit se libèrent. [Céline Thibault](https://www.instagram.com/_celinethibault_/) et [Géraud Pellottiero](https://www.instagram.com/geraudpellottiero/) en ont fait un agrès-sculpture monumental : deux parenthèses d’acier cintré et un anneau en rotation, suspendus dans le vide. Conception lumière pour la [Nuit Blanche 2023](https://www.paris.fr/nuit-blanche), à la Halle des Blancs-Manteaux. La lumière accompagne les courbes de l’acier et prolonge le geste des acrobates par leurs ombres projetées. Une teinte rosée répond au bleu du sol, dans l’esprit d’une salle de sport utopiste. Ce contraste fait aussi vibrer la lumière texturée dessinée au sol.
+
+## texte long en
 
 ENSŌ, “circle” in Japanese, is the calligraphic gesture drawn in a single stroke, in which body and mind are set free. [Céline Thibault](https://www.instagram.com/_celinethibault_/) and [Géraud Pellottiero](https://www.instagram.com/geraudpellottiero/) turned it into a monumental sculptural apparatus: two brackets of bent steel and a rotating ring, suspended in mid-air. Lighting design for [Nuit Blanche 2023](https://www.paris.fr/nuit-blanche), at the Halle des Blancs-Manteaux. The light follows the curves of the steel and extends the acrobats’ movements through their projected shadows. A rosy hue answers the blue floor, in the spirit of a utopian gym. This contrast also makes the textured light drawn on the floor vibrate.
 
 ## faits fr
 
 - Lieu : Halle des Blancs-Manteaux, Paris
-- Cadre : Nuit Blanche 2023
-- Création : Céline Thibault, Géraud Pellottiero
+- Cadre : [Nuit Blanche 2023](https://www.paris.fr/nuit-blanche)
+- Création : [Céline Thibault](https://www.instagram.com/_celinethibault_/), [Géraud Pellottiero](https://www.instagram.com/geraudpellottiero/)
 - Conception lumière : Jimena Zúñiga
 - Soutien : [iGuzzini](https://www.instagram.com/iguzzini/), [Soka Lighting](https://www.instagram.com/sokalighting/)
 - Vidéo : [voir la vidéo](https://www.instagram.com/reel/Db-eTJgtWmX/)
@@ -37,8 +45,8 @@ ENSŌ, “circle” in Japanese, is the calligraphic gesture drawn in a single s
 ## faits en
 
 - Location: Halle des Blancs-Manteaux, Paris
-- Event: Nuit Blanche 2023
-- Created by: Céline Thibault, Géraud Pellottiero
+- Event: [Nuit Blanche 2023](https://www.paris.fr/nuit-blanche)
+- Created by: [Céline Thibault](https://www.instagram.com/_celinethibault_/), [Géraud Pellottiero](https://www.instagram.com/geraudpellottiero/)
 - Lighting design: Jimena Zúñiga
 - Support: [iGuzzini](https://www.instagram.com/iguzzini/), [Soka Lighting](https://www.instagram.com/sokalighting/)
 - Video: [watch the video](https://www.instagram.com/reel/Db-eTJgtWmX/)

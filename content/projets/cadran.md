@@ -18,9 +18,17 @@ images:
 
 ## fr
 
-Cadran est un objet lumineux en granit du Sidobre qui s'inspire des cadrans solaires. Il remplace la lumière du soleil par une lumière artificielle laquelle, grâce à une fine tige, génère une ombre projetée. Luminaire et horloge, Cadran appelle à une relecture du temps. Seule une aiguille est révélée. Le temps passe mais l'angoisse d'être à la minute près n'existe pas. Un système mécanique et électronique permet à l'ombre de tourner subtilement selon les heures dans la journée.
+Inspiré des cadrans solaires, Cadran remplace le soleil par une lumière artificielle : une fine tige projette son ombre sur le granit du Sidobre. Luminaire et horloge, il ne révèle qu'une aiguille, qui tourne doucement au fil de la journée. Le temps passe, sans l'angoisse d'être à la minute près.
 
 ## en
+
+Inspired by sundials, Cadran replaces the sun with artificial light: a thin rod casts its shadow on Sidobre granite. Both lamp and clock, it reveals a single hand, turning gently through the day. Time passes, without the anxiety of being on time to the minute.
+
+## texte long fr
+
+Cadran est un objet lumineux en granit du Sidobre qui s'inspire des cadrans solaires. Il remplace la lumière du soleil par une lumière artificielle laquelle, grâce à une fine tige, génère une ombre projetée. Luminaire et horloge, Cadran appelle à une relecture du temps. Seule une aiguille est révélée. Le temps passe mais l'angoisse d'être à la minute près n'existe pas. Un système mécanique et électronique permet à l'ombre de tourner subtilement selon les heures dans la journée.
+
+## texte long en
 
 Cadran is a luminous object in Sidobre granite inspired by sundials. It replaces sunlight with artificial light which, thanks to a thin rod, casts a shadow. Both lamp and clock, Cadran invites us to rethink time. Only one hand is revealed. Time passes, but the anxiety of being on time to the minute disappears. A mechanical and electronic system lets the shadow turn subtly with the hours of the day.
 

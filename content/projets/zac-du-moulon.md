@@ -16,9 +16,17 @@ images:
 
 ## fr
 
-Scène Publique est une agence de scénographie et de conception lumière située à Paris et Marseille. Aux côtés d'Agathe Argod, je participe à la gestion du projet de la ZAC du Moulon à Saclay. Depuis 2019 une nouvelle aventure concernant l'éclairage extérieur et l'espace public a commencé : de nouvelles méthodologies afin de donner aux usagers accès à un éclairage extérieur de qualité et des espaces publics animés.
+Un éclairage extérieur de qualité et des espaces publics animés : c'est l'enjeu de la ZAC du Moulon, à Saclay. Depuis 2019, chez Scène Publique, agence de scénographie et de lumière, je participe à la gestion du projet aux côtés d'Agathe Argod, avec de nouvelles méthodes de travail.
 
 ## en
+
+Quality outdoor lighting and lively public spaces: that is the aim of the ZAC du Moulon in Saclay. Since 2019, at Scène Publique, a scenography and lighting practice, I have been helping to manage the project alongside Agathe Argod, with new working methods.
+
+## texte long fr
+
+Scène Publique est une agence de scénographie et de conception lumière située à Paris et Marseille. Aux côtés d'Agathe Argod, je participe à la gestion du projet de la ZAC du Moulon à Saclay. Depuis 2019 une nouvelle aventure concernant l'éclairage extérieur et l'espace public a commencé : de nouvelles méthodologies afin de donner aux usagers accès à un éclairage extérieur de qualité et des espaces publics animés.
+
+## texte long en
 
 Scène publique is a scenography and lighting design agency based in Paris and Marseille. Alongside Agathe Argod, I take part in managing the ZAC du Moulon project in Saclay. Since 2019, a new adventure in outdoor lighting and public space has begun: new methodologies to give users access to quality outdoor lighting and lively public spaces.
 
