@@ -1,12 +1,13 @@
 ---
 titre: Objectif Mars
-detail: Futuroscope, avec Aura Studio
-detail_en: Futuroscope, with Aura Studio
-domaine: expositions
+detail: Futuroscope, 2020, avec Aura Studio
+detail_en: Futuroscope, 2020, with Aura Studio
+domaine: architecture
 ordre: 13
+annee: 2020
 agence: Aura Studio
-description: Objectif Mars, Futuroscope : conception lumière d'Aura Studio, avec Jimena Zúñiga. Scénographie : Les crayons.
-description_en: Objectif Mars, Futuroscope: lighting design by Aura Studio, with Jimena Zúñiga. Exhibition design: Les crayons.
+description: Objectif Mars, Futuroscope, 2020 : conception lumière d'Aura Studio, avec Jimena Zúñiga. Lignes lumineuses et ambiance de vaisseau spatial. Scénographie : Les crayons.
+description_en: Objectif Mars, Futuroscope, 2020: lighting design by Aura Studio, with Jimena Zúñiga. Light lines and a spaceship atmosphere. Exhibition design: Les crayons.
 anciennes_pages: vaste-futuroscope
 images:
   - aura-studio-futuroscope-01.jpg
@@ -17,28 +18,30 @@ images:
 
 ## fr
 
-??Texte à écrire : deux ou trois phrases sur la lumière de ce projet.??
+Avec [Aura Studio](https://www.aurastudio.fr/projects/domain:musees), conception lumière d'Objectif Mars, première montagne russe du Futuroscope. De la file d'attente à l'embarquement, la lumière plonge les visiteurs dans une mission spatiale : lignes lumineuses, contrastes de couleurs et ambiance de vaisseau.
 
 ## en
 
-??Text to come: two or three sentences on the lighting of this project.??
+With [Aura Studio](https://www.aurastudio.fr/projects/domain:musees), lighting design for Objectif Mars, Futuroscope's first roller coaster. From the queue to boarding, light immerses visitors in a space mission: luminous lines, colour contrasts and a spaceship atmosphere.
 
 ## faits fr
 
 - Lieu : Futuroscope
-- Année : ??à préciser??
-- Scénographie : Les crayons
-- Conception lumière : [Aura Studio](https://www.aurastudio.fr/projects/domain:musees)
-- Mon rôle : ??à préciser??
+- Année : 2020
+- Scénographie : [Les crayons](https://www.lescrayons.com/)
+- Maître d'ouvrage : [Futuroscope](https://www.futuroscope.com/)
+- Conception lumière : [Aura Studio](https://www.aurastudio.fr/projects/domain:musees) / Vyara Stefanova, Alexia Bazzigalupi, Jimena Zúñiga
+- Mon rôle : plans, prescription, suivi de chantier, réglages
 - Photos : © JL Audy / Futuroscope
 
 ## faits en
 
 - Location: Futuroscope
-- Year: ??to be confirmed??
-- Exhibition design: Les crayons
-- Lighting design: [Aura Studio](https://www.aurastudio.fr/projects/domain:musees)
-- My role: ??to be confirmed??
+- Year: 2020
+- Exhibition design: [Les crayons](https://www.lescrayons.com/)
+- Client: [Futuroscope](https://www.futuroscope.com/)
+- Lighting design: [Aura Studio](https://www.aurastudio.fr/projects/domain:musees) / Vyara Stefanova, Alexia Bazzigalupi, Jimena Zúñiga
+- My role: drawings, specification, site supervision, focusing
 - Photos: © JL Audy / Futuroscope
 
 ## photos fr

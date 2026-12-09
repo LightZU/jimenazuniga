@@ -1,13 +1,14 @@
 ---
 titre: Pop Lamborghini
-detail: Cité de l'automobile, Mulhouse, avec Aura Studio
-detail_en: Cité de l'automobile, Mulhouse, with Aura Studio
+detail: Mulhouse, 2020, avec Aura Studio
+detail_en: Mulhouse, 2020, with Aura Studio
 domaine: expositions
 ordre: 6
 une: oui
+annee: 2020
 agence: Aura Studio
-description: Exposition Pop Lamborghini à la Cité de l'automobile, Mulhouse : conception lumière d'Aura Studio, avec Jimena Zúñiga. Scénographie : Franck Sikorski & Yann Le Saec.
-description_en: Pop Lamborghini exhibition at the Cité de l'automobile, Mulhouse: lighting design by Aura Studio, with Jimena Zúñiga. Exhibition design: Franck Sikorski & Yann Le Saec.
+description: Exposition Pop Lamborghini, Cité de l'automobile, Mulhouse, 2020 : conception lumière d'Aura Studio, avec Jimena Zúñiga. Néons et couleurs pop sur 900 m². Scénographie : Franck Sikorski & Yann Le Saec.
+description_en: Pop Lamborghini exhibition, Cité de l'automobile, Mulhouse, 2020: lighting design by Aura Studio, with Jimena Zúñiga. Neon and pop colours over 900 m². Exhibition design: Franck Sikorski & Yann Le Saec.
 anciennes_pages: aura-studio, vaste-pop-lamborghini
 images:
   - aura-studio-pop-lamborghini-01.jpg
@@ -18,28 +19,30 @@ images:
 
 ## fr
 
-??Texte à écrire : deux ou trois phrases sur la lumière de ce projet.??
+Avec [Aura Studio](https://www.aurastudio.fr/projects/pop-lamborghini), conception lumière de l'exposition temporaire Pop Lamborghini à la Cité de l'automobile (900 m²). Une mise en lumière colorée et rythmée, pensée pour jouer avec les formes et les reflets de ces voitures sculpturales.
 
 ## en
 
-??Text to come: two or three sentences on the lighting of this project.??
+With [Aura Studio](https://www.aurastudio.fr/projects/pop-lamborghini), lighting design for the Pop Lamborghini temporary exhibition at the Cité de l'automobile (900 m²). A colourful, energetic lighting scheme, designed to play with the forms and reflections of these sculptural cars.
 
 ## faits fr
 
-- Lieu : Cité de l'automobile, Mulhouse
-- Année : ??à préciser??
+- Lieu : [Cité de l'automobile](https://www.musee-automobile.fr/), Mulhouse
+- Maître d'ouvrage : [Culturespaces](https://www.culturespaces.com/)
+- Année : 2020
 - Scénographie : Franck Sikorski & Yann Le Saec
-- Conception lumière : [Aura Studio](https://www.aurastudio.fr/projects/domain:musees)
-- Mon rôle : ??responsable de projet??
+- Conception lumière : [Aura Studio](https://www.aurastudio.fr/projects/pop-lamborghini) / Vyara Stefanova, Jimena Zúñiga
+- Mon rôle : conception, plans, prescription, réglages
 - Photos : © Culturespaces / Francis Kech
 
 ## faits en
 
-- Location: Cité de l'automobile, Mulhouse
-- Year: ??to be confirmed??
+- Location: [Cité de l'automobile](https://www.musee-automobile.fr/), Mulhouse
+- Client: [Culturespaces](https://www.culturespaces.com/)
+- Year: 2020
 - Exhibition design: Franck Sikorski & Yann Le Saec
-- Lighting design: [Aura Studio](https://www.aurastudio.fr/projects/domain:musees)
-- My role: ??project lead??
+- Lighting design: [Aura Studio](https://www.aurastudio.fr/projects/pop-lamborghini) / Vyara Stefanova, Jimena Zúñiga
+- My role: design, drawings, specification, focusing
 - Photos: © Culturespaces / Francis Kech
 
 ## photos fr
