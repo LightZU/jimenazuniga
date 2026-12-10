@@ -18,11 +18,11 @@ images:
 
 ## fr
 
-Avec [Aura Studio](https://www.aurastudio.fr/projects/domain:musees), conception lumière d'Objectif Mars, première montagne russe du Futuroscope. De la file d'attente à l'embarquement, la lumière plonge les visiteurs dans une mission spatiale : lignes lumineuses, contrastes de couleurs et ambiance de vaisseau.
+Avec [Aura Studio](https://www.aurastudio.fr/projects/domain:musees), un projet mené au plus près des scénographes : comprendre les ambiances imaginées, conseiller les solutions, puis les traduire techniquement, des plans au chantier.
 
 ## en
 
-With [Aura Studio](https://www.aurastudio.fr/projects/domain:musees), lighting design for Objectif Mars, Futuroscope's first roller coaster. From the queue to boarding, light immerses visitors in a space mission: luminous lines, colour contrasts and a spaceship atmosphere.
+With [Aura Studio](https://www.aurastudio.fr/projects/domain:musees), a project carried out hand in hand with the exhibition designers: understanding the intended atmospheres, advising on solutions, then translating them technically, from drawings to site.
 
 ## faits fr
 
@@ -31,7 +31,7 @@ With [Aura Studio](https://www.aurastudio.fr/projects/domain:musees), lighting d
 - Scénographie : [Les crayons](https://www.lescrayons.com/)
 - Maître d'ouvrage : [Futuroscope](https://www.futuroscope.com/)
 - Conception lumière : [Aura Studio](https://www.aurastudio.fr/projects/domain:musees) / Vyara Stefanova, Alexia Bazzigalupi, Jimena Zúñiga
-- Mon rôle : plans, prescription, suivi de chantier, réglages
+- Mon rôle : plans, prescription, suivi de projet, chantier, réglages
 - Photos : © JL Audy / Futuroscope
 
 ## faits en
@@ -41,7 +41,7 @@ With [Aura Studio](https://www.aurastudio.fr/projects/domain:musees), lighting d
 - Exhibition design: [Les crayons](https://www.lescrayons.com/)
 - Client: [Futuroscope](https://www.futuroscope.com/)
 - Lighting design: [Aura Studio](https://www.aurastudio.fr/projects/domain:musees) / Vyara Stefanova, Alexia Bazzigalupi, Jimena Zúñiga
-- My role: drawings, specification, site supervision, focusing
+- My role: drawings, specification, project follow-up, site work, focusing
 - Photos: © JL Audy / Futuroscope
 
 ## photos fr

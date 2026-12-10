@@ -1,13 +1,14 @@
 ---
-titre: Boutique VCA
-titre_en: VCA boutique
-detail: Munich, avec Voyons Voir
-detail_en: Munich, with Voyons Voir
+titre: Boutique Van Cleef & Arpels
+titre_en: Van Cleef & Arpels boutique
+detail: Munich, 2017, avec Voyons Voir
+detail_en: Munich, 2017, with Voyons Voir
 domaine: architecture
 ordre: 12
+annee: 2017
 agence: Voyons Voir
-description: Boutique VCA, Munich : conception lumière de Voyons Voir, avec Jimena Zúñiga. Architecte d'intérieur : Landmark.
-description_en: VCA boutique, Munich: lighting design by Voyons Voir, with Jimena Zúñiga. Interior architect: Landmark.
+description: Boutique Van Cleef & Arpels, Munich, 2017 : conception lumière de Voyons Voir, avec Jimena Zúñiga. Architecte d'intérieur : Landmark.
+description_en: Van Cleef & Arpels boutique, Munich, 2017: lighting design by Voyons Voir, with Jimena Zúñiga. Interior architect: Landmark.
 anciennes_pages: voyons-voir-vca
 images:
   - voyons-voir-vca-01.jpg
@@ -17,27 +18,27 @@ images:
 
 ## fr
 
-??Texte à écrire : deux ou trois phrases sur la lumière de ce projet.??
+Avec [Voyons Voir](https://vvlighting.com/), un travail attentif aux finitions et à la mise en valeur des matériaux. Une recherche à la fois plastique et technique, jusque dans les détails d'intégration les plus discrets, pour préserver la part de magie de la lumière et l'équilibre de l'espace.
 
 ## en
 
-??Text to come: two or three sentences on the lighting of this project.??
+With [Voyons Voir](https://vvlighting.com/), work attentive to finishes and to bringing out the materials. Research both aesthetic and technical, down to the most discreet integration details, to preserve the magic of light and the balance of the space.
 
 ## faits fr
 
 - Lieu : Munich
-- Année : ??à préciser??
+- Année : 2017
 - Architecte d'intérieur : Landmark
-- Conception lumière : [Voyons Voir](https://vvlighting.com/)
-- Mon rôle : ??à préciser??
+- Conception lumière : [Voyons Voir](https://vvlighting.com/) / Stéphane Carratero, Hakim Kafi
+- Mon rôle : assistante de projet, plans, études photométriques, chantier, réglages
 
 ## faits en
 
 - Location: Munich
-- Year: ??to be confirmed??
+- Year: 2017
 - Interior architect: Landmark
-- Lighting design: [Voyons Voir](https://vvlighting.com/)
-- My role: ??to be confirmed??
+- Lighting design: [Voyons Voir](https://vvlighting.com/) / Stéphane Carratero, Hakim Kafi
+- My role: project assistant, drawings, photometric studies, site work, focusing
 
 ## photos fr
 

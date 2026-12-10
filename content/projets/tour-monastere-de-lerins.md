@@ -31,7 +31,7 @@ On Saint-Honorat island, the tower-monastery of Notre-Dame de Lérins Abbey, an 
 
 - Année : 2026
 - Conception lumière : [Les Ateliers de l'Eclairage](https://www.ateliers-eclairage.fr/)
-- Mon rôle : plans, gestion, suivi de chantier, de l'APD à la réalisation, sous la direction de Philippe Guieu
+- Mon rôle : plans, suivi de projet, chantier, de l'APD à la réalisation, sous la direction de Philippe Guieu
 - Maître d'ouvrage : Abbaye de Lérins
 - Maître d'œuvre : Ville de Cannes
 - Architecte : Michel Trubert, ABF
@@ -40,7 +40,7 @@ On Saint-Honorat island, the tower-monastery of Notre-Dame de Lérins Abbey, an 
 
 - Year: 2026
 - Lighting design: [Les Ateliers de l'Eclairage](https://www.ateliers-eclairage.fr/)
-- My role: drawings, management, site supervision, from detailed design to completion, under Philippe Guieu
+- My role: drawings, project follow-up, site work, from detailed design to completion, under Philippe Guieu
 - Client: Lérins Abbey
 - Project manager: City of Cannes
 - Heritage architect: Michel Trubert

@@ -1,14 +1,15 @@
 ---
 titre: Boutique Pierre Hermé
 titre_en: Pierre Hermé boutique
-detail: Paris, avec Voyons Voir
-detail_en: Paris, with Voyons Voir
+detail: Paris, 2017, avec Voyons Voir
+detail_en: Paris, 2017, with Voyons Voir
 domaine: architecture
 ordre: 11
+annee: 2017
 agence: Voyons Voir
 apercu: voyons-voir-pierre-herme-02.jpg
-description: Boutique Pierre Hermé, Paris : conception lumière de Voyons Voir, avec Jimena Zúñiga. Architecte d'intérieur : Jeff van Dyck.
-description_en: Pierre Hermé boutique, Paris: lighting design by Voyons Voir, with Jimena Zúñiga. Interior architect: Jeff van Dyck.
+description: Boutique Pierre Hermé, rue de Bretagne, Paris 3e, 2017 : conception lumière de Voyons Voir, avec Jimena Zúñiga. Architecte d'intérieur : Jeff van Dyck.
+description_en: Pierre Hermé boutique, rue de Bretagne, Paris 3rd, 2017: lighting design by Voyons Voir, with Jimena Zúñiga. Interior architect: Jeff van Dyck.
 anciennes_pages: voyons-voir, voyons-voir-pierre-herme
 images:
   - voyons-voir-pierre-herme-01.jpg
@@ -18,27 +19,29 @@ images:
 
 ## fr
 
-??Texte à écrire : deux ou trois phrases sur la lumière de ce projet.??
+Avec [Voyons Voir](https://vvlighting.com/), un éclairage soigné jusque dans ses finitions, intégré avec discrétion à l'architecture intérieure. Les sources s'effacent au profit de l'effet lumineux, fidèle à l'identité de la maison. Tout est affaire d'équilibre : une ambiance accueillante et des accents précis sur les créations.
 
 ## en
 
-??Text to come: two or three sentences on the lighting of this project.??
+With [Voyons Voir](https://vvlighting.com/), lighting refined down to the last detail and discreetly integrated into the interior architecture. The sources fade away in favour of the light effect, true to the house's identity. It is all a matter of balance: a welcoming atmosphere and precise accents on the creations.
 
 ## faits fr
 
-- Lieu : Paris
-- Année : ??à préciser??
+- Lieu : rue de Bretagne, Paris 3e
+- Année : 2017
+- Maître d'ouvrage : [Pierre Hermé Paris](https://www.pierreherme.com/)
 - Architecte d'intérieur : Jeff van Dyck
-- Conception lumière : [Voyons Voir](https://vvlighting.com/)
-- Mon rôle : ??à préciser??
+- Conception lumière : [Voyons Voir](https://vvlighting.com/) / Stéphane Carratero, Emmanuel Prin
+- Mon rôle : assistante de projet, plans, études photométriques, chantier, réglages
 
 ## faits en
 
-- Location: Paris
-- Year: ??to be confirmed??
+- Location: rue de Bretagne, Paris 3rd
+- Year: 2017
+- Client: [Pierre Hermé Paris](https://www.pierreherme.com/)
 - Interior architect: Jeff van Dyck
-- Lighting design: [Voyons Voir](https://vvlighting.com/)
-- My role: ??to be confirmed??
+- Lighting design: [Voyons Voir](https://vvlighting.com/) / Stéphane Carratero, Emmanuel Prin
+- My role: project assistant, drawings, photometric studies, site work, focusing
 
 ## photos fr
 

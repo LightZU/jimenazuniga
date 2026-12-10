@@ -29,7 +29,7 @@ With [Les Ateliers de l'Eclairage](https://www.ateliers-eclairage.fr/), lighting
 - Lieu : Megève
 - Année : 2026
 - Conception lumière : [Les Ateliers de l'Eclairage](https://www.ateliers-eclairage.fr/)
-- Mon rôle : conception, plans, suivi du projet
+- Mon rôle : conception, plans, suivi de projet
 - Maître d'ouvrage : client privé
 - Photos : © David Machet
 
