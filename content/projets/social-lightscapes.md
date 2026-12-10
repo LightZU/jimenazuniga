@@ -10,15 +10,16 @@ images:
   - social-lightscapes-01.jpg
   - social-lightscapes-02.jpg
   - social-lightscapes-03.jpg
+  - social-lightscapes-04.jpg
 ---
 
 ## fr
 
-Un éclairage pour redonner aux habitants l'envie d'habiter la place des Fêtes la nuit. Workshop du PLDC 2017 : une étude sociale et spatiale en équipe, l'écoute des riverains, puis quatre jours pour proposer une lumière qualitative et attractive. Et, en hommage au nom de la place, faire la fête !
+Quatre jours de workshop avec [Configuring Light](https://www.configuringlight.org/klin_portfolio/place-des-fetes/), place des Fêtes, lieu de rencontre du quartier. Étude sociale et spatiale, échanges avec les habitants, puis une proposition d'éclairage pour mieux vivre la nuit, redonner envie d'habiter la place et, en hommage à son nom, y faire la fête !
 
 ## en
 
-Lighting to make residents want to live in Place des Fêtes again at night. A PLDC 2017 workshop: a social and spatial study as a team, listening to local residents, then four days to propose a qualitative, attractive light. And, in tribute to the square’s name, to party!
+Four days of workshop with [Configuring Light](https://www.configuringlight.org/klin_portfolio/place-des-fetes/) on Place des Fêtes, the neighbourhood's meeting place. A social and spatial study as a team, talking with residents, then a lighting proposal for better night-time life, to make people want to live in the square again and, in tribute to its name, to party!
 
 ## texte long fr
 
@@ -30,16 +31,22 @@ Social Lightscapes is a workshop held as part of PLDC 2017. Place des Fêtes is 
 
 ## faits fr
 
-- Lieu : place des Fêtes, Paris
+- Lieu : place des Fêtes, Paris 19e
 - Année : 2017
-- Cadre : PLDC 2017
+- Cadre : PLDC 2017, Paris
+- Encadrement : [Configuring Light](https://www.configuringlight.org/klin_portfolio/place-des-fetes/) / Don Slater, Elettra Bordonaro, Isabelle Corten
+- Partenaire : [iGuzzini](https://www.iguzzini.com/)
+- Équipe : Abdi Ahsan, Dora Kourkouli, Zorica Matic, Loren Pasquier, Jimena Zúñiga, Godefroy (résident volontaire)
 - Vidéo : [voir la vidéo](https://youtu.be/d0svCuLN-f4)
 
 ## faits en
 
-- Location: Place des Fêtes, Paris
+- Location: Place des Fêtes, Paris 19th
 - Year: 2017
-- Event: PLDC 2017
+- Event: PLDC 2017, Paris
+- Led by: [Configuring Light](https://www.configuringlight.org/klin_portfolio/place-des-fetes/) / Don Slater, Elettra Bordonaro, Isabelle Corten
+- Partner: [iGuzzini](https://www.iguzzini.com/)
+- Team: Abdi Ahsan, Dora Kourkouli, Zorica Matic, Loren Pasquier, Jimena Zúñiga, Godefroy (volunteer resident)
 - Video: [watch the video](https://youtu.be/d0svCuLN-f4)
 
 ## photos fr
@@ -47,9 +54,11 @@ Social Lightscapes is a workshop held as part of PLDC 2017. Place des Fêtes is 
 - social-lightscapes-01.jpg : Social Lightscapes, workshop PLDC 2017, place des Fêtes à Paris : test d'éclairage avec un tube lumineux
 - social-lightscapes-02.jpg : Social Lightscapes : enfants courant sur la place des Fêtes à travers les faisceaux lumineux
 - social-lightscapes-03.jpg : Social Lightscapes : mise en lumière nocturne de la place des Fêtes, faisceaux au sol et projection verte
+- social-lightscapes-04.jpg : Social Lightscapes : essais de lumière sur la place, ombres colorées, mains et lumière sur un arbre, balisage au sol
 
 ## photos en
 
 - social-lightscapes-01.jpg : Social Lightscapes, PLDC 2017 workshop, Place des Fêtes, Paris: lighting test with a light tube
 - social-lightscapes-02.jpg : Social Lightscapes: children running across Place des Fêtes through beams of light
 - social-lightscapes-03.jpg : Social Lightscapes: night lighting of Place des Fêtes, ground beams and green projection
+- social-lightscapes-04.jpg : Social Lightscapes: light tests on the square, coloured shadows, hands and light on a tree, ground markers

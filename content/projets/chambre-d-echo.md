@@ -37,7 +37,7 @@ Chambre d'écho (Echo Chamber). After its restoration, the Atelier Courbet in Or
 - Lieu : Atelier Courbet, Ornans
 - Dates : 28 juin – 19 octobre 2025
 - Mon rôle : conception, plans, réglages
-- Commissariat : Benjamin Foudral, Eva Jospin, Pierre Wat
+- Commissariat : Benjamin Foudral, [Eva Jospin](https://musee-courbet.fr/exposition/eva-jospin/), Pierre Wat
 - Équipe musée : Camille Cios, Lonnie Baverel
 - Assistance technique : Nicolas Nivet – Artelia
 - Photos : © Jimena Zúñiga
@@ -47,7 +47,7 @@ Chambre d'écho (Echo Chamber). After its restoration, the Atelier Courbet in Or
 - Location: Atelier Courbet, Ornans
 - Dates: 28 June – 19 October 2025
 - My role: design, drawings, focusing
-- Curators: Benjamin Foudral, Eva Jospin, Pierre Wat
+- Curators: Benjamin Foudral, [Eva Jospin](https://musee-courbet.fr/exposition/eva-jospin/), Pierre Wat
 - Museum team: Camille Cios, Lonnie Baverel
 - Technical assistance: Nicolas Nivet – Artelia
 - Photos: © Jimena Zúñiga

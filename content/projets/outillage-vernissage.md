@@ -25,12 +25,12 @@ Outillage Vernissage by [Céline Pelcé](https://www.celinepelce.fr/) as part of
 ## faits fr
 
 - Cadre : Paris Design Week 2018
-- Création : Céline Pelcé
+- Création : [Céline Pelcé](https://www.celinepelce.fr/)
 
 ## faits en
 
 - Event: Paris Design Week 2018
-- Created by: Céline Pelcé
+- Created by: [Céline Pelcé](https://www.celinepelce.fr/)
 
 ## photos fr
 

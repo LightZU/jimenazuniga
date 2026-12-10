@@ -28,6 +28,7 @@ With [Voyons Voir](https://vvlighting.com/), work attentive to finishes and to b
 
 - Lieu : Munich
 - Année : 2017
+- Maître d'ouvrage : [Van Cleef & Arpels](https://www.vancleefarpels.com/)
 - Architecte d'intérieur : Landmark
 - Conception lumière : [Voyons Voir](https://vvlighting.com/) / Stéphane Carratero, Hakim Kafi
 - Mon rôle : assistante de projet, plans, études photométriques, chantier, réglages
@@ -36,6 +37,7 @@ With [Voyons Voir](https://vvlighting.com/), work attentive to finishes and to b
 
 - Location: Munich
 - Year: 2017
+- Client: [Van Cleef & Arpels](https://www.vancleefarpels.com/)
 - Interior architect: Landmark
 - Lighting design: [Voyons Voir](https://vvlighting.com/) / Stéphane Carratero, Hakim Kafi
 - My role: project assistant, drawings, photometric studies, site work, focusing

@@ -27,15 +27,15 @@ Workshop at [ESADMM](http://esadmm.fr/), organised by [Radiance35](https://www.r
 
 ## faits fr
 
-- Lieu : ESADMM, Marseille
+- Lieu : [ESADMM](http://esadmm.fr/), Marseille
 - Année : 2022
-- Avec : Radiance35 et l'ACE
+- Avec : [Radiance35](https://www.radiance35.eu/fr/) et l'[ACE](https://www.ace-fr.org/)
 
 ## faits en
 
-- Location: ESADMM, Marseille
+- Location: [ESADMM](http://esadmm.fr/), Marseille
 - Year: 2022
-- With: Radiance35 and the ACE
+- With: [Radiance35](https://www.radiance35.eu/fr/) and the [ACE](https://www.ace-fr.org/)
 
 ## photos fr
 

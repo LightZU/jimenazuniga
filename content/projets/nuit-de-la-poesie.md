@@ -25,13 +25,13 @@ Nuit de la Poésie, second edition of the festival in Arles. The [CLSF](https://
 
 - Lieu : Arles
 - Année : 2023
-- Avec : l'association CLSF et l'ACE
+- Avec : l'association [CLSF](https://www.facebook.com/Arlesnuitdelapoesie/?locale=fr_FR) et l'[ACE](https://www.ace-fr.org/)
 
 ## faits en
 
 - Location: Arles
 - Year: 2023
-- With: the CLSF association and the ACE
+- With: the [CLSF](https://www.facebook.com/Arlesnuitdelapoesie/?locale=fr_FR) association and the [ACE](https://www.ace-fr.org/)
 
 ## photos fr
 
