@@ -370,14 +370,12 @@ button:focus-visible,
   padding-bottom: .42em;
 }
 
-.panneau--ateliers .lien-liste:last-child > .detail,
-.panneau--en-cours .detail {
+.panneau--ateliers .lien-liste:last-child > .detail {
   padding-bottom: .1em;
 }
 
 /* (une liste ouverte finit par une ligne en petit : elle se pose sur le bord, sans décalage) */
-.panneau--ateliers.est-ouvert,
-.panneau--en-cours.est-ouvert {
+.panneau--ateliers.est-ouvert {
   bottom: 5px;
 }
 
@@ -408,11 +406,18 @@ button:focus-visible,
   transform: translateY(-50%);
 }
 
-/* En cours (bas gauche) */
+/* News (bas gauche). Comme l'accroche et le contact, les mots des coins s'ouvrent sur un
+   texte tout en grande taille ; seules les listes du centre ont une ligne de détail en petit. */
 .panneau--en-cours {
   bottom: var(--decalage-bas);
   left: 0;
   max-width: calc((100% - var(--liste)) / 2);
+}
+
+.panneau--en-cours .detail {
+  margin-top: 0;
+  font-size: var(--taille);
+  line-height: var(--interligne);
 }
 
 /* Contact (bas droite) */

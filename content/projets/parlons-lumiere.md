@@ -26,7 +26,7 @@ Direction and organisation of a [round table](https://www.lightzoomlumiere.fr/ev
 - Modération : [Céline Pelcé](https://celinepelce.com/), [Grégoire Talon](https://www.linkedin.com/in/gregoire-talon/)
 - Son et montage : [Victor Mauro](https://cavafairedubruit.fr/)
 - Graphisme : [Sophie Decoux](https://sophiedecoux.com/)
-- [écouter l'enregistrement](https://youtu.be/-o8ZnuiqPxA)
+- Audio : [écouter l'enregistrement](https://youtu.be/-o8ZnuiqPxA)
 
 ## faits en
 
@@ -34,7 +34,7 @@ Direction and organisation of a [round table](https://www.lightzoomlumiere.fr/ev
 - Moderators: [Céline Pelcé](https://celinepelce.com/), [Grégoire Talon](https://www.linkedin.com/in/gregoire-talon/)
 - Sound and editing: [Victor Mauro](https://cavafairedubruit.fr/)
 - Graphic design: [Sophie Decoux](https://sophiedecoux.com/)
-- [listen to the recording](https://youtu.be/-o8ZnuiqPxA)
+- Audio: [listen to the recording](https://youtu.be/-o8ZnuiqPxA)
 
 ## photos fr
 

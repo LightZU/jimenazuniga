@@ -24,14 +24,14 @@ In 2019, the [Rencards de l'ACEtylène](https://www.lightzoomlumiere.fr/evenemen
 - Cadre : [Rencards de l'ACEtylène 2019](https://www.lightzoomlumiere.fr/evenement/rencards-de-lacetylene-2019-eclairages-interieurs/), [ACE](https://www.ace-fr.org/)
 - Lieu : [Musée des Beaux-Arts](https://www.mba-lyon.fr/), Lyon
 - Date : 10 octobre 2019
-- [voir la vidéo](https://youtu.be/CzOUlxXxuaE)
+- Vidéo : [voir la vidéo](https://youtu.be/CzOUlxXxuaE)
 
 ## faits en
 
 - Event: [Rencards de l'ACEtylène 2019](https://www.lightzoomlumiere.fr/evenement/rencards-de-lacetylene-2019-eclairages-interieurs/), [ACE](https://www.ace-fr.org/)
 - Location: [Musée des Beaux-Arts](https://www.mba-lyon.fr/), Lyon
 - Date: 10 October 2019
-- [watch the video](https://youtu.be/CzOUlxXxuaE)
+- Video: [watch the video](https://youtu.be/CzOUlxXxuaE)
 
 ## photos fr
 

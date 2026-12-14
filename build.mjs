@@ -15,6 +15,8 @@
      titre, titre_en     nom du projet (le même partout)
      detail, detail_en   la ligne de détail, en petit : lieu, année, « avec telle agence »
      domaine             expositions | architecture | espace-public | objets | ateliers
+                         (ateliers : « detail » commence par la nature de la page, atelier, conférence
+                         ou table ronde ; workshop, talk ou round table en anglais)
      ordre               place dans « tous les projets » (et dans les listes de l'accueil)
      une: oui            à la une : dans la liste « projets » de l'accueil
      liste: non          page gardée en ligne mais absente des listes
@@ -51,7 +53,7 @@ const TEXTES = {
     a_propos_titre: 'À propos',
     en_cours: 'news',
     retour: 'retour',
-    suivant: { projet: 'projet suivant', atelier: 'atelier suivant' },
+    suivant: { projet: 'projet suivant', atelier: 'atelier suivant', 'conférence': 'conférence suivante', 'table ronde': 'table ronde suivante', autre: 'suivant' },
     filtres: { '': 'tous', expositions: 'expositions', architecture: 'architecture et intérieurs', 'espace-public': 'espace public', objets: 'objets et installations', ateliers: 'ateliers et conférences' },
     aria_filtres: 'Filtrer par domaine',
     aria_halo: "Allumer ou éteindre l'écran",
@@ -67,7 +69,7 @@ const TEXTES = {
     a_propos_titre: 'About',
     en_cours: 'news',
     retour: 'back',
-    suivant: { projet: 'next project', atelier: 'next workshop' },
+    suivant: { projet: 'next project', workshop: 'next workshop', talk: 'next talk', 'round table': 'next round table', autre: 'next' },
     filtres: { '': 'all', expositions: 'exhibitions', architecture: 'architecture & interiors', 'espace-public': 'public space', objets: 'objects & installations', ateliers: 'workshops & talks' },
     aria_filtres: 'Filter by field',
     aria_halo: 'Switch the screen on or off',
@@ -294,6 +296,15 @@ function pageSuivante(p) {
   return serie.length > 1 ? serie[(serie.indexOf(p) + 1) % serie.length] : null;
 }
 
+// Le mot du lien « suivant » dit ce qu'est la page suivante : un projet, ou, dans le domaine
+// « ateliers », ce qu'annonce le début de sa ligne de détail (atelier, conférence, table ronde…)
+function motSuivant(p, lang) {
+  const mots = TEXTES[lang].suivant;
+  if (p.domaine !== 'ateliers') return mots.projet;
+  const nature = (traduit(p, 'detail', lang) || '').split(',')[0].trim().toLowerCase();
+  return mots[nature] || mots.autre;
+}
+
 // Vérifications
 for (const p of projets) {
   if (p.listee && !DOMAINES.includes(p.domaine)) avertir(`${p.slug} : domaine « ${p.domaine} » inconnu (${DOMAINES.join(', ')})`);
@@ -512,7 +523,7 @@ function construireAccueil(lang) {
     ...(LINKEDIN ? [`<a href="${echapperAttribut(LINKEDIN)}" target="_blank" rel="noopener">linkedin</a>`] : []),
   ].join('');
 
-  // En cours : la première ligne en grand, la suite en petit
+  // News (« en cours ») : la première ligne est le titre, la suite le détail ; le tout en grande taille (css)
   const brutEnCours = accueil.sections[`en cours ${lang}`] || '';
   const [premiere, ...suite] = (MASQUER_TROUS ? sansTrous(brutEnCours) : brutEnCours).split('\n').filter((l) => l.trim());
   const enCours = premiere
@@ -661,7 +672,7 @@ function construireProjet(p, lang) {
 
   const suivante = pageSuivante(p);
   const lienSuivant = suivante
-    ? `    <a href="${suivante.slug}.html" class="libelle lien-suivant"><span class="lien-suivant__mot">${T.suivant[suivante.domaine === 'ateliers' ? 'atelier' : 'projet']}</span><span class="lien-suivant__nom">${echapper(traduit(suivante, 'titre', lang))}</span></a>`
+    ? `    <a href="${suivante.slug}.html" class="libelle lien-suivant"><span class="lien-suivant__mot">${motSuivant(suivante, lang)}</span><span class="lien-suivant__nom">${echapper(traduit(suivante, 'titre', lang))}</span></a>`
     : '';
 
   // De quoi parle la page : un projet (sans auteur déclaré, sauf indication de la fiche) ;
