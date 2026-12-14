@@ -381,15 +381,12 @@ button:focus-visible,
   bottom: 5px;
 }
 
-/* « tous les projets » n'est pas un projet : bleu, toujours souligné, après une ligne blanche
-   (même règle que « voir la vidéo » : un lien seul est souligné) */
+/* « tous les projets » n'est pas un projet : bleu, après une ligne blanche.
+   Comme tout ce qui est déjà bleu, il ne se souligne que sous le pointeur (voir § 3). */
 .mode-blanc .lien-liste--tous {
   display: inline-block;
   margin-top: .55em;
   color: var(--bleu);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.15em;
 }
 
 /* À propos (milieu gauche) et instagram (milieu droite) : verticaux */
@@ -632,17 +629,11 @@ button:focus-visible,
   gap: 10px;
 }
 
-/* Un lien seul (« voir la vidéo ») : sur toute la largeur, sans intitulé, après une ligne blanche */
+/* Un lien seul (« voir la vidéo ») : sur toute la largeur, sans intitulé, après une ligne blanche.
+   Bleu comme les autres liens d'un texte, souligné seulement sous le pointeur. */
 .faits > .faits__seul {
   display: block;
   margin-top: .8em;
-}
-
-/* … et toujours souligné, comme au survol : on le repère tout de suite */
-.faits__seul .lien-texte {
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.15em;
 }
 
 /* À propos : une ligne blanche entre le contact et « avec et pour » */
