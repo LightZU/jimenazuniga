@@ -7,7 +7,6 @@ domaine: ateliers
 ordre: 23
 annee: 2018
 apercu: parlons-lumieres-apercu.jpg
-video: https://youtu.be/-o8ZnuiqPxA
 images:
   - parlons-lumiere-01.jpg
 ---

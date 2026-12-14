@@ -613,14 +613,6 @@ button:focus-visible,
   text-wrap: pretty;
 }
 
-/* À propos : un texte plus long, en taille moyenne sur grand écran (pour tenir sans défiler) */
-@media screen and (min-width: 992px) {
-  .fiche__texte--a-propos {
-    font-size: 22px;
-    line-height: 28px;
-  }
-}
-
 /* Renseignements : lieu, dates, crédits, « mon rôle » */
 .faits {
   display: grid;

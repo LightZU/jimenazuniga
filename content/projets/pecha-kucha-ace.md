@@ -6,7 +6,6 @@ domaine: ateliers
 ordre: 22
 annee: 2019
 apercu: pecha-kucha-ace-apercu.jpg
-video: https://youtu.be/CzOUlxXxuaE
 images:
   - pecha-kucha-ace-2019.jpg
 ---

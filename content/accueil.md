@@ -40,11 +40,11 @@ Jimena Zúñiga, a lighting designer for more than ten years, creates lighting 
 
 ## a propos fr
 
-Après un diplôme en design d'espace à l'[École Boulle](https://ecole-boulle.org/) et une formation à l'[École de design Massana](https://www.escolamassana.cat/en), à Barcelone, j'ai choisi la lumière comme médium principal. Une licence professionnelle en [conception et management en éclairage](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage), à Lyon, m'en a donné la maîtrise technique, que je mets au service de mes projets. Forte d'une expérience en agences, je mène aujourd'hui une pratique indépendante qui mêle design et lumière, entre collaborations avec des studios de conception lumière et réflexion personnelle dans mes propres projets.
+Formée au design d'espace à l'[École Boulle](https://ecole-boulle.org/) et à l'[École Massana](https://www.escolamassana.cat/en), puis à l'[éclairage](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage) à Lyon, j'ai choisi la lumière comme médium. Après plusieurs années en agences, je mène une pratique indépendante, entre collaborations et projets personnels.
 
 ## a propos en
 
-After a degree in spatial design at [École Boulle](https://ecole-boulle.org/) and training at the [Massana School of Design](https://www.escolamassana.cat/en) in Barcelona, I chose light as my main medium. A professional degree in [lighting design and management](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage) in Lyon gave me technical command of it, which I put to work in my projects. With experience in agencies behind me, I now run an independent practice that combines design and light, between collaborations with lighting design studios and personal research in my own projects.
+Trained in spatial design at [École Boulle](https://ecole-boulle.org/) and the [Massana School](https://www.escolamassana.cat/en), then in [lighting](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage) in Lyon, I chose light as my medium. After several years in agencies, I run an independent practice, between collaborations and personal projects.
 
 ## faits fr
 
@@ -100,6 +100,14 @@ All projects by Jimena Zúñiga, lighting designer based in Marseille: exhibitio
 ## description a propos en
 
 About Jimena Zúñiga, lighting designer based in Marseille: exhibitions, interiors, public spaces and light objects. Collaborations, training and contact.
+
+## a propos long fr
+
+Après un diplôme en design d'espace à l'[École Boulle](https://ecole-boulle.org/) et une formation à l'[École de design Massana](https://www.escolamassana.cat/en), à Barcelone, j'ai choisi la lumière comme médium principal. Une licence professionnelle en [conception et management en éclairage](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage), à Lyon, m'en a donné la maîtrise technique, que je mets au service de mes projets. Forte d'une expérience en agences, je mène aujourd'hui une pratique indépendante qui mêle design et lumière, entre collaborations avec des studios de conception lumière et réflexion personnelle dans mes propres projets.
+
+## a propos long en
+
+After a degree in spatial design at [École Boulle](https://ecole-boulle.org/) and training at the [Massana School of Design](https://www.escolamassana.cat/en) in Barcelona, I chose light as my main medium. A professional degree in [lighting design and management](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage) in Lyon gave me technical command of it, which I put to work in my projects. With experience in agencies behind me, I now run an independent practice that combines design and light, between collaborations with lighting design studios and personal research in my own projects.
 
 ## ancienne bio fr
 
