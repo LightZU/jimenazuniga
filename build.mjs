@@ -242,6 +242,11 @@ function lireFaits(texte, contexte) {
   return faits;
 }
 
+// Les intitulés des renseignements s'affichent sans majuscule, comme les autres mots de structure du site
+// (« retour », « projets », les filtres) : la majuscule est réservée aux noms propres et aux titres de projets.
+// Une fiche peut écrire « Lieu » ou « lieu » : la page affiche « lieu ».
+const enMinuscule = (texte) => texte.charAt(0).toLowerCase() + texte.slice(1);
+
 const dossierProjets = path.join(RACINE, 'content', 'projets');
 const projets = fs.readdirSync(dossierProjets)
   .filter((f) => f.endsWith('.md'))
@@ -369,7 +374,7 @@ function faitsEnHtml(faits, lang, retrait = '      ') {
   return faits
     .filter((f) => !MASQUER_TROUS || sansTrous(f.valeur))
     .map((f) => f.intitule
-      ? `${retrait}  <div><dt>${echapper(f.intitule)}</dt><dd>${texteEnHtml(f.valeur, lang)}</dd></div>`
+      ? `${retrait}  <div><dt>${echapper(enMinuscule(f.intitule))}</dt><dd>${texteEnHtml(f.valeur, lang)}</dd></div>`
       : `${retrait}  <div class="faits__seul"><dd>${texteEnHtml(f.valeur, lang)}</dd></div>`)
     .join('\n');
 }
