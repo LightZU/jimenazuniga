@@ -97,6 +97,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/chalet-prive.html"/>
   </url>
   <url>
+    <loc>https://www.jimenazuniga.com/appartement-prive.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/appartement-prive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/appartement-prive.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/appartement-prive.html"/>
+  </url>
+  <url>
+    <loc>https://www.jimenazuniga.com/en/appartement-prive.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/appartement-prive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/appartement-prive.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/appartement-prive.html"/>
+  </url>
+  <url>
     <loc>https://www.jimenazuniga.com/pop-lamborghini.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/pop-lamborghini.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/pop-lamborghini.html"/>
