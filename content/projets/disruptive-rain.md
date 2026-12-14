@@ -1,7 +1,7 @@
 ---
 titre: Disruptive Rain
-detail: Amsterdam, 2019, avec Victor Mauro
-detail_en: Amsterdam, 2019, with Victor Mauro
+detail: Amsterdam, 2019
+detail_en: Amsterdam, 2019
 domaine: objets
 ordre: 18
 annee: 2019
@@ -13,11 +13,11 @@ images:
 
 ## fr
 
-Une structure lumineuse en forme de nuage, au contour dessiné comme le pictogramme des prévisions météo. Mais la pluie monte au lieu de tomber : ce phénomène optique renvoie l’image d’une météo détraquée et pose la question du climat : et si l'impossible devenait possible ?
+Une structure lumineuse en forme de nuage, au contour dessiné comme le pictogramme des prévisions météo. Mais la pluie monte au lieu de tomber : ce phénomène optique renvoie l’image d’une météo détraquée et pose la question du climat : et si l'impossible devenait possible ? Une structure conçue à quatre mains avec le designer [Victor Mauro](https://cavafairedubruit.fr/).
 
 ## en
 
-A light structure shaped like a cloud, outlined like the weather-forecast icon. But the rain rises instead of falling: this optical phenomenon reflects a weather gone haywire and raises the question of climate: what if the impossible became possible?
+A light structure shaped like a cloud, outlined like the weather-forecast icon. But the rain rises instead of falling: this optical phenomenon reflects a weather gone haywire and raises the question of climate: what if the impossible became possible? A structure designed four-handed with designer [Victor Mauro](https://cavafairedubruit.fr/).
 
 ## texte long fr
 

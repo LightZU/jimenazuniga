@@ -605,6 +605,14 @@ button:focus-visible,
   text-wrap: pretty;
 }
 
+/* À propos : un texte plus long, en taille moyenne sur grand écran (pour tenir sans défiler) */
+@media screen and (min-width: 992px) {
+  .fiche__texte--a-propos {
+    font-size: 22px;
+    line-height: 28px;
+  }
+}
+
 /* Renseignements : lieu, dates, crédits, « mon rôle » */
 .faits {
   display: grid;
@@ -649,6 +657,21 @@ button:focus-visible,
   height: 100%;
   object-fit: contain;
   object-position: right top;
+}
+
+/* Conférences : le lecteur vidéo, au format 16:9, calé en haut à droite comme une photo */
+.diaporama__diapo--video {
+  container-type: size;
+}
+
+.video {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: min(100cqw, 100cqh * 16 / 9);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
 }
 
 /* Photo précédente ou suivante : on clique la moitié gauche ou droite de la photo ;
@@ -888,6 +911,16 @@ button:focus-visible,
 
   .visuel {
     object-position: left top;
+  }
+
+  .diaporama:has(.video) {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .video {
+    right: auto;
+    left: 0;
   }
 
   .fiche__texte {

@@ -289,6 +289,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/workshop-esadmm.html"/>
   </url>
   <url>
+    <loc>https://www.jimenazuniga.com/pecha-kucha-ace.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/pecha-kucha-ace.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/pecha-kucha-ace.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/pecha-kucha-ace.html"/>
+  </url>
+  <url>
+    <loc>https://www.jimenazuniga.com/en/pecha-kucha-ace.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/pecha-kucha-ace.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/pecha-kucha-ace.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/pecha-kucha-ace.html"/>
+  </url>
+  <url>
+    <loc>https://www.jimenazuniga.com/parlons-lumiere.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/parlons-lumiere.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/parlons-lumiere.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/parlons-lumiere.html"/>
+  </url>
+  <url>
+    <loc>https://www.jimenazuniga.com/en/parlons-lumiere.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/parlons-lumiere.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/parlons-lumiere.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/parlons-lumiere.html"/>
+  </url>
+  <url>
     <loc>https://www.jimenazuniga.com/social-lightscapes.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/social-lightscapes.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/social-lightscapes.html"/>

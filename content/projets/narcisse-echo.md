@@ -1,7 +1,7 @@
 ---
 titre: Narcisse & Écho
-detail: 2018, avec Victor Mauro
-detail_en: 2018, with Victor Mauro
+detail: espace de contemplation, 2018
+detail_en: contemplation space, 2018
 domaine: objets
 ordre: 19
 annee: 2018
@@ -14,11 +14,11 @@ images:
 
 ## fr
 
-Narcisse & Écho est un projet inspiré par le mythe grec. Nous avons imaginé un espace de contemplation où le son et la lumière sont les protagonistes. Un lieu de contemplation aux reflets chatoyants qui, faisant appel à nos sens, nous amène vers de nouvelles perceptions. L’esprit de ces deux entités est réinjecté dans la chambre à travers les éléments de mobilier : un portique miroitant et une assise à l’acoustique spéciale.
+Narcisse & Écho est un projet inspiré par le mythe grec. Avec [Victor Mauro](https://cavafairedubruit.fr/), nous avons imaginé un espace de contemplation où le son et la lumière sont les protagonistes. Ses reflets chatoyants, faisant appel à nos sens, nous amènent vers de nouvelles perceptions. L’esprit de ces deux entités est réinjecté dans la chambre à travers les éléments de mobilier : un portique miroitant et une assise à l’acoustique spéciale.
 
 ## en
 
-Narcisse & Écho is a project inspired by the Greek myth. We imagined a space of contemplation where sound and light are the protagonists. A place of contemplation with shimmering reflections which, appealing to our senses, leads us towards new perceptions. The spirit of these two figures is brought back into the room through the furniture: a mirrored portico and a seat with special acoustics.
+Narcisse & Écho is a project inspired by the Greek myth. With [Victor Mauro](https://cavafairedubruit.fr/), we imagined a space of contemplation where sound and light are the protagonists. Its shimmering reflections, appealing to our senses, lead us towards new perceptions. The spirit of these two figures is brought back into the room through the furniture: a mirrored portico and a seat with special acoustics.
 
 ## faits fr
 

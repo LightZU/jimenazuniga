@@ -1,7 +1,7 @@
 ---
 titre: Cadran
-detail: objet lumineux en granit, 2020, avec Victor Mauro
-detail_en: granite light object, 2020, with Victor Mauro
+detail: objet lumineux en granit, 2020
+detail_en: granite light object, 2020
 domaine: objets
 ordre: 8
 une: oui
@@ -18,11 +18,11 @@ images:
 
 ## fr
 
-Inspiré des cadrans solaires, Cadran remplace le soleil par une lumière artificielle : une fine tige projette son ombre sur le granit du Sidobre. Éloge de la lenteur, cette sculpture lumineuse laisse son aiguille tourner doucement au fil de la journée. Le temps passe, sans l'angoisse d'être à la minute près.
+Inspiré des cadrans solaires, Cadran remplace le soleil par une lumière artificielle : une fine tige projette son ombre sur le granit du Sidobre. Éloge de la lenteur, son aiguille tourne doucement au fil de la journée. Le temps passe, sans l'angoisse d'être à la minute près. Conçu à quatre mains avec [Victor Mauro](https://cavafairedubruit.fr/cadran).
 
 ## en
 
-Inspired by sundials, Cadran replaces the sun with artificial light: a thin rod casts its shadow on Sidobre granite. In praise of slowness, this light sculpture lets its hand turn gently through the day. Time passes, without the anxiety of being on time to the minute.
+Inspired by sundials, Cadran replaces the sun with artificial light: a thin rod casts its shadow on Sidobre granite. In praise of slowness, this light sculpture lets its hand turn gently through the day. Time passes, without the anxiety of being on time to the minute. Designed four-handed with [Victor Mauro](https://cavafairedubruit.fr/cadran).
 
 ## texte long fr
 

@@ -1,7 +1,7 @@
 ---
 titre: Luna
-detail: applique en granit, 2021, avec Victor Mauro
-detail_en: granite wall light, 2021, with Victor Mauro
+detail: applique en granit, 2021
+detail_en: granite wall light, 2021
 domaine: objets
 ordre: 9
 annee: 2021
@@ -15,13 +15,13 @@ images:
 
 ## fr
 
-Luna est une applique murale en granit du Sidobre. Sa texture bouchardée éclairée par une lumière rasante nous dévoile une surface lunaire aux multiples brillances.
+Luna est une applique murale en granit du Sidobre. Sa texture bouchardée, sous une lumière rasante, dévoile une surface lunaire aux multiples brillances. Conçue à quatre mains avec [Victor Mauro](https://cavafairedubruit.fr/).
 
 «La Madre Luna, hoy vestida de toda su redondez, los bañaba con su mejor luz…» Rafael Dumett, El espía del Inca.
 
 ## en
 
-Luna is a wall light in Sidobre granite. Its bush-hammered texture, lit by grazing light, reveals a lunar surface with multiple glints.
+Luna is a wall light in Sidobre granite. Its bush-hammered texture, lit by grazing light, reveals a lunar surface with multiple glints. Designed four-handed with [Victor Mauro](https://cavafairedubruit.fr/).
 
 «La Madre Luna, hoy vestida de toda su redondez, los bañaba con su mejor luz…» Rafael Dumett, El espía del Inca.
 

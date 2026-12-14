@@ -24,6 +24,7 @@
      anciennes_pages     anciennes adresses redirigées vers cette page
      suivant             page suivante (seulement pour les pages hors liste)
      images              une photo par ligne ; elles s'affichent toujours entières
+     video               adresse YouTube : le lecteur remplace les photos (conférences)
    Sections : « ## fr », « ## en » (texte), « ## faits fr », « ## faits en »
    (renseignements, une ligne « - Intitulé : valeur »), « ## photos fr », « ## photos en »
    (description de chaque photo). « ??texte?? » marque ce qui reste à préciser.
@@ -301,7 +302,9 @@ for (const p of projets) {
     if (!p.apercu) avertir(`${p.slug} : pas de vignette (« apercu »)`);
     continue;
   }
-  if (!p.images.length) avertir(`${p.slug} : aucune image`);
+  if (!p.images.length && !p.video) avertir(`${p.slug} : aucune image`);
+  if (p.video && !idYoutube(p.video)) avertir(`${p.slug} : adresse vidéo incomprise (${p.video})`);
+  if (p.video && !p.apercu) avertir(`${p.slug} : une page vidéo a besoin d'une vignette (« apercu »)`);
   p.images.forEach((img) => verifierImage(img.fichier, p.slug));
   if (p.suivant && !parSlug[p.suivant]?.aUnePage) avertir(`${p.slug} : page suivante « ${p.suivant} » introuvable`);
   for (const lang of LANGUES) if (!p.sections[lang]) avertir(`${p.slug} : section « ## ${lang} » manquante`);
@@ -627,6 +630,16 @@ function baliseDiapo(fichier, alt, racine) {
   return `        <div class="diaporama__diapo"><img src="${racine}images/${fichier}"${srcset}${srcset ? ` sizes="${TAILLE_PHOTO}"` : ''} alt="${echapperAttribut(alt)}" class="visuel"></div>`;
 }
 
+// Page vidéo (conférence) : le lecteur YouTube sans cookies (youtube-nocookie.com) tient lieu de photo
+function idYoutube(url) {
+  const m = String(url).match(/(?:youtu\.be\/|[?&]v=|\/embed\/)([\w-]{11})/);
+  return m ? m[1] : null;
+}
+function baliseVideo(p, lang) {
+  const titre = `${lang === 'fr' ? 'Vidéo' : 'Video'} : ${traduit(p, 'titre', lang)}`;
+  return `        <div class="diaporama__diapo diaporama__diapo--video"><iframe src="https://www.youtube-nocookie.com/embed/${idYoutube(p.video)}?rel=0" title="${echapperAttribut(titre)}" class="video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>`;
+}
+
 function construireProjet(p, lang) {
   const racine = lang === 'fr' ? '' : '../';
   const T = TEXTES[lang];
@@ -681,7 +694,7 @@ function construireProjet(p, lang) {
       fichier,
       titre: titreOnglet,
       description,
-      image: urlImage(p.images[0].fichier),
+      image: urlImage(p.images[0]?.fichier || p.apercu),
       donnees: {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
@@ -691,13 +704,13 @@ function construireProjet(p, lang) {
         description,
         inLanguage: lang,
         isPartOf: SITE_WEB,
-        primaryImageOfPage: urlImage(p.images[0].fichier),
+        primaryImageOfPage: urlImage(p.images[0]?.fichier || p.apercu),
         about: sujet,
       },
     }),
     fiche,
     options_diaporama: plusieurs && p.diaporama !== 'fixe' ? ' data-auto data-delai="5000"' : '',
-    diapos: p.images.map((img) => baliseDiapo(img.fichier, altImage(p, img.fichier, lang), racine)).join('\n'),
+    diapos: p.video ? baliseVideo(p, lang) : p.images.map((img) => baliseDiapo(img.fichier, altImage(p, img.fichier, lang), racine)).join('\n'),
     commandes_diaporama: commandes,
     libelle_retour: T.retour,
     lien_suivant: lienSuivant,
@@ -757,7 +770,7 @@ function construireAPropos(lang) {
       },
     }),
     fiche: [
-      `      <p class="fiche__texte">${texteEnHtml(accueil.sections[`a propos ${lang}`], lang)}</p>`,
+      `      <p class="fiche__texte fiche__texte--a-propos">${texteEnHtml(accueil.sections[`a propos ${lang}`], lang)}</p>`,
       `      <dl class="faits">\n${faits}\n      </dl>`,
     ].join('\n'),
     options_diaporama: '',

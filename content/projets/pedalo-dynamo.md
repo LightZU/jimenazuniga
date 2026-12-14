@@ -1,7 +1,7 @@
 ---
 titre: Pédalo Dynamo
-detail: We Love Green, 2017, avec Victor Mauro
-detail_en: We Love Green, 2017, with Victor Mauro
+detail: We Love Green, 2017
+detail_en: We Love Green, 2017
 domaine: objets
 ordre: 16
 annee: 2017
