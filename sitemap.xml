@@ -121,6 +121,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/pop-lamborghini.html"/>
   </url>
   <url>
+    <loc>https://www.jimenazuniga.com/newton-offices.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/newton-offices.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/newton-offices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/newton-offices.html"/>
+  </url>
+  <url>
+    <loc>https://www.jimenazuniga.com/en/newton-offices.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/newton-offices.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/newton-offices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/newton-offices.html"/>
+  </url>
+  <url>
     <loc>https://www.jimenazuniga.com/enso-variations.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/enso-variations.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/enso-variations.html"/>
