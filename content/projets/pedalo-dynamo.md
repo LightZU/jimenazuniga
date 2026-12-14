@@ -1,28 +1,47 @@
 ---
 titre: Pédalo Dynamo
-rubrique: projets
-ordre: 10
-accueil: Pédalo Dynamo, 2017
+detail: We Love Green, 2017
+detail_en: We Love Green, 2017
+domaine: objets
+ordre: 16
+annee: 2017
 apercu: pedalo-dynamo-apercu.jpg
-apercu_position: haut-gauche
-suivant: narcisse-echo
-suivant_libelle: projet
 auteurs: Victor Mauro
 avec: Jimena Zúñiga
 images:
-  - pedalo-dynamo-01.jpg | 7
-  - pedalo-dynamo-02.jpg | 6 | plein
-  - pedalo-dynamo-03.jpg | 7
-  - pedalo-dynamo-04.jpg | 5 | plein
+  - pedalo-dynamo-01.jpg
+  - pedalo-dynamo-02.jpg
+  - pedalo-dynamo-03.jpg
+  - pedalo-dynamo-04.jpg
 ---
 
 ## fr
 
-Pédalo Dynamo est un mobilier festivalier, fruit d'un imaginaire estival. Une installation proposée par [Victor Mauro](https://cavafairedubruit.fr/pedalo-dynamo) pour le festival We Love Green en 2017. Une lanterne pour s'éclairer : la technologie de la dynamo nous permet, avec un peu d'effort, en plus de recharger la batterie du portable, d'allumer une lanterne pour s'éclairer et faire signe afin de créer un point de rencontre des festivaliers. Une lumière aux moirages froids pour rappeler le clair de lune lors de ces nuits musicales.
+Installation lumineuse. Un pédalo pour faire signe : un coup de pédale, et la dynamo allume une lumière aux moirages froids. Suivre la lumière, se retrouver entre festivaliers. Mobilier imaginé par [Victor Mauro](https://cavafairedubruit.fr/pedalodynamo.html) pour We Love Green 2017.
 
 ## en
 
-Pédalo Dynamo is a piece of festival furniture born from a summery imagination. An installation proposed by [Victor Mauro](https://cavafairedubruit.fr/pedalo-dynamo) for the We Love Green festival in 2017. A lantern to light your way: with a little effort, dynamo technology lets you recharge your phone battery and also light up a lantern to see and to signal, creating a meeting point for festival-goers. A light with cool shimmers, recalling moonlight during these musical nights.
+Light installation. A pedal boat to signal with: one push on the pedal, and the dynamo lights up a glow with cool shimmers. Follow the light, meet other festival-goers. Furniture imagined by [Victor Mauro](https://cavafairedubruit.fr/pedalodynamo.html) for We Love Green 2017.
+
+## texte long fr
+
+Pédalo Dynamo est un mobilier festivalier, fruit d'un imaginaire estival. Une installation proposée par [Victor Mauro](https://cavafairedubruit.fr/pedalodynamo.html) pour le festival We Love Green en 2017. Une lanterne pour s'éclairer : la technologie de la dynamo nous permet, avec un peu d'effort, en plus de recharger la batterie du portable, d'allumer une lanterne pour s'éclairer et faire signe afin de créer un point de rencontre des festivaliers. Une lumière aux moirages froids pour rappeler le clair de lune lors de ces nuits musicales.
+
+## texte long en
+
+Pédalo Dynamo is a piece of festival furniture born from a summery imagination. An installation proposed by [Victor Mauro](https://cavafairedubruit.fr/pedalodynamo.html) for the We Love Green festival in 2017. A lantern to light your way: with a little effort, dynamo technology lets you recharge your phone battery and also light up a lantern to see and to signal, creating a meeting point for festival-goers. A light with cool shimmers, recalling moonlight during these musical nights.
+
+## faits fr
+
+- Cadre : festival [We Love Green](https://www.welovegreen.fr/), 2017
+- Création : [Victor Mauro](https://cavafairedubruit.fr/pedalodynamo.html)
+- Éclairage : Jimena Zúñiga
+
+## faits en
+
+- Event: [We Love Green](https://www.welovegreen.fr/) festival, 2017
+- Created by: [Victor Mauro](https://cavafairedubruit.fr/pedalodynamo.html)
+- Lighting: Jimena Zúñiga
 
 ## photos fr
 

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Page générée par build.mjs à partir de templates/projet.html et content/projets/{{slug}}.md : ne pas modifier à la main. -->
+<!-- Page générée par build.mjs à partir de templates/projet.html et {{source}} : ne pas modifier à la main. -->
 <html lang="{{lang}}">
 <head>
   <meta charset="utf-8">
@@ -11,25 +11,29 @@
   <link href="{{racine}}images/favicon.jpg" rel="icon" type="image/jpeg">
   <link href="{{racine}}images/webclip.jpg" rel="apple-touch-icon">
 </head>
-<body class="page-projet page-projet--{{mise_en_page}}">
-  <!-- Fiche : titre (visible quand le texte est replié) et texte -->
-  <div class="fiche" data-panneau="bascule">
-    <h1 class="libelle"><a href="#">{{titre}}</a></h1>
-    <div class="contenu{{classe_texte}}">{{texte}}</div>
-  </div>
-
-  <a href="index.html" class="libelle lien-retour">back</a>
-
-  <!-- Diaporama -->
-  <div class="diaporama"{{options_diaporama}}>
-    <div class="diaporama__masque">
-{{diapos}}
+<body class="page-projet">
+  <main class="projet">
+    <!-- Fiche : titre, ligne de détail, texte, puis renseignements -->
+    <div class="fiche">
+      <h1 class="libelle fiche__titre">{{titre}}</h1>
+{{fiche}}
     </div>
-    <div class="diaporama__fleche diaporama__fleche--precedent" role="button" tabindex="0" aria-label="{{aria_precedent}}"></div>
-    <div class="diaporama__fleche diaporama__fleche--suivant" role="button" tabindex="0" aria-label="{{aria_suivant}}"></div>
-  </div>
-{{lien_suivant}}
+
+    <!-- Photos : entières, contre le haut et le bord droit, remplacées sur place -->
+    <div class="diaporama"{{options_diaporama}}>
+      <div class="diaporama__masque">
+{{diapos}}
+      </div>
+{{commandes_diaporama}}
+    </div>
+  </main>
+
   <nav class="langues">{{selecteur_langue}}</nav>
+
+  <nav class="bas">
+    <a href="index.html" class="libelle lien-retour">{{libelle_retour}}</a>
+{{lien_suivant}}
+  </nav>
 
   <script src="{{racine}}js/site.js"></script>
 </body>

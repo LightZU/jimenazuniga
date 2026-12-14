@@ -1,15 +1,11 @@
 ---
 titre: Dumas Lumière
-rubrique: collaborations
-ordre: 9
-accueil: Dumas lumière, 2012
+detail: Paris, 2012
+liste: non
 apercu: dumas-lumiere-apercu.jpg
-apercu_position: bas-droite
-suivant: pluz
-suivant_libelle: agence
 diaporama: fixe
 images:
-  - dumas-lumiere-01.jpg | 7
+  - dumas-lumiere-01.jpg
 ---
 
 ## fr
