@@ -10,7 +10,7 @@ images:
   - social-lightscapes-01.jpg
   - social-lightscapes-02.jpg
   - social-lightscapes-03.jpg
-  - social-lightscapes-04.jpg
+  - social-lightscapes-essai-de-lumiere-2017.jpg
 ---
 
 ## fr
@@ -54,11 +54,11 @@ Social Lightscapes is a workshop held as part of PLDC 2017. Place des Fêtes is 
 - social-lightscapes-01.jpg : Social Lightscapes, workshop PLDC 2017, place des Fêtes à Paris : test d'éclairage avec un tube lumineux
 - social-lightscapes-02.jpg : Social Lightscapes : enfants courant sur la place des Fêtes à travers les faisceaux lumineux
 - social-lightscapes-03.jpg : Social Lightscapes : mise en lumière nocturne de la place des Fêtes, faisceaux au sol et projection verte
-- social-lightscapes-04.jpg : Social Lightscapes : essais de lumière sur la place, ombres colorées, mains et lumière sur un arbre, balisage au sol
+- social-lightscapes-essai-de-lumiere-2017.jpg : Social Lightscapes : essai de lumière sur la place des Fêtes, des mains posent un filtre coloré contre une ligne de lumière
 
 ## photos en
 
 - social-lightscapes-01.jpg : Social Lightscapes, PLDC 2017 workshop, Place des Fêtes, Paris: lighting test with a light tube
 - social-lightscapes-02.jpg : Social Lightscapes: children running across Place des Fêtes through beams of light
 - social-lightscapes-03.jpg : Social Lightscapes: night lighting of Place des Fêtes, ground beams and green projection
-- social-lightscapes-04.jpg : Social Lightscapes: light tests on the square, coloured shadows, hands and light on a tree, ground markers
+- social-lightscapes-essai-de-lumiere-2017.jpg : Social Lightscapes: light test on place des Fêtes, hands fixing a coloured filter against a line of light
