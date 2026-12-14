@@ -626,6 +626,24 @@ button:focus-visible,
   gap: 10px;
 }
 
+/* Un lien seul (« voir la vidéo ») : sur toute la largeur, sans intitulé, après une ligne blanche */
+.faits > .faits__seul {
+  display: block;
+  margin-top: .8em;
+}
+
+/* … et toujours souligné, comme au survol : on le repère tout de suite */
+.faits__seul .lien-texte {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+/* À propos : une ligne blanche entre le contact et « avec et pour » */
+.faits > .faits__contact {
+  margin-bottom: .8em;
+}
+
 /* Photos : entières (jamais recadrées), calées en haut à droite, remplacées sur place */
 .diaporama {
   position: relative;
@@ -659,19 +677,10 @@ button:focus-visible,
   object-position: right top;
 }
 
-/* Conférences : le lecteur vidéo, au format 16:9, calé en haut à droite comme une photo */
-.diaporama__diapo--video {
-  container-type: size;
-}
-
-.video {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: min(100cqw, 100cqh * 16 / 9);
-  height: auto;
-  aspect-ratio: 16 / 9;
-  border: 0;
+/* Page de conférence : la photo est un lien vers la vidéo */
+.diaporama__video {
+  display: block;
+  height: 100%;
 }
 
 /* Photo précédente ou suivante : on clique la moitié gauche ou droite de la photo ;
@@ -911,16 +920,6 @@ button:focus-visible,
 
   .visuel {
     object-position: left top;
-  }
-
-  .diaporama:has(.video) {
-    height: auto;
-    aspect-ratio: 16 / 9;
-  }
-
-  .video {
-    right: auto;
-    left: 0;
   }
 
   .fiche__texte {

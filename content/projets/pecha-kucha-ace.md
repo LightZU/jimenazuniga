@@ -7,26 +7,36 @@ ordre: 22
 annee: 2019
 apercu: pecha-kucha-ace-apercu.jpg
 video: https://youtu.be/CzOUlxXxuaE
+images:
+  - pecha-kucha-ace-2019.jpg
 ---
 
 ## fr
 
-Aux Rencards de l'ACEtylène 2019, la journée annuelle de l'[ACE](https://www.ace-fr.org/), consacrée cette année aux éclairages intérieurs. Dans la séquence « couleurs, émotions, science et scénographie », je présente mon travail au format pecha kucha : des images qui défilent seules, quelques secondes chacune, et un projet après l'autre.
+En 2019, les [Rencards de l'ACEtylène](https://www.lightzoomlumiere.fr/evenement/rencards-de-lacetylene-2019-eclairages-interieurs/), congrès annuel de l'[ACE](https://www.ace-fr.org/), étaient consacrés aux éclairages intérieurs. Dans la séquence « couleurs, émotions, science et scénographie », une intervention au format pecha kucha sur mon approche, mon expérience et mes projets.
 
 ## en
 
-At the 2019 Rencards de l'ACEtylène, the annual day of the [ACE](https://www.ace-fr.org/), devoted this year to interior lighting. In the session on colours, emotions, science and scenography, I present my work in pecha kucha format: images that advance on their own, a few seconds each, one project after another.
+In 2019, the [Rencards de l'ACEtylène](https://www.lightzoomlumiere.fr/evenement/rencards-de-lacetylene-2019-eclairages-interieurs/), the annual congress of the [ACE](https://www.ace-fr.org/), were devoted to interior lighting. In the session on colours, emotions, science and scenography, a pecha kucha talk on my approach, my experience and my projects.
 
 ## faits fr
 
-- Cadre : Rencards de l'ACEtylène 2019, [ACE](https://www.ace-fr.org/)
-- Lieu : Musée des Beaux-Arts, Lyon
+- Cadre : [Rencards de l'ACEtylène 2019](https://www.lightzoomlumiere.fr/evenement/rencards-de-lacetylene-2019-eclairages-interieurs/), [ACE](https://www.ace-fr.org/)
+- Lieu : [Musée des Beaux-Arts](https://www.mba-lyon.fr/), Lyon
 - Date : 10 octobre 2019
-- Vidéo : [YouTube, 9 min](https://youtu.be/CzOUlxXxuaE)
+- [voir la vidéo](https://youtu.be/CzOUlxXxuaE)
 
 ## faits en
 
-- Event: Rencards de l'ACEtylène 2019, [ACE](https://www.ace-fr.org/)
-- Location: Musée des Beaux-Arts, Lyon
+- Event: [Rencards de l'ACEtylène 2019](https://www.lightzoomlumiere.fr/evenement/rencards-de-lacetylene-2019-eclairages-interieurs/), [ACE](https://www.ace-fr.org/)
+- Location: [Musée des Beaux-Arts](https://www.mba-lyon.fr/), Lyon
 - Date: 10 October 2019
-- Video: [YouTube, 9 min](https://youtu.be/CzOUlxXxuaE)
+- [watch the video](https://youtu.be/CzOUlxXxuaE)
+
+## photos fr
+
+- pecha-kucha-ace-2019.jpg : Pecha Kucha de Jimena Zúñiga aux Rencards de l'ACEtylène 2019, Lyon : à l'écran, une lumière rasante sur une paroi ajourée ; Jimena au micro
+
+## photos en
+
+- pecha-kucha-ace-2019.jpg : Jimena Zúñiga's pecha kucha at the 2019 Rencards de l'ACEtylène, Lyon: grazing light on a perforated wall on screen; Jimena at the microphone

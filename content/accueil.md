@@ -6,7 +6,7 @@ adresse_lien: https://www.google.com/maps/search/?api=1&query=140+Rue+Sainte,+13
 telephone: +33 7 82 84 03 85
 email: contact@jimenazuniga.com
 # Photo de la page « à propos » (sa description : sections « ## photo a propos fr/en »)
-photo_a_propos: scene-publique-eclairage-zac-moulon-saclay-02.jpg
+photo_a_propos: pluz-05.jpg
 # Référencement (invisible à l'écran : moteurs de recherche, IA, aperçus de partage)
 nom: Jimena Zúñiga
 metier: Conceptrice lumière
@@ -32,35 +32,35 @@ formations:
 
 ## accroche fr
 
-Jimena Zúñiga, conceptrice lumière depuis plus de dix ans, dessine l'éclairage d'expositions, d'intérieurs et d'espaces publics, de l'esquisse aux réglages sur site. Aux côtés de scénographes, d'architectes et d'agences de conception lumière, elle intervient sur des musées, des résidences privées, des boutiques, des lieux patrimoniaux et l'espace public.
+Jimena Zúñiga, conceptrice lumière depuis plus de dix ans, dessine l'éclairage d'expositions, d'intérieurs et d'espaces publics, de l'esquisse aux réglages sur site. Quelle que soit l'échelle ou la durée, les projets d'éclairage explorent la dimension sensorielle de la lumière : elle accompagne les formes, révèle les matériaux et donne à chaque lieu une atmosphère perceptible accordée à ceux qui le vivent.
 
 ## accroche en
 
-Jimena Zúñiga, a lighting designer for more than ten years, creates lighting for exhibitions, interiors and public spaces, from first sketch to on-site focusing. Working alongside exhibition designers, architects and lighting design practices, she takes part in projects for museums, private homes, boutiques, heritage sites and public spaces.
+Jimena Zúñiga, a lighting designer for more than ten years, creates lighting for exhibitions, interiors and public spaces, from first sketch to on-site focusing. Whatever the scale or lifespan, the lighting projects explore the sensory side of light: it follows forms, reveals materials and gives each place a perceptible atmosphere attuned to those who live in it.
 
 ## a propos fr
 
-Après un diplôme en design d'espace à l'[École Boulle](https://ecole-boulle.org/) et une formation à l'[École de design Massana](https://www.escolamassana.cat/en), à Barcelone, j'ai choisi la lumière comme médium principal. Une licence professionnelle en [conception et management en éclairage](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage), à Lyon, m'a permis d'en approfondir la technique, que je mets au service de mes projets. Forte d'une expérience en agences, j'ai développé une pratique indépendante qui mêle design et lumière. Aujourd'hui, mon activité trouve son équilibre entre la collaboration avec différents studios de conception lumière et une réflexion personnelle menée dans mes propres projets.
+Après un diplôme en design d'espace à l'[École Boulle](https://ecole-boulle.org/) et une formation à l'[École de design Massana](https://www.escolamassana.cat/en), à Barcelone, j'ai choisi la lumière comme médium principal. Une licence professionnelle en [conception et management en éclairage](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage), à Lyon, m'en a donné la maîtrise technique, que je mets au service de mes projets. Forte d'une expérience en agences, je mène aujourd'hui une pratique indépendante qui mêle design et lumière, entre collaborations avec des studios de conception lumière et réflexion personnelle dans mes propres projets.
 
 ## a propos en
 
-After a degree in spatial design at [École Boulle](https://ecole-boulle.org/) and training at the [Massana School of Design](https://www.escolamassana.cat/en) in Barcelona, I chose light as my main medium. A professional degree in [lighting design and management](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage) in Lyon deepened my technical command of it, which I put to work in my projects. After working in agencies, I developed an independent practice that combines design and light. Today my work balances collaboration with various lighting design studios and a personal line of enquiry pursued in my own projects.
+After a degree in spatial design at [École Boulle](https://ecole-boulle.org/) and training at the [Massana School of Design](https://www.escolamassana.cat/en) in Barcelona, I chose light as my main medium. A professional degree in [lighting design and management](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage) in Lyon gave me technical command of it, which I put to work in my projects. With experience in agencies behind me, I now run an independent practice that combines design and light, between collaborations with lighting design studios and personal research in my own projects.
 
 ## faits fr
 
-- Avec et pour : Musée Courbet, FandD, Les Ateliers de l'Eclairage, Scène Publique, Aura Studio, Voyons Voir, [8'18"](8-18.html), [Ax'o studio](axo-studio.html), pLuz, Ingélux, [Dumas lumière](dumas-lumiere.html), [Victor Mauro](https://cavafairedubruit.fr/)
+- avec et pour : [Musée Courbet](https://musee-courbet.fr/), [FandD](https://www.instagram.com/fanddstudio/), [Les Ateliers de l'Eclairage](https://www.ateliers-eclairage.fr/), [Scène Publique](https://www.scenepublique.fr/), [Aura Studio](https://www.aurastudio.fr/), [Voyons Voir](https://vvlighting.com/), [8'18"](8-18.html), [Ax'o studio](axo-studio.html), [Ingélux](https://www.ingelux.com/), [Dumas lumière](dumas-lumiere.html), [Céline Pelcé](https://celinepelce.com/), [Céline Thibault](https://www.instagram.com/_celinethibault_/), [Géraud Pellottiero](https://www.instagram.com/geraudpellottiero/), [Victor Mauro](https://cavafairedubruit.fr/)
 
 ## faits en
 
-- With and for: Musée Courbet, FandD, Les Ateliers de l'Eclairage, Scène Publique, Aura Studio, Voyons Voir, [8'18"](8-18.html), [Ax'o studio](axo-studio.html), pLuz, Ingélux, [Dumas lumière](dumas-lumiere.html), [Victor Mauro](https://cavafairedubruit.fr/)
+- with and for: [Musée Courbet](https://musee-courbet.fr/), [FandD](https://www.instagram.com/fanddstudio/), [Les Ateliers de l'Eclairage](https://www.ateliers-eclairage.fr/), [Scène Publique](https://www.scenepublique.fr/), [Aura Studio](https://www.aurastudio.fr/), [Voyons Voir](https://vvlighting.com/), [8'18"](8-18.html), [Ax'o studio](axo-studio.html), [Ingélux](https://www.ingelux.com/), [Dumas lumière](dumas-lumiere.html), [Céline Pelcé](https://celinepelce.com/), [Céline Thibault](https://www.instagram.com/_celinethibault_/), [Géraud Pellottiero](https://www.instagram.com/geraudpellottiero/), [Victor Mauro](https://cavafairedubruit.fr/)
 
 ## photo a propos fr
 
-Réglage des projecteurs d'un mât d'éclairage depuis une nacelle, la nuit, ZAC du Moulon, Saclay
+Jimena Zúñiga règle une maquette lumineuse lors d'un atelier participatif ARCOIRIS, Bogotá
 
 ## photo a propos en
 
-Aiming the spotlights of a lighting mast from an aerial platform at night, ZAC du Moulon, Saclay
+Jimena Zúñiga adjusting a light model during an ARCOIRIS participatory workshop, Bogotá
 
 ## en cours fr
 

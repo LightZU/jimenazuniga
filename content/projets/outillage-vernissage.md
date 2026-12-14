@@ -16,21 +16,21 @@ images:
 
 ## fr
 
-Outillage Vernissage de [Céline Pelcé](https://www.celinepelce.fr/) dans le cadre de la Paris Design Week en 2018. Une mise en lumière qui privilégie les teintes chaudes pour accompagner et accueillir les invités dans cette expérience culinaire. La nourriture, ses couleurs, ses textures et les matériaux qui l'accompagnent forment un jeu de lumières, reflets et brillances stimulant nos sens lors de la dégustation.
+Outillage Vernissage de [Céline Pelcé](https://celinepelce.com/) dans le cadre de la Paris Design Week en 2018. Une mise en lumière qui privilégie les teintes chaudes pour accompagner et accueillir les invités dans cette expérience culinaire. La nourriture, ses couleurs, ses textures et les matériaux qui l'accompagnent forment un jeu de lumières, reflets et brillances stimulant nos sens lors de la dégustation.
 
 ## en
 
-Outillage Vernissage by [Céline Pelcé](https://www.celinepelce.fr/) as part of Paris Design Week 2018. A lighting design favouring warm tones to accompany and welcome the guests in this culinary experience. The food, its colours, its textures and the materials that go with it create a play of light, reflections and shine that stimulates our senses during the tasting.
+Outillage Vernissage by [Céline Pelcé](https://celinepelce.com/) as part of Paris Design Week 2018. A lighting design favouring warm tones to accompany and welcome the guests in this culinary experience. The food, its colours, its textures and the materials that go with it create a play of light, reflections and shine that stimulates our senses during the tasting.
 
 ## faits fr
 
 - Cadre : Paris Design Week 2018
-- Création : [Céline Pelcé](https://www.celinepelce.fr/)
+- Création : [Céline Pelcé](https://celinepelce.com/)
 
 ## faits en
 
 - Event: Paris Design Week 2018
-- Created by: [Céline Pelcé](https://www.celinepelce.fr/)
+- Created by: [Céline Pelcé](https://celinepelce.com/)
 
 ## photos fr
 

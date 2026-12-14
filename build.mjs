@@ -24,7 +24,7 @@
      anciennes_pages     anciennes adresses redirigées vers cette page
      suivant             page suivante (seulement pour les pages hors liste)
      images              une photo par ligne ; elles s'affichent toujours entières
-     video               adresse YouTube : le lecteur remplace les photos (conférences)
+     video               adresse de la vidéo : la photo y mène (conférences)
    Sections : « ## fr », « ## en » (texte), « ## faits fr », « ## faits en »
    (renseignements, une ligne « - Intitulé : valeur »), « ## photos fr », « ## photos en »
    (description de chaque photo). « ??texte?? » marque ce qui reste à préciser.
@@ -225,13 +225,16 @@ function petiteImage(nom) {
 const accueil = lireFichier(path.join(RACINE, 'content', 'accueil.md'));
 
 /* Renseignements (sections « ## faits fr » et « ## faits en »), une ligne par
-   renseignement :  - Intitulé : valeur   (la valeur accepte liens et « ??…?? ») */
+   renseignement :  - Intitulé : valeur   (la valeur accepte liens et « ??…?? ») ;
+   un lien seul, sans intitulé, occupe toute la ligne :  - [voir la vidéo](https://…) */
 function lireFaits(texte, contexte) {
   const faits = [];
   for (const ligne of (texte || '').split('\n')) {
     if (!ligne.trim()) continue;
     const m = ligne.match(/^\s*-\s*(.+?)\s*:\s+(.+)$/);
-    if (m) faits.push({ intitule: m[1].trim(), valeur: m[2].trim() });
+    const seul = ligne.match(/^\s*-\s*(\[.+\]\(.+\))\s*$/); // un lien seul, sans intitulé (« voir la vidéo »)
+    if (m && !seul) faits.push({ intitule: m[1].trim(), valeur: m[2].trim() });
+    else if (seul) faits.push({ intitule: '', valeur: seul[1] });
     else avertir(`${contexte} : renseignement incompris « ${ligne.trim()} »`);
   }
   return faits;
@@ -302,9 +305,7 @@ for (const p of projets) {
     if (!p.apercu) avertir(`${p.slug} : pas de vignette (« apercu »)`);
     continue;
   }
-  if (!p.images.length && !p.video) avertir(`${p.slug} : aucune image`);
-  if (p.video && !idYoutube(p.video)) avertir(`${p.slug} : adresse vidéo incomprise (${p.video})`);
-  if (p.video && !p.apercu) avertir(`${p.slug} : une page vidéo a besoin d'une vignette (« apercu »)`);
+  if (!p.images.length) avertir(`${p.slug} : aucune image`);
   p.images.forEach((img) => verifierImage(img.fichier, p.slug));
   if (p.suivant && !parSlug[p.suivant]?.aUnePage) avertir(`${p.slug} : page suivante « ${p.suivant} » introuvable`);
   for (const lang of LANGUES) if (!p.sections[lang]) avertir(`${p.slug} : section « ## ${lang} » manquante`);
@@ -356,7 +357,9 @@ const traduit = (p, cle, lang) => (lang === 'en' && p[`${cle}_en`]) || p[cle];
 function faitsEnHtml(faits, lang, retrait = '      ') {
   return faits
     .filter((f) => !MASQUER_TROUS || sansTrous(f.valeur))
-    .map((f) => `${retrait}  <div><dt>${echapper(f.intitule)}</dt><dd>${texteEnHtml(f.valeur, lang)}</dd></div>`)
+    .map((f) => f.intitule
+      ? `${retrait}  <div><dt>${echapper(f.intitule)}</dt><dd>${texteEnHtml(f.valeur, lang)}</dd></div>`
+      : `${retrait}  <div class="faits__seul"><dd>${texteEnHtml(f.valeur, lang)}</dd></div>`)
     .join('\n');
 }
 
@@ -625,19 +628,12 @@ function construireIndex(lang) {
 /* --- Pages projet ------------------------------------------------------------
    Fiche contre le bord gauche (titre, ligne de détail, texte, renseignements),
    photos entières contre le haut et le bord droit. */
-function baliseDiapo(fichier, alt, racine) {
+function baliseDiapo(fichier, alt, racine, video) {
   const srcset = balisesSrcset(fichier, racine);
-  return `        <div class="diaporama__diapo"><img src="${racine}images/${fichier}"${srcset}${srcset ? ` sizes="${TAILLE_PHOTO}"` : ''} alt="${echapperAttribut(alt)}" class="visuel"></div>`;
-}
-
-// Page vidéo (conférence) : le lecteur YouTube sans cookies (youtube-nocookie.com) tient lieu de photo
-function idYoutube(url) {
-  const m = String(url).match(/(?:youtu\.be\/|[?&]v=|\/embed\/)([\w-]{11})/);
-  return m ? m[1] : null;
-}
-function baliseVideo(p, lang) {
-  const titre = `${lang === 'fr' ? 'Vidéo' : 'Video'} : ${traduit(p, 'titre', lang)}`;
-  return `        <div class="diaporama__diapo diaporama__diapo--video"><iframe src="https://www.youtube-nocookie.com/embed/${idYoutube(p.video)}?rel=0" title="${echapperAttribut(titre)}" class="video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>`;
+  const image = `<img src="${racine}images/${fichier}"${srcset}${srcset ? ` sizes="${TAILLE_PHOTO}"` : ''} alt="${echapperAttribut(alt)}" class="visuel">`;
+  // Page de conférence : la photo ouvre la vidéo (nouvel onglet)
+  const contenu = video ? `<a href="${echapperAttribut(video)}" target="_blank" rel="noopener" class="diaporama__video">${image}</a>` : image;
+  return `        <div class="diaporama__diapo">${contenu}</div>`;
 }
 
 function construireProjet(p, lang) {
@@ -694,7 +690,7 @@ function construireProjet(p, lang) {
       fichier,
       titre: titreOnglet,
       description,
-      image: urlImage(p.images[0]?.fichier || p.apercu),
+      image: urlImage(p.images[0].fichier),
       donnees: {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
@@ -704,13 +700,13 @@ function construireProjet(p, lang) {
         description,
         inLanguage: lang,
         isPartOf: SITE_WEB,
-        primaryImageOfPage: urlImage(p.images[0]?.fichier || p.apercu),
+        primaryImageOfPage: urlImage(p.images[0].fichier),
         about: sujet,
       },
     }),
     fiche,
     options_diaporama: plusieurs && p.diaporama !== 'fixe' ? ' data-auto data-delai="5000"' : '',
-    diapos: p.video ? baliseVideo(p, lang) : p.images.map((img) => baliseDiapo(img.fichier, altImage(p, img.fichier, lang), racine)).join('\n'),
+    diapos: p.images.map((img) => baliseDiapo(img.fichier, altImage(p, img.fichier, lang), racine, p.video)).join('\n'),
     commandes_diaporama: commandes,
     libelle_retour: T.retour,
     lien_suivant: lienSuivant,
@@ -734,12 +730,13 @@ function construireAPropos(lang) {
     `<a href="mailto:${a.email}" class="lien-texte">${echapper(a.email)}</a>`,
     `<a href="tel:${a.telephone.replace(/\s/g, '')}" class="lien-texte">${echapper(a.telephone)}</a>`,
     `<a href="${echapperAttribut(a.adresse_lien)}" target="_blank" rel="noopener" class="lien-texte">${echapper(lignesAdresse().join(', '))}</a>`,
-    [`<a href="${echapperAttribut(a.instagram)}" target="_blank" rel="noopener" class="lien-texte">instagram</a>`,
-      ...(LINKEDIN ? [`<a href="${echapperAttribut(LINKEDIN)}" target="_blank" rel="noopener" class="lien-texte">linkedin</a>`] : [])].join(', '),
+    `<a href="${echapperAttribut(a.instagram)}" target="_blank" rel="noopener" class="lien-texte">instagram</a>`,
+    ...(LINKEDIN ? [`<a href="${echapperAttribut(LINKEDIN)}" target="_blank" rel="noopener" class="lien-texte">linkedin</a>`] : []),
   ].join('<br>');
+  // Le contact d'abord, une ligne blanche, puis « avec et pour » ; intitulés en minuscules
   const faits = [
+    `        <div class="faits__contact"><dt>${T.contact.toLowerCase()}</dt><dd>${contact}</dd></div>`,
     faitsEnHtml(lireFaits(accueil.sections[`faits ${lang}`], `accueil (faits ${lang})`), lang),
-    `        <div><dt>${T.contact}</dt><dd>${contact}</dd></div>`,
   ].filter(Boolean).join('\n');
 
   const html = remplir(gabarit('projet.html'), {
@@ -855,7 +852,7 @@ const liensComplets = (texte) => texte.replace(/\]\((?!https?:)([^)\s]+)\)/g, (_
 const ligneLlms = (p) => {
   const detail = p.detail ? `, ${p.detail}` : '';
   if (!p.aUnePage) return `- [${p.titre}](${p.lien})${detail}`;
-  const faits = p.faits.fr.map((f) => `${f.intitule} : ${enLigne(f.valeur)}`).filter((l) => !/ : $/.test(l)).join(' ; ');
+  const faits = p.faits.fr.map((f) => (f.intitule ? `${f.intitule} : ` : '') + enLigne(f.valeur)).filter((l) => !/ : $/.test(l)).join(' ; ');
   const texte = enLigne(p.sections.fr);
   return `- [${p.titre}](${urlPage(`${p.slug}.html`, 'fr')})${detail}${texte ? ` — ${texte}` : ''}${faits ? ` (${faits})` : ''}`;
 };
