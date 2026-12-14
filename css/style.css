@@ -381,9 +381,15 @@ button:focus-visible,
   bottom: 5px;
 }
 
-/* « tous les projets » n'est pas un projet : il est bleu, au repos comme sous le pointeur */
+/* « tous les projets » n'est pas un projet : bleu, toujours souligné, après une ligne blanche
+   (même règle que « voir la vidéo » : un lien seul est souligné) */
 .mode-blanc .lien-liste--tous {
+  display: inline-block;
+  margin-top: .55em;
   color: var(--bleu);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
 }
 
 /* À propos (milieu gauche) et instagram (milieu droite) : verticaux */

@@ -205,6 +205,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/villa.html"/>
   </url>
   <url>
+    <loc>https://www.jimenazuniga.com/fondation-lee-ufan.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/fondation-lee-ufan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/fondation-lee-ufan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/fondation-lee-ufan.html"/>
+  </url>
+  <url>
+    <loc>https://www.jimenazuniga.com/en/fondation-lee-ufan.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/fondation-lee-ufan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/fondation-lee-ufan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jimenazuniga.com/fondation-lee-ufan.html"/>
+  </url>
+  <url>
     <loc>https://www.jimenazuniga.com/outillage-vernissage.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.jimenazuniga.com/outillage-vernissage.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.jimenazuniga.com/en/outillage-vernissage.html"/>

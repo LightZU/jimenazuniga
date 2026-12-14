@@ -64,13 +64,13 @@ Jimena Zúñiga adjusting a light model during an ARCOIRIS participatory worksho
 
 ## en cours fr
 
-??Une ligne à écrire??
-??Le projet du moment ou la prochaine exposition, avec sa date.??
+[Tour-monastère de Lérins](tour-monastere-de-lerins.html)
+nouvelle mise en lumière, Cannes, 2026, avec Les Ateliers de l'Eclairage
 
 ## en cours en
 
-??A line to write??
-??The current project or the next exhibition, with its date.??
+[Tower-monastery of Lérins](tour-monastere-de-lerins.html)
+new lighting, Cannes, 2026, with Les Ateliers de l'Eclairage
 
 ## adresse
 
