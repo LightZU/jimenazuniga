@@ -1,10 +1,11 @@
 # Contexte local pour Claude Code — ne jamais publier
 CLAUDE.md
 
-# Fichiers système macOS
+# Fichiers système macOS / Windows
 .DS_Store
 .AppleDouble
 Thumbs.db
+desktop.ini
 
 # Notes de travail perso (optionnel)
 /notes/
@@ -14,3 +15,22 @@ AGENTS.md
 
 # Aperçus déposés par l'application Claude (jamais publiés)
 Claude outputs/
+
+# Scripts d'aide déposés le temps d'une séance (jamais publiés)
+*.bat
+*.ps1
+*.cmd
+
+# Copies en conflit (Dropbox) et fichiers temporaires
+*conflicted copy*
+*copie en conflit*
+*Copie en conflit*
+*.tmp
+*.orig
+*.rej
+~$*
+.dropbox
+.dropbox.attr
+
+# Mise au rebut : à supprimer à la main
+_to_delete/

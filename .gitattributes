@@ -1,0 +1,18 @@
+# Fins de ligne : toujours LF dans le dépôt et dans les copies de travail,
+# quel que soit l'ordinateur (Windows, Mac, Linux). Évite les fichiers
+# « modifiés » qui ne diffèrent que par leurs fins de ligne.
+* text=auto eol=lf
+
+# Fichiers binaires : jamais convertis
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.eot binary
