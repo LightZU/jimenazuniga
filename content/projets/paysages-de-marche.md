@@ -59,16 +59,16 @@ Paysages de marche (Walking Landscapes). The [Musée Courbet](https://musee-cour
 
 ## photos fr
 
-- paysages-de-marche-eclairage-musee-courbet-2025-01.jpg : Paysages de marche, Musée Courbet, Ornans 2025 : éclairage muséographique d'une sculpture en bronze sur socle, section « Regard stratigraphique »
-- paysages-de-marche-eclairage-musee-courbet-2025-02.jpg : Paysages de marche : conception lumière de l'exposition, rai de lumière sur les chemins inclinés de la scénographie et tableaux sur cimaises vertes
-- paysages-de-marche-eclairage-musee-courbet-2025-03.jpg : Paysages de marche : bâton de marche de Gustave Courbet éclairé par un halo doux sur cimaise vert profond, section « Errer »
+- paysages-de-marche-eclairage-musee-courbet-2025-01.jpg : Paysages de marche : conception lumière de l'exposition, rai de lumière sur les chemins inclinés de la scénographie et tableaux sur cimaises vertes
+- paysages-de-marche-eclairage-musee-courbet-2025-02.jpg : Paysages de marche : bâton de marche de Gustave Courbet éclairé par un halo doux sur cimaise vert profond, section « Errer »
+- paysages-de-marche-eclairage-musee-courbet-2025-03.jpg : Paysages de marche, Musée Courbet, Ornans 2025 : éclairage muséographique d'une sculpture en bronze sur socle, section « Regard stratigraphique »
 - paysages-de-marche-eclairage-musee-courbet-2025-04.jpg : Paysages de marche : détail d'un cadre doré sculpté en lumière rasante, éclairage d'exposition de peinture
 - paysages-de-marche-eclairage-musee-courbet-2025-05.jpg : Paysages de marche : réglage de l'éclairage muséographique sur escabeau, ombre portée sur la cimaise « Prendre le temps »
 
 ## photos en
 
-- paysages-de-marche-eclairage-musee-courbet-2025-01.jpg : Paysages de marche, Musée Courbet, Ornans 2025: museum lighting of a bronze sculpture on a plinth, “Regard stratigraphique” section
-- paysages-de-marche-eclairage-musee-courbet-2025-02.jpg : Paysages de marche: exhibition lighting design, a beam of light across the scenography's sloping paths and paintings on green walls
-- paysages-de-marche-eclairage-musee-courbet-2025-03.jpg : Paysages de marche: Gustave Courbet's walking stick lit by a soft halo on a deep green wall, “Errer” section
+- paysages-de-marche-eclairage-musee-courbet-2025-01.jpg : Paysages de marche: exhibition lighting design, a beam of light across the scenography's sloping paths and paintings on green walls
+- paysages-de-marche-eclairage-musee-courbet-2025-02.jpg : Paysages de marche: Gustave Courbet's walking stick lit by a soft halo on a deep green wall, “Errer” section
+- paysages-de-marche-eclairage-musee-courbet-2025-03.jpg : Paysages de marche, Musée Courbet, Ornans 2025: museum lighting of a bronze sculpture on a plinth, “Regard stratigraphique” section
 - paysages-de-marche-eclairage-musee-courbet-2025-04.jpg : Paysages de marche: detail of a carved gilded frame in grazing light, painting exhibition lighting
 - paysages-de-marche-eclairage-musee-courbet-2025-05.jpg : Paysages de marche: focusing the museum lighting from a stepladder, shadow cast on the “Prendre le temps” wall
