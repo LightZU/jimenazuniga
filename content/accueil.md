@@ -40,11 +40,11 @@ Jimena Zúñiga, a lighting designer for more than ten years, creates lighting 
 
 ## a propos fr
 
-Formée au design d'espace à l'[École Boulle](https://ecole-boulle.org/) et à l'[École Massana](https://www.escolamassana.cat/en), puis à l'[éclairage](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage) à Lyon, j'ai choisi la lumière comme médium. Après plusieurs années en agences, je mène une pratique indépendante, entre collaborations et projets personnels.
+Formée au design d'espace à l'[École Boulle](https://ecole-boulle.org/) et à l'[École Massana](https://www.escolamassana.cat/en), puis à l'[éclairage](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage) à Lyon, j'ai fait de la lumière mon métier. Indépendante après plusieurs années en agences, j'interviens depuis Marseille sur tout type de projet, en collaboration ou en mon nom.
 
 ## a propos en
 
-Trained in spatial design at [École Boulle](https://ecole-boulle.org/) and the [Massana School](https://www.escolamassana.cat/en), then in [lighting](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage) in Lyon, I chose light as my medium. After several years in agencies, I run an independent practice, between collaborations and personal projects.
+Trained in spatial design at [École Boulle](https://ecole-boulle.org/) and the [Massana School](https://www.escolamassana.cat/en), then in [lighting](https://iae.univ-lyon3.fr/licence-professionnelle-conception-et-management-en-eclairage) in Lyon, I made light my profession. Independent after several years in agencies, I work from Marseille on all kinds of projects, in collaboration or under my own name.
 
 ## faits fr
 

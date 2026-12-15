@@ -1,12 +1,11 @@
 ---
 titre: Newton Offices
 titre_en: Newton Offices
-detail: Toulouse, 2024, avec MOA Architecture
-detail_en: Toulouse, 2024, with MOA Architecture
+detail: Toulouse, 2024
+detail_en: Toulouse, 2024
 domaine: architecture
 ordre: 6.5
 annee: 2024
-agence: MOA Architecture
 description: Newton Offices Jolimont, Toulouse, 2024 : éclairage des espaces de travail, mission d'accompagnement de Jimena Zúñiga auprès de MOA Architecture (plans, études photométriques, prescription).
 description_en: Newton Offices Jolimont, Toulouse, 2024: lighting of the workspaces, support assignment by Jimena Zúñiga for MOA Architecture (drawings, photometric studies, specification).
 images:
